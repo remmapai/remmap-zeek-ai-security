@@ -1,0 +1,29 @@
+name: Zeek Package CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  zeek-test:
+    runs-on: ubuntu-latest
+    container:
+      image: zeek/zeek:7.0
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Verify Zeek version and zkg.meta syntax
+        run: |
+          zeek --version
+          python3 -c "import configparser; c=configparser.ConfigParser(); c.read('zkg.meta'); assert 'package' in c and c['package']['script_dir']=='scripts'; print('zkg.meta OK')"
+
+      - name: Syntax check all Zeek scripts
+        run: zeek -a scripts
+
+      - name: Run synthetic PCAP behavioral test suite
+        run: |
+          chmod +x testing/run_tests.sh
+          cd testing && ./run_tests.sh
