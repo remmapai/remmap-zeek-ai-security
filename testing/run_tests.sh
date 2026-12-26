@@ -96,4 +96,21 @@ if [[ -f "${TMP_ROOT}/benign/notice.log" ]]; then
 fi
 echo "PASS [Benign baseline zero false positives]"
 
-echo "ALL 22 ZEEK VERIFICATION ASSERTIONS PASSED"
+
+# 7. Agentic Offensive Framework (AOF) behavioral tempo, AI-platform probes, artifacts & allowlist
+run_case "aof_behavioral" "aof_behavioral.pcap"
+assert_contains "${TMP_ROOT}/aof_behavioral/notice.log" "RemMap::AOF_Tool_Family_Burst" "AOF multi-tool family burst notice"
+assert_contains "${TMP_ROOT}/aof_behavioral/notice.log" "10.10.6.10" "AOF burst source IP identified"
+assert_contains "${TMP_ROOT}/aof_behavioral/notice.log" "RemMap::AOF_AI_Platform_Exploit_Probe" "AOF AI-platform exploit probe notice"
+assert_contains "${TMP_ROOT}/aof_behavioral/notice.log" "ray-jobs-api" "Ray /api/jobs probe classified"
+assert_contains "${TMP_ROOT}/aof_behavioral/notice.log" "langflow-validate-code" "Langflow /api/v1/validate/code probe classified"
+assert_contains "${TMP_ROOT}/aof_behavioral/notice.log" "RemMap::AOF_Framework_Artifact" "AOF framework artifact notice"
+assert_not_contains "${TMP_ROOT}/aof_behavioral/notice.log" "10.10.6.50" "Single-family browser burst does not false-positive"
+assert_not_contains "${TMP_ROOT}/aof_behavioral/notice.log" "10.10.6.51" "Low-volume multi-UA traffic below threshold does not false-positive"
+
+run_case "aof_allowlist" "aof_behavioral.pcap" -e 'redef RemMap::allowed_aof_scanners += { 10.10.6.0/24 };'
+assert_not_contains "${TMP_ROOT}/aof_allowlist/notice.log" "RemMap::AOF_Tool_Family_Burst" "Allowlisted pentest subnet suppresses AOF burst"
+assert_not_contains "${TMP_ROOT}/aof_allowlist/notice.log" "RemMap::AOF_AI_Platform_Exploit_Probe" "Allowlisted pentest subnet suppresses AOF platform probes"
+assert_not_contains "${TMP_ROOT}/aof_allowlist/notice.log" "RemMap::AOF_Framework_Artifact" "Allowlisted pentest subnet suppresses AOF artifacts"
+
+echo "ALL 33 ZEEK VERIFICATION ASSERTIONS PASSED"

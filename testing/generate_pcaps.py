@@ -232,6 +232,84 @@ def gen_benign():
     w.write()
 
 
+
+
+def gen_aof_behavioral():
+    w = PcapWriter(os.path.join(OUT_DIR, "aof_behavioral.pcap"))
+    ok_resp = b"HTTP/1.1 200 OK\r\nContent-Length: 2\r\n\r\nok"
+
+    # Positive 1: 10.10.6.10 rapid burst across 4 distinct UA tool families (16 reqs < 60s)
+    uas = [
+        b"curl/8.5.0",
+        b"python-requests/2.32.3",
+        b"Go-http-client/1.1",
+        b"Mozilla/5.0 (X11; Linux x86_64) Firefox/131.0",
+    ]
+    for i in range(16):
+        ua = uas[i % len(uas)]
+        req = (
+            f"GET /probe/{i} HTTP/1.1\r\n".encode()
+            + b"Host: target.internal.example\r\n"
+            + b"User-Agent: " + ua + b"\r\n\r\n"
+        )
+        w.add_tcp_flow("10.10.6.10", 56000 + i, "10.10.6.100", 80, req, ok_resp)
+
+    # Positive 2: AI-platform exploitation probes (Ray /api/jobs, Langflow /api/v1/validate/code)
+    ray_req = (
+        b"POST /api/jobs/ HTTP/1.1\r\n"
+        b"Host: ray-head.internal.example:8265\r\n"
+        b"User-Agent: python-httpx/0.27.2\r\n"
+        b"Content-Type: application/json\r\n"
+        b"Content-Length: 2\r\n\r\n{}"
+    )
+    w.add_tcp_flow("10.10.6.20", 56100, "10.10.6.101", 8265, ray_req, ok_resp)
+
+    langflow_req = (
+        b"POST /api/v1/validate/code HTTP/1.1\r\n"
+        b"Host: langflow.internal.example:7860\r\n"
+        b"User-Agent: curl/8.5.0\r\n"
+        b"Content-Type: application/json\r\n"
+        b"Content-Length: 2\r\n\r\n{}"
+    )
+    w.add_tcp_flow("10.10.6.20", 56101, "10.10.6.102", 7860, langflow_req, ok_resp)
+
+    # Positive 3: Explicit AOF framework artifacts (ARTEX_UA header & HexStrike URI)
+    artex_req = (
+        b"GET /wp-login.php HTTP/1.1\r\n"
+        b"Host: cms.internal.example\r\n"
+        b"User-Agent: ARTEX_UA/2.1\r\n\r\n"
+    )
+    w.add_tcp_flow("10.10.6.30", 56200, "10.10.6.103", 80, artex_req, ok_resp)
+
+    hexstrike_req = (
+        b"GET /hexstrike/status HTTP/1.1\r\n"
+        b"Host: agent-host.internal.example\r\n"
+        b"User-Agent: curl/8.5.0\r\n\r\n"
+    )
+    w.add_tcp_flow("10.10.6.31", 56201, "10.10.6.104", 80, hexstrike_req, ok_resp)
+
+    # Negative 1: 10.10.6.50 sends 16 requests with a SINGLE browser UA family (no alert)
+    for i in range(16):
+        req = (
+            f"GET /assets/img{i}.png HTTP/1.1\r\n".encode()
+            + b"Host: web.internal.example\r\n"
+            + b"User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) Safari/605.1.15\r\n\r\n"
+        )
+        w.add_tcp_flow("10.10.6.50", 56300 + i, "10.10.6.105", 80, req, ok_resp)
+
+    # Negative 2: 10.10.6.51 sends only 6 requests across 3 UA families (below 15-req threshold)
+    for i in range(6):
+        ua = uas[i % 3]
+        req = (
+            f"GET /health/{i} HTTP/1.1\r\n".encode()
+            + b"Host: api.internal.example\r\n"
+            + b"User-Agent: " + ua + b"\r\n\r\n"
+        )
+        w.add_tcp_flow("10.10.6.51", 56400 + i, "10.10.6.106", 80, req, ok_resp)
+
+    w.write()
+
+
 if __name__ == "__main__":
     gen_mcp_a2a()
     gen_llm_egress()
@@ -239,4 +317,5 @@ if __name__ == "__main__":
     gen_net_infra()
     gen_cloud_imds()
     gen_benign()
-    print(f"Generated 6 synthetic PCAPs in {OUT_DIR}")
+    gen_aof_behavioral()
+    print(f"Generated 7 synthetic PCAPs in {OUT_DIR}")

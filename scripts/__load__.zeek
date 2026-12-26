@@ -4,3 +4,4 @@
 @load ./dns-exfil
 @load ./net-infra
 @load ./cloud-imds-exfil
+@load ./aof-behavioral

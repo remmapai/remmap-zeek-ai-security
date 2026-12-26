@@ -1,8 +1,8 @@
 [package]
 script_dir = scripts
 test_command = cd testing && ./run_tests.sh
-description = Passive AI-agent (MCP/A2A), shadow-AI LLM egress, DNS exfiltration, network control-plane, and cloud IMDS/credential-leakage detection package for Zeek.
-tags = ai-security, mcp, a2a, llm, dns, exfiltration, bgp, snmp, imds, detection, network-security
+description = Passive AI-agent (MCP/A2A), shadow-AI LLM egress, Agentic Offensive Framework (AOF) behavioral defense, DNS exfiltration, network control-plane, and cloud IMDS/credential-leakage detection package for Zeek.
+tags = ai-security, mcp, a2a, llm, aof, artex, dns, exfiltration, bgp, snmp, imds, detection, network-security
 depends =
     zeek >=6.0.0
 license = MIT

@@ -76,3 +76,11 @@ cd testing && ./run_tests.sh
 ## License
 
 MIT License — RemMap (<contact@remmap.com>)
+
+### 6. Agentic Offensive Framework (AOF) Behavioral Defense (`scripts/aof-behavioral.zeek`)
+
+Detects autonomous offensive AI frameworks (ARTEX, CyberStrikeAI, PentAGI, HexStrike AI, Strix, Cairn, Hermes Agent, and rebranded forks) using durable behavioral tempo and exploit indicators:
+
+- **`RemMap::AOF_Tool_Family_Burst`**: Single source IP cycling through `>= 3` normalized HTTP User-Agent tool families (`curl`, `python-http`, `go-scanner`, `cloud-cli`, `browser`, etc.) with `>= 15` requests inside a rolling 60-second window. Tunable via `RemMap::aof_min_tool_families`, `RemMap::aof_min_requests`, `RemMap::aof_window`, and suppressible for authorized pentest boxes via `RemMap::allowed_aof_scanners` / `RemMap::allowed_aof_scanner_addrs`.
+- **`RemMap::AOF_AI_Platform_Exploit_Probe`**: HTTP exploitation probes targeting internet-facing **Ray** (`/api/jobs`), **Langflow** (`/api/v1/validate/code`), **LiteLLM** admin endpoints, **Dify** setup/activation, and **Flowise** RCE paths.
+- **`RemMap::AOF_Framework_Artifact`**: Explicit AOF header/User-Agent/URI artifacts (`ARTEX_UA`, `HexStrike`, `CyberStrikeAI`, `PentAGI`, `/app/data/tasks/`, FastMCP offensive tool paths).

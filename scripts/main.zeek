@@ -20,7 +20,7 @@ export {
         [::1]/128,
     } &redef;
 
-    ## Notice types raised across all five RemMap detection modules.
+    ## Notice types raised across all six RemMap detection modules.
     redef enum Notice::Type += {
         ## MCP traffic observed over unencrypted plaintext HTTP.
         MCP_Unencrypted_HTTP,
@@ -52,6 +52,12 @@ export {
         Cloud_IMDSv1_Credential_Access,
         ## Plaintext API key or access token observed in unencrypted HTTP traffic.
         Cred_Plaintext_API_Key_HTTP,
+        ## Rapid HTTP burst from a single source cycling through multiple distinct tool/User-Agent families (AOF behavioral tempo).
+        AOF_Tool_Family_Burst,
+        ## HTTP exploitation probe targeting internet-facing AI platforms (Ray, Langflow, LiteLLM, Dify, Flowise).
+        AOF_AI_Platform_Exploit_Probe,
+        ## Explicit Agentic Offensive Framework (ARTEX, HexStrike, CyberStrikeAI, PentAGI, Strix) artifact in HTTP headers or URI.
+        AOF_Framework_Artifact,
     };
 
     ## Returns T when the given address belongs to Site::local_nets or internal_subnets.
