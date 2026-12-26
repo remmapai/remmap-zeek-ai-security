@@ -170,10 +170,11 @@ event http_header(c: connection, is_orig: bool, original_name: string,
     local now = network_time();
     if ( src !in aof_burst_tracker || (now - aof_burst_tracker[src]$first_seen) > aof_window )
         {
+        local empty_fams: set[string] = set();
         aof_burst_tracker[src] = [
             $first_seen=now,
             $req_count=0,
-            $families=set(),
+            $families=empty_fams,
             $alerted=F,
         ];
         }
