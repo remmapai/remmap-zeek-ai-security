@@ -68,7 +68,7 @@ const mcp_uri_pat = /^\/(v[0-9]+\/)?mcp(\/|\?|$)/;
 const mcp_sse_uri_pat = /^\/(mcp\/)?sse(\/|\?|$)/;
 const a2a_card_uri_pat = /^\/\.well-known\/agent(-card)?\.json(\?|$)/;
 const a2a_task_uri_pat = /^\/(v[0-9]+\/)?a2a(\/|\?|$)/;
-const jsonrpc_method_pat = /"method"[ \t]*:[ \t]*"[A-Za-z0-9_\/.-]+"/;
+const jsonrpc_method_pat = /\"method\"[ \t]*:[ \t]*\"[A-Za-z0-9_\/.-]+\"/;
 
 event zeek_init() &priority=5
     {
@@ -83,7 +83,7 @@ function extract_jsonrpc_method(body: string): string
     local m = find_last(body, jsonrpc_method_pat);
     if ( m == "" )
         return "";
-    local parts = split_string(m, /"/);
+    local parts = split_string(m, /\"/);
     if ( |parts| >= 4 )
         return parts[3];
     return "";
