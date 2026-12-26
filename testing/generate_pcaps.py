@@ -150,14 +150,14 @@ def gen_mcp_a2a():
         + mcp_body
     )
     ok_resp = b"HTTP/1.1 200 OK\r\nContent-Length: 2\r\n\r\n{}"
-    w.add_tcp_flow("10.10.1.5", 51001, "198.51.100.20", 80, mcp_req, ok_resp)
+    w.add_tcp_flow("10.10.1.5", 51001, "93.184.216.20", 80, mcp_req, ok_resp)
 
     a2a_card_req = (
         b"GET /.well-known/agent.json HTTP/1.1\r\n"
         b"Host: agent.external-peer.example\r\n"
         b"Accept: application/json\r\n\r\n"
     )
-    w.add_tcp_flow("10.10.1.5", 51002, "198.51.100.21", 80, a2a_card_req, ok_resp)
+    w.add_tcp_flow("10.10.1.5", 51002, "93.184.216.21", 80, a2a_card_req, ok_resp)
 
     a2a_task_body = b'{"jsonrpc":"2.0","id":2,"method":"tasks/send","params":{"id":"t1"}}'
     a2a_task_req = (
@@ -167,7 +167,7 @@ def gen_mcp_a2a():
         + f"Content-Length: {len(a2a_task_body)}\r\n\r\n".encode()
         + a2a_task_body
     )
-    w.add_tcp_flow("10.10.1.5", 51003, "198.51.100.21", 80, a2a_task_req, ok_resp)
+    w.add_tcp_flow("10.10.1.5", 51003, "93.184.216.21", 80, a2a_task_req, ok_resp)
     w.write()
 
 
