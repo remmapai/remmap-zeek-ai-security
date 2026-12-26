@@ -1,0 +1,78 @@
+# remmap-zeek-ai-security
+
+Passive, zero-telemetry Zeek (`zkg`) package for AI-agent protocol visibility, shadow-AI LLM egress monitoring, DNS exfiltration detection, network control-plane hardening, and cloud metadata/credential-leakage detection.
+
+## Installation
+
+Install directly with the Zeek Package Manager (`zkg`):
+
+```bash
+zkg install https://github.com/remmapai/remmap-zeek-ai-security
+```
+
+Or load locally in `local.zeek`:
+
+```zeek
+@load remmap-zeek-ai-security
+```
+
+Requires **Zeek >= 6.0.0** (verified in CI against official `zeek/zeek:7.0`).
+
+## Detection Modules
+
+| Module | Custom Log | Notices |
+| --- | --- | --- |
+| `scripts/mcp-a2a.zeek` | `remmap_ai_protocol.log` | `MCP_Unencrypted_HTTP`, `MCP_External_Endpoint`, `A2A_External_Discovery`, `A2A_Unencrypted_Task` |
+| `scripts/llm-egress.zeek` | `remmap_llm_egress.log` | `Shadow_AI_Egress`, `Shadow_AI_Burst_Egress` |
+| `scripts/dns-exfil.zeek` | — | `DNS_High_Entropy_Label`, `DNS_TXT_Tunnel_Burst`, `DNS_Subdomain_Cardinality_Spike`, `DNS_Unauthorized_DoH` |
+| `scripts/net-infra.zeek` | — | `Net_Telnet_Management`, `Net_Plaintext_SNMP`, `Net_Unexpected_BGP_Peer` |
+| `scripts/cloud-imds-exfil.zeek` | — | `Cloud_IMDSv1_Credential_Access`, `Cred_Plaintext_API_Key_HTTP` |
+
+### Module Details
+
+1. **MCP & A2A Protocol Visibility (`mcp-a2a.zeek`)**
+   Detects Streamable HTTP MCP (`Mcp-Session-Id`, `MCP-Protocol-Version`, `/mcp`), SSE MCP (`/sse` + `text/event-stream`), observable JSON-RPC 2.0 methods (`tools/call`, `tasks/send`, `message/send`), and A2A Agent Card discovery (`/.well-known/agent.json`, `/a2a`).
+2. **Shadow-AI LLM Egress (`llm-egress.zeek`)**
+   Monitors TLS SNI and HTTP `Host` headers across 15+ LLM providers (OpenAI, Anthropic, Google Gemini/Vertex, xAI, Mistral, Cohere, Groq, OpenRouter, DeepSeek, Together, Fireworks, Replicate, Perplexity, HuggingFace, AWS Bedrock) with domain, provider, and gateway-subnet allowlists plus rolling-window burst detection.
+3. **DNS Exfiltration & Unauthorized DoH (`dns-exfil.zeek`)**
+   Computes pure-Zeek Shannon entropy on long leftmost subdomain labels, tracks TXT/NULL bursts and unique-subdomain cardinality spikes per `(orig_h, base_domain)`, and detects connections to unapproved DNS-over-HTTPS resolvers.
+4. **Network Control-Plane & Legacy Management (`net-infra.zeek`)**
+   Detects plaintext Telnet (`23/tcp`), unencrypted SNMPv1/v2c (`161/udp`, `162/udp`, with community strings strictly redacted), and unexpected BGP peer sessions (`179/tcp`).
+5. **Cloud IMDSv1 & Plaintext Credential Leakage (`cloud-imds-exfil.zeek`)**
+   Detects AWS IMDSv1 credential requests lacking `X-aws-ec2-metadata-token` (suppressing IMDSv2 by default), GCP/ECS metadata credential access, and plaintext API keys (`AKIA...`, `ghp_...`, `sk-...`, `xai-...`) in unencrypted HTTP headers or URIs while strictly redacting all secret values.
+
+## Tuning & Allowlisting (`local.zeek`)
+
+```zeek
+@load remmap-zeek-ai-security
+
+# Approve internal AI gateway and specific LLM providers
+redef RemMap::allowed_llm_sources += { 10.20.0.10/32 };
+redef RemMap::allowed_llm_providers += { "anthropic", "aws-bedrock" };
+redef RemMap::allowed_llm_domains += { "api.openai.com" };
+
+# Approve external MCP / A2A partners
+redef RemMap::allowed_mcp_hosts += { "mcp.approved-partner.example" };
+redef RemMap::allowed_a2a_hosts += { "agents.approved-partner.example" };
+
+# Approve corporate DoH resolver and BGP router peers
+redef RemMap::allowed_doh_resolvers += { "dns.quad9.net" };
+redef RemMap::allowed_bgp_peers += { 10.0.0.1, 10.0.0.2 };
+
+# Adjust DNS entropy / burst thresholds
+redef RemMap::dns_entropy_min_label_len = 48;
+redef RemMap::dns_entropy_threshold = 3.9;
+redef RemMap::dns_txt_burst_threshold = 25;
+```
+
+## Running Tests
+
+The test suite generates deterministic synthetic PCAPs using Python's standard library (no external dependencies) and verifies every detector, allowlist suppression, secret redaction, and benign baseline against `zeek`:
+
+```bash
+cd testing && ./run_tests.sh
+```
+
+## License
+
+MIT License — RemMap (<contact@remmap.com>)
