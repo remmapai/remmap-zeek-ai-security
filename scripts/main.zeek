@@ -15,9 +15,9 @@ export {
         192.168.0.0/16,
         100.64.0.0/10,
         127.0.0.0/8,
-        fc00::/7,
-        fe80::/10,
-        ::1/128,
+        [fc00::]/7,
+        [fe80::]/10,
+        [::1]/128,
     } &redef;
 
     ## Notice types raised across all five RemMap detection modules.

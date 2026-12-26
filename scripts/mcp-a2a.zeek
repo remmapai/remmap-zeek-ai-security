@@ -45,7 +45,7 @@ export {
     ## Internal subnets exempt from plaintext MCP/A2A notices (e.g., loopback/dev).
     const mcp_plaintext_exempt_subnets: set[subnet] = {
         127.0.0.0/8,
-        ::1/128,
+        [::1]/128,
     } &redef;
 }
 

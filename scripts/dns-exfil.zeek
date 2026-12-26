@@ -76,7 +76,7 @@ function shannon_entropy(s: string): double
 
     local ent = 0.0;
     local ln2 = ln(2.0);
-    for ( _, cnt in freqs )
+    for ( ch_k, cnt in freqs )
         {
         local p = (cnt + 0.0) / (n + 0.0);
         ent -= p * (ln(p) / ln2);
@@ -177,7 +177,7 @@ event ssl_extension_server_name(c: connection, is_orig: bool, names: string_vec)
     if ( c$id$orig_h in allowed_doh_sources )
         return;
 
-    for ( _, sni in names )
+    for ( idx, sni in names )
         {
         local d = to_lower(sni);
         if ( d in known_doh_resolvers && ! (d in allowed_doh_resolvers) )

@@ -130,7 +130,7 @@ event ssl_extension_server_name(c: connection, is_orig: bool, names: string_vec)
     {
     if ( ! is_orig )
         return;
-    for ( _, sni in names )
+    for ( idx, sni in names )
         handle_llm_egress(c, sni, "tls-sni");
     }
 
