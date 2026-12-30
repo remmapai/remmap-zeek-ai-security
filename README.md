@@ -73,9 +73,9 @@ The test suite generates deterministic synthetic PCAPs using Python's standard l
 cd testing && ./run_tests.sh
 ```
 
-## Using with flagship remmap 0.15.1
+## Using with flagship remmap 0.25.0
 
-Flagship [remmap](https://github.com/remmapai/remmap) v0.15.1 (880 built-in rules across 10 modules) audits the configurations behind the traffic this package observes, for example with `remmap network`, `remmap dns`, `remmap bgp`, and `remmap mcp`. Its findings can be written as SARIF, OCSF, ECS, CEF, or LEEF, and `remmap siem <platform>` prints local-only ingestion configs for Splunk, Elastic, Sentinel, Wazuh, QRadar, and Datadog. The Splunk, Elastic, Wazuh, and Sigma packs listed on [remmap.com/tools](https://remmap.com/tools) include detections for this package's notices.
+Flagship [remmap](https://github.com/remmapai/remmap) v0.25.0 (909 built-in rules across 11 modules, including AI optimization and Deterministic Workload Offloading, plus live rulepacks via `remmap rules sync`) audits the configurations behind the traffic this package observes, for example with `remmap network`, `remmap dns`, `remmap bgp`, and `remmap mcp`. Its findings can be written as SARIF, OCSF, ECS, CEF, or LEEF, and `remmap siem <platform>` prints local-only ingestion configs for Splunk, Elastic, Sentinel, Wazuh, QRadar, and Datadog. The Splunk, Elastic, Wazuh, and Sigma packs listed on [remmap.com/tools](https://remmap.com/tools) include detections for this package's notices.
 
 ## License
 
