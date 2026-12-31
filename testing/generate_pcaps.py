@@ -322,7 +322,7 @@ def gen_aof_artex():
         b"GET /diy/artex/1.0 HTTP/1.1\r\nHost: artex.example.org\r\nUser-Agent: Mozilla/5.0\r\n\r\n",
         b"GET / HTTP/1.1\r\nHost: web.example.org\r\nReferer: https://example.org/artex-enrich/1.0\r\nX-Product: Artex ceiling coating\r\nUser-Agent: curl/8.5.0\r\n\r\n",
         b"GET /products?q=antifox&r=scopeweaver HTTP/1.1\r\nHost: web.example.org\r\nUser-Agent: Artex ceiling coating guide\r\n\r\n",
-        b"GET / HTTP/1.1\r\nHost: web.example.org\r\nUser-Agent: artex/1x0\r\n\r\n",
+        b"GET / HTTP/1.1\r\nHost: web.example.org\r\nX-Product: artex/1.0\r\nUser-Agent: artx/1x0\r\n\r\n",
     ]
     for i, req in enumerate(negatives):
         w.add_tcp_flow(f"10.10.7.{50 + i}", 57100 + i, "10.10.7.100", 80, req, ok_resp)

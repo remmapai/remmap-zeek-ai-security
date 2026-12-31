@@ -56,7 +56,8 @@ const aof_dify_setup_pat = /^\/console\/api\/(setup|activate)(\/|$|\?)/;
 const aof_flowise_rce_pat = /^\/api\/v1\/(node-load-method|export-import)(\/|$|\?)/;
 
 ## Explicit AOF framework header/UA/URI artifact patterns.
-const aof_artifact_hdr_pat = /(artex_ua|artex\/|hexstrike|cyberstrikeai|pentagi|strix-agent|fastmcp-pentest)/;
+const aof_artifact_hdr_pat = /(hexstrike|cyberstrikeai|pentagi|strix-agent|fastmcp-pentest)/;
+const aof_legacy_artex_ua_pat = /(artex_ua|artex\/)/;
 ## ARTEX and fork User-Agents; checked only against the User-Agent header.
 ## Sources: https://www.microsoft.com/en-us/security/blog/2026/11/25/what-defenders-need-to-know-artex-agentic-ai-framework-threat-actors-abuse/
 ##          https://www.fortiguard.com/outbreak-alert/artex
@@ -166,7 +167,7 @@ event http_header(c: connection, is_orig: bool, original_name: string,
             $identifier=cat(src, c$id$resp_h, "artex-ua"),
         ]);
         }
-    else if ( aof_artifact_hdr_pat in low_name || aof_artifact_hdr_pat in low_val )
+    else if ( aof_artifact_hdr_pat in low_name || aof_artifact_hdr_pat in low_val || ( name == "USER-AGENT" && aof_legacy_artex_ua_pat in low_val ) )
         {
         NOTICE([
             $note=RemMap::AOF_Framework_Artifact,
