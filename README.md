@@ -100,6 +100,27 @@ Sources:
 - <https://www.fortiguard.com/outbreak-alert/artex>
 - <https://stopartex.com>
 
+#### Additional ARTEX indicators
+
+The AOF module raises **6 notice types** in total. Three additional notice types inspect each request User-Agent header independently, including requests that send more than one User-Agent:
+
+| Notice | Indicator | Severity |
+| --- | --- | --- |
+| `RemMap::AOF_ARTEX_Assessment` | `ARTEX-Assessment/1.0` | Low |
+| `RemMap::AOF_ARTEX_Browser_User_Agent` | `artex-i<digits>` inside a Mozilla browser User-Agent | Medium |
+| `RemMap::AOF_ARTEX_Docker_User_Agent` | `artex-fc-http/1.0` or `artex-chain-dial/1.0` | High; critical on destination TCP ports 2375 and 2376 |
+
+Treat `ARTEX-Assessment/1.0` as a claim to check, not proof of authorization. Verify the sender against approved testing records. Every match is a lead, not proof. Authorized tests and replayed indicators can cause false positives. These notices honor `RemMap::enable_aof_detection` and the existing AOF allowlists.
+
+Zeek registers port 2375 for HTTP analysis. Port 2376 normally uses TLS, whose User-Agent cannot be seen on the network without decrypted telemetry.
+
+Sources:
+
+- <https://threatlandscape.io/blog/artex-v0-7-3-replayable-proof-decoy-detection-defender-guide>
+- <https://reliaquest.com/threat-research/threat-report/why-ai-pen-testing-tool-artex-leaves-a-huntable-naming-pattern/>
+- <https://jamesbrine.com.au/intel/artex/>
+- <https://github.com/BaaRai/ARTEX/releases/tag/v0.7.3>
+
 ## Agent Security Detection
 
 The full package loads `scripts/agent-security.zeek`, which detects RemMap MCP001, MCP032, MCP033, and A2A025–A2A029 findings carried in unencrypted HTTP requests or responses. It also observes corresponding runtime behavior: credentials in MCP URLs, remote Chrome DevTools access, combinations of private, untrusted, and outbound MCP tools, undelimited email in model requests, unsigned agent identity headers, and privileged tools offered to review-only agents. It detects MCP calls to `browser_run_code_unsafe` and `shell_send` (CVE-2026-162819 and CVE-2026-162835).

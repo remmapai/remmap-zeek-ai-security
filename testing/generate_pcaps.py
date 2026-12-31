@@ -576,6 +576,20 @@ def gen_agent_security():
     responses.write()
 
 
+def gen_aof_artex_refresh():
+    w = PcapWriter(os.path.join(OUT_DIR, "aof_artex_refresh.pcap"))
+    cases = [('ARTEX-Assessment/1.0', 80, ''), ('artex-assessment/1.0 (engagement=FS-17)', 80, ''), ('Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36 artex-i8900', 80, ''), ('Mozilla/5.0 (compatible; ARTEX-I42)', 80, ''), ('artex-fc-http/1.0', 80, ''), ('ARTEX-CHAIN-DIAL/1.0', 2375, ''), ('artex-fc-http/1.0', 2376, ''), ('artex-fc-http/1.0', 2375, 'User-Agent: Mozilla/5.0 (compatible; Chrome/131.0)\r\n'), ('Mozilla/5.0 (Windows NT 10.0; Win64; x64)', 2375, ''), ('Mozilla/5.0 artex-index', 2375, ''), ('curl/8.5.0 artex-i8900', 2375, ''), ('ARTEX-Assessment/2.0', 2375, ''), ('Docker-Client/27.0 (linux)', 2375, ''), ('artex-fc-http/1.01', 2375, ''), ('artex-detector', 2375, ''), ('Mozilla/5.0', 2375, 'Referer: https://example.org/artex-fc-http/1.0\r\nX-Product: ARTEX-Assessment/1.0\r\n'), ('Mozilla/5.0', 80, 'X-Product: artex-chain-dial/1.0 Mozilla/5.0 artex-i8900\r\n')]
+    crlf = chr(13) + chr(10)
+    for i, (ua, port, headers) in enumerate(cases):
+        req = (f"GET /version HTTP/1.1{crlf}Host: web.example.org{crlf}" + headers + f"User-Agent: {ua}{crlf}{crlf}").encode()
+        resp = (f"HTTP/1.1 200 OK{crlf}Content-Length: 2{crlf}{crlf}ok").encode()
+        w.add_tcp_flow(f"10.10.8.{10 + i}", 58000 + i, "10.10.8.100", port, req, resp)
+    resp = (f"HTTP/1.1 200 OK{crlf}User-Agent: artex-chain-dial/1.0{crlf}Content-Length: 2{crlf}{crlf}ok").encode()
+    req = (f"GET / HTTP/1.1{crlf}Host: web.example.org{crlf}User-Agent: Mozilla/5.0{crlf}{crlf}").encode()
+    w.add_tcp_flow("10.10.8.80", 58100, "10.10.8.100", 2375, req, resp)
+    w.write()
+
+
 if __name__ == "__main__":
     gen_mcp_a2a()
     gen_llm_egress()
@@ -586,4 +600,5 @@ if __name__ == "__main__":
     gen_aof_behavioral()
     gen_aof_artex()
     gen_agent_security()
-    print(f"Generated 12 synthetic PCAPs in {OUT_DIR}")
+    gen_aof_artex_refresh()
+    print(f"Generated 13 synthetic PCAPs in {OUT_DIR}")

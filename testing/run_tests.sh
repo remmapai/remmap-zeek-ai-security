@@ -175,4 +175,45 @@ if grep -F "RemMap::MCP_Launch_Credentials" "$TMP_ROOT/agent_security/notice.log
   exit 1
 fi
 
+
+# Additional ARTEX User-Agent indicators
+run_case "aof_artex_refresh" "aof_artex_refresh.pcap"
+python3 - "$TMP_ROOT/aof_artex_refresh/notice.log" <<'PY'
+import sys
+from pathlib import Path
+
+path = Path(sys.argv[1])
+lines = path.read_text().splitlines() if path.exists() else []
+cases = [('AOF_ARTEX_Assessment', 'Low severity:'), ('AOF_ARTEX_Assessment', 'verify authorization separately'), ('AOF_ARTEX_Browser_User_Agent', 'Medium severity:'), ('AOF_ARTEX_Browser_User_Agent', 'ARTEX-I42'), ('AOF_ARTEX_Docker_User_Agent', 'High severity:'), ('AOF_ARTEX_Docker_User_Agent', 'Critical severity:'), ('AOF_ARTEX_Docker_User_Agent', 'Critical severity:'), ('AOF_ARTEX_Docker_User_Agent', 'Critical severity:'), None, None, None, None, None, None, None, None, None]
+failures = 0
+for i, expected in enumerate(cases):
+    src = f"10.10.8.{10 + i}"
+    artex = [line for line in lines if f"from {src} to " in line and "RemMap::AOF_" in line]
+    if expected:
+        ok = any(f"RemMap::{expected[0]}" in line and expected[1] in line for line in artex)
+        ok = ok and not any("RemMap::AOF_Framework_Artifact" in line for line in artex)
+    else:
+        ok = not artex
+    if not ok:
+        failures += 1
+        print(f"FAIL [ARTEX refresh {src}]: expected {expected}, got {artex}")
+    else:
+        print(f"PASS [ARTEX refresh {src}]")
+if any("from 10.10.8.80 to " in line for line in lines):
+    failures += 1
+    print("FAIL [ARTEX refresh response header]")
+else:
+    print("PASS [ARTEX refresh response header]")
+if failures:
+    sys.exit(1)
+PY
+
+run_case "aof_artex_refresh_allowlist" "aof_artex_refresh.pcap" -e 'redef RemMap::allowed_aof_scanners += { 10.10.8.0/24 };'
+assert_not_contains "$TMP_ROOT/aof_artex_refresh_allowlist/notice.log" "RemMap::AOF_ARTEX_" "Allowlisted subnet suppresses additional ARTEX notices"
+
+run_case "aof_artex_refresh_disabled" "aof_artex_refresh.pcap" -e 'redef RemMap::enable_aof_detection = F;'
+assert_not_contains "$TMP_ROOT/aof_artex_refresh_disabled/notice.log" "RemMap::AOF_ARTEX_" "Disabling AOF detection suppresses additional ARTEX notices"
+
+echo "ALL 20 ADDITIONAL ARTEX ZEEK VERIFICATION ASSERTIONS PASSED"
+
 echo "ALL 80 ZEEK VERIFICATION ASSERTIONS PASSED"

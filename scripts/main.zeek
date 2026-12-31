@@ -58,6 +58,12 @@ export {
         AOF_AI_Platform_Exploit_Probe,
         ## Explicit Agentic Offensive Framework (ARTEX, HexStrike, CyberStrikeAI, PentAGI, Strix) artifact in HTTP headers or URI.
         AOF_Framework_Artifact,
+        ## Low severity: self-declared ARTEX assessment label; not proof of authorization.
+        AOF_ARTEX_Assessment,
+        ## Medium severity: ARTEX run marker inside a browser User-Agent.
+        AOF_ARTEX_Browser_User_Agent,
+        ## High severity: ARTEX User-Agent observed contacting Docker APIs.
+        AOF_ARTEX_Docker_User_Agent,
     };
 
     ## Returns T when the given address belongs to Site::local_nets or internal_subnets.

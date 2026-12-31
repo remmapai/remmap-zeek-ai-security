@@ -218,3 +218,64 @@ event http_header(c: connection, is_orig: bool, original_name: string,
         ]);
         }
     }
+
+## Additional ARTEX User-Agent indicators. Only request User-Agent headers are inspected.
+## A match is a lead, not proof of attribution or authorization.
+## Sources: https://threatlandscape.io/blog/artex-v0-7-3-replayable-proof-decoy-detection-defender-guide
+##          https://reliaquest.com/threat-research/threat-report/why-ai-pen-testing-tool-artex-leaves-a-huntable-naming-pattern/
+##          https://jamesbrine.com.au/intel/artex/
+##          https://github.com/BaaRai/ARTEX/releases/tag/v0.7.3
+const aof_artex_assessment_pat = /artex-assessment\/1\.0/;
+const aof_artex_browser_pat = /^mozilla\/.*[^a-z0-9_-]artex-i[0-9]+([^a-z0-9_].*)?$/;
+const aof_artex_docker_pat = /artex-(fc-http|chain-dial)\/1\.0([^0-9.]|$)/;
+
+event zeek_init() &priority=5
+    {
+    Analyzer::register_for_ports(Analyzer::ANALYZER_HTTP, 2375/tcp);
+    }
+
+event http_header(c: connection, is_orig: bool, original_name: string,
+                  name: string, value: string)
+    {
+    if ( ! enable_aof_detection || ! is_orig || name != "USER-AGENT" )
+        return;
+
+    local src = c$id$orig_h;
+    if ( is_allowed_aof_scanner(src) )
+        return;
+
+    local low_val = to_lower(value);
+    if ( aof_artex_docker_pat in low_val )
+        {
+        local severity = "High";
+        if ( c$id$resp_p == 2375/tcp || c$id$resp_p == 2376/tcp )
+            severity = "Critical";
+        NOTICE([
+            $note=RemMap::AOF_ARTEX_Docker_User_Agent,
+            $conn=c,
+            $msg=fmt("%s severity: ARTEX Docker-related User-Agent (%s) from %s to %s:%s; investigative lead only", severity, value, src, c$id$resp_h, c$id$resp_p),
+            $sub="Discovery",
+            $identifier=cat(src, c$id$resp_h, c$id$resp_p, "artex-docker"),
+        ]);
+        }
+    if ( aof_artex_browser_pat in low_val )
+        {
+        NOTICE([
+            $note=RemMap::AOF_ARTEX_Browser_User_Agent,
+            $conn=c,
+            $msg=fmt("Medium severity: ARTEX run marker in browser User-Agent (%s) from %s to %s; investigative lead only", value, src, c$id$resp_h),
+            $sub="Reconnaissance",
+            $identifier=cat(src, c$id$resp_h, "artex-browser"),
+        ]);
+        }
+    if ( aof_artex_assessment_pat in low_val )
+        {
+        NOTICE([
+            $note=RemMap::AOF_ARTEX_Assessment,
+            $conn=c,
+            $msg=fmt("Low severity: ARTEX self-declared assessment User-Agent (%s) from %s to %s; verify authorization separately", value, src, c$id$resp_h),
+            $sub="Reconnaissance",
+            $identifier=cat(src, c$id$resp_h, "artex-assessment"),
+        ]);
+        }
+    }
