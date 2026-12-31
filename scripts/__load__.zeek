@@ -7,3 +7,4 @@
 @load ./aof-behavioral
 @load ./agent-security
 @load ./agent-advisories
+@load ./agent-runtime-safeguards

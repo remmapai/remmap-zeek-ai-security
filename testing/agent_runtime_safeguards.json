@@ -1,0 +1,1094 @@
+[
+  {
+    "notice": "Agent_MCP034_McpCredentialElicitation",
+    "expected": true,
+    "body": "{\"rule_id\":\"MCP034\",\"scanner\":\"mcp\",\"title\":\"MCP Form Elicitation Requests Credentials or Other Secrets\",\"message\":\"An MCP server uses form-mode elicitation to collect passwords, API keys, access tokens, private keys, or payment credentials. The MCP specification requires such sensitive information to be collected out of band using URL-mode elicitation.\",\"severity\":\"high\",\"target\":\"agent.py\",\"line\":1,\"evidence\":\"\",\"remediation\":\"\",\"cwe\":[\"CWE-522\"],\"owasp_agentic\":[\"ASI03\"],\"owasp_mcp\":[\"MCP01\"],\"mitre_atlas\":[],\"eu_ai_act\":[\"Art. 14\",\"Art. 15\"],\"help_uri\":\"https://remmap.com/tools#rule-mcp034\",\"metadata\":{}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_MCP034_McpCredentialElicitation",
+    "expected": true,
+    "body": "{\"class_uid\":2001,\"class_name\":\"Security Finding\",\"category_uid\":2,\"category_name\":\"Findings\",\"activity_id\":1,\"activity_name\":\"Create\",\"type_uid\":200101,\"type_name\":\"Security Finding: Create\",\"severity_id\":4,\"severity\":\"High\",\"status_id\":1,\"status\":\"New\",\"time\":1798723083768,\"time_dt\":\"2026-12-31T13:18:03.768Z\",\"metadata\":{\"version\":\"1.3.0\",\"uid\":\"821eb0df180982a40e61b229c3b5401d\",\"product\":{\"name\":\"RemMap\",\"vendor_name\":\"RemMap\",\"version\":\"0.28.2\",\"uid\":\"remmap\"}},\"analytic\":{\"name\":\"MCP034\",\"uid\":\"MCP034\",\"type_id\":1,\"type\":\"Rule\",\"category\":\"mcp\"},\"finding\":{\"uid\":\"821eb0df180982a40e61b229c3b5401d\",\"title\":\"MCP Form Elicitation Requests Credentials or Other Secrets\",\"desc\":\"An MCP server uses form-mode elicitation to collect passwords, API keys, access tokens, private keys, or payment credentials. The MCP specification requires such sensitive information to be collected out of band using URL-mode elicitation.\",\"src_url\":\"https://remmap.com/tools#rule-mcp034\",\"types\":[\"OWASP Agentic Top 10: ASI03\",\"OWASP MCP Top 10: MCP01\",\"CWE-522\"]},\"resources\":[{\"name\":\"agent.py\",\"uid\":\"agent.py:1\",\"type\":\"mcp\"}],\"remediation\":{\"desc\":\"\"},\"unmapped\":{\"scanner\":\"mcp\",\"line\":1,\"evidence\":\"\",\"cwe\":[\"CWE-522\"],\"owasp_agentic\":[\"ASI03\"],\"owasp_mcp\":[\"MCP01\"]}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_MCP034_McpCredentialElicitation",
+    "expected": true,
+    "body": "{\"@timestamp\":\"2026-12-31T13:18:03.768464Z\",\"ecs\":{\"version\":\"8.11.0\"},\"event\":{\"kind\":\"alert\",\"category\":[\"configuration\"],\"type\":[\"info\"],\"module\":\"remmap\",\"action\":\"remmap.scan\",\"severity\":4},\"rule\":{\"id\":\"MCP034\",\"name\":\"MCP Form Elicitation Requests Credentials or Other Secrets\",\"category\":\"mcp\",\"reference\":\"https://remmap.com/tools#rule-mcp034\"},\"file\":{\"path\":\"agent.py\",\"line\":1},\"message\":\"An MCP server uses form-mode elicitation to collect passwords, API keys, access tokens, private keys, or payment credentials. The MCP specification requires such sensitive information to be collected out of band using URL-mode elicitation.\",\"labels\":{\"remmap_scanner\":\"mcp\"},\"remmap\":{\"version\":\"0.28.2\",\"scanner\":\"mcp\",\"severity\":\"high\",\"evidence\":\"\",\"remediation\":\"\",\"fingerprint\":\"da372cc9da6601bc\",\"cwe\":[\"CWE-522\"],\"owasp_agentic\":[\"ASI03\"],\"owasp_mcp\":[\"MCP01\"],\"mitre_atlas\":[]}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_MCP034_McpCredentialElicitation",
+    "expected": true,
+    "body": "{\"class_uid\":2004,\"class_name\":\"Detection Finding\",\"category_uid\":2,\"category_name\":\"Findings\",\"activity_id\":1,\"activity_name\":\"Create\",\"type_uid\":200401,\"time\":1798723083767,\"severity_id\":4,\"severity\":\"High\",\"message\":\"Agent security finding\",\"metadata\":{\"version\":\"1.3.0\",\"product\":{\"name\":\"RemMap Watch\",\"vendor_name\":\"RemMap\",\"version\":\"0.28.2\"}},\"device\":{\"hostname\":\"agent-host.example.org\",\"os\":{\"name\":\"Darwin\",\"type\":\"arm64\"}},\"finding_info\":{\"uid\":\"MCP034\",\"title\":\"MCP Form Elicitation Requests Credentials or Other Secrets\",\"desc\":\"Agent security finding\"},\"resources\":[{\"name\":\"agent.py\",\"type\":\"ai_artifact\"}],\"unmapped\":{\"remmap.event_category\":\"security_rule_findings\",\"mitre_atlas\":[],\"owasp\":[],\"otel_genai\":{}}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_MCP034_McpCredentialElicitation",
+    "expected": true,
+    "body": "{\"@timestamp\":\"2026-12-31T13:18:03.768501Z\",\"ecs\":{\"version\":\"8.11.0\"},\"event\":{\"kind\":\"event\",\"category\":[\"configuration\"],\"type\":[\"change\"],\"module\":\"remmap.watch\",\"action\":\"Create\",\"severity\":4},\"rule\":{\"id\":\"MCP034\",\"name\":\"MCP Form Elicitation Requests Credentials or Other Secrets\"},\"message\":\"Agent security finding\",\"remmap\":{\"watch_category\":null,\"severity\":\"High\",\"ocsf_class_uid\":2004,\"details\":{\"remmap.event_category\":\"security_rule_findings\",\"mitre_atlas\":[],\"owasp\":[],\"otel_genai\":{}}}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_MCP034_McpCredentialElicitation",
+    "expected": true,
+    "body": "{\"timestamp\":\"2026-12-31T13:18:03Z\",\"sourcetype\":\"remmap:sarif\",\"scanner_vendor\":\"RemMap\",\"scanner_tool\":\"RemMap\",\"scanner_version\":\"0.28.2\",\"rule_id\":\"MCP034\",\"rule_name\":\"MCP034\",\"severity\":\"high\",\"sarif_level\":\"error\",\"file_path\":\"agent.py\",\"line\":1,\"message\":\"MCP Form Elicitation Requests Credentials or Other Secrets: An MCP server uses form-mode elicitation to collect passwords, API keys, access tokens, private keys, or payment credentials. The MCP specification requires such sensitive information to be collected out of band using URL-mode elicitation.\"}",
+    "response": null
+  },
+  {
+    "notice": "Agent_MCP034_McpCredentialElicitation",
+    "expected": true,
+    "body": "{\"@timestamp\":\"2026-12-31T13:18:03Z\",\"event\":{\"kind\":\"alert\",\"category\":[\"vulnerability\"],\"type\":[\"info\"],\"module\":\"remmap_ai_security\",\"dataset\":\"remmap_ai_security.sarif_findings\",\"severity\":80},\"rule\":{\"id\":\"MCP034\",\"name\":\"MCP034\",\"ruleset\":\"RemMap\",\"category\":\"ai-security\"},\"vulnerability\":{\"severity\":\"high\",\"description\":\"MCP Form Elicitation Requests Credentials or Other Secrets: An MCP server uses form-mode elicitation to collect passwords, API keys, access tokens, private keys, or payment credentials. The MCP specification requires such sensitive information to be collected out of band using URL-mode elicitation.\",\"scanner\":{\"vendor\":\"RemMap\"}},\"file\":{\"path\":\"agent.py\"},\"remmap\":{\"sarif\":{\"line\":1,\"tool_version\":\"0.28.2\"}}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_MCP034_McpCredentialElicitation",
+    "expected": true,
+    "body": "{}",
+    "response": "{\"rule_id\":\"MCP034\",\"scanner\":\"mcp\",\"title\":\"MCP Form Elicitation Requests Credentials or Other Secrets\",\"message\":\"An MCP server uses form-mode elicitation to collect passwords, API keys, access tokens, private keys, or payment credentials. The MCP specification requires such sensitive information to be collected out of band using URL-mode elicitation.\",\"severity\":\"high\",\"target\":\"agent.py\",\"line\":1,\"evidence\":\"\",\"remediation\":\"\",\"cwe\":[\"CWE-522\"],\"owasp_agentic\":[\"ASI03\"],\"owasp_mcp\":[\"MCP01\"],\"mitre_atlas\":[],\"eu_ai_act\":[\"Art. 14\",\"Art. 15\"],\"help_uri\":\"https://remmap.com/tools#rule-mcp034\",\"metadata\":{}}"
+  },
+  {
+    "notice": "Agent_MCP034_McpCredentialElicitation",
+    "expected": false,
+    "body": "{\"rule_id\":\"MCP029\",\"scanner\":\"mcp\",\"title\":\"HTTP MCP Server Bound to All Network Interfaces Without Auth or Host/Origin Validation\",\"message\":\"An HTTP, SSE, or Streamable HTTP MCP server listens on every network interface (0.0.0.0, ::, an empty host, or a default of all interfaces) and either requires no authentication or does not validate Host/Origin headers, exposing agent tools to the network and to DNS rebinding.\",\"severity\":\"high\",\"target\":\"agent.py\",\"line\":1,\"evidence\":\"\",\"remediation\":\"\",\"cwe\":[\"CWE-1327\",\"CWE-306\"],\"owasp_agentic\":[\"ASI02\",\"ASI04\"],\"owasp_mcp\":[\"MCP07\"],\"mitre_atlas\":[],\"eu_ai_act\":[\"Art. 14\",\"Art. 15\"],\"help_uri\":\"https://remmap.com/tools#rule-mcp029\",\"metadata\":{}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_MCP034_McpCredentialElicitation",
+    "expected": false,
+    "body": "{\"rule_id\":\"MCP034\",\"scanner\":\"mcp\",\"title\":\"MCP Form Elicitation Requests Credentials or Other Secrets\",\"message\":\"An MCP server uses form-mode elicitation to collect passwords, API keys, access tokens, private keys, or payment credentials. The MCP specification requires such sensitive information to be collected out of band using URL-mode elicitation.\",\"severity\":\"high\",\"target\":\"agent.py\",\"line\":1,\"evidence\":\"\",\"remediation\":\"\",\"cwe\":[\"CWE-522\"],\"owasp_agentic\":[\"ASI03\"],\"owasp_mcp\":[\"MCP01\"],\"mitre_atlas\":[],\"eu_ai_act\":[\"Art. 14\",\"Art. 15\"],\"help_uri\":\"https://remmap.com/tools#rule-mcp034\",\"metadata\":{\"baselined\":true}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_MCP034_McpCredentialElicitation",
+    "expected": false,
+    "body": "{\"rule\":{\"id\":\"MCP034\"},\"event\":{\"module\":\"other\"}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_MCP035_McpContainerIsolation",
+    "expected": true,
+    "body": "{\"rule_id\":\"MCP035\",\"scanner\":\"mcp\",\"title\":\"MCP Container Launched with Weakened Host Isolation\",\"message\":\"An MCP server launched with Docker or Podman runs as privileged or root, mounts a container runtime socket or sensitive host path, shares host network, PID, or IPC namespaces, adds dangerous capabilities, or disables seccomp or AppArmor confinement.\",\"severity\":\"high\",\"target\":\"agent.py\",\"line\":1,\"evidence\":\"\",\"remediation\":\"\",\"cwe\":[\"CWE-250\"],\"owasp_agentic\":[\"ASI02\",\"ASI05\"],\"owasp_mcp\":[\"MCP02\"],\"mitre_atlas\":[],\"eu_ai_act\":[\"Art. 14\",\"Art. 15\"],\"help_uri\":\"https://remmap.com/tools#rule-mcp035\",\"metadata\":{}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_MCP035_McpContainerIsolation",
+    "expected": true,
+    "body": "{\"class_uid\":2001,\"class_name\":\"Security Finding\",\"category_uid\":2,\"category_name\":\"Findings\",\"activity_id\":1,\"activity_name\":\"Create\",\"type_uid\":200101,\"type_name\":\"Security Finding: Create\",\"severity_id\":4,\"severity\":\"High\",\"status_id\":1,\"status\":\"New\",\"time\":1798723083768,\"time_dt\":\"2026-12-31T13:18:03.768Z\",\"metadata\":{\"version\":\"1.3.0\",\"uid\":\"d33c371a1d3258e9ab331845f09d1182\",\"product\":{\"name\":\"RemMap\",\"vendor_name\":\"RemMap\",\"version\":\"0.28.2\",\"uid\":\"remmap\"}},\"analytic\":{\"name\":\"MCP035\",\"uid\":\"MCP035\",\"type_id\":1,\"type\":\"Rule\",\"category\":\"mcp\"},\"finding\":{\"uid\":\"d33c371a1d3258e9ab331845f09d1182\",\"title\":\"MCP Container Launched with Weakened Host Isolation\",\"desc\":\"An MCP server launched with Docker or Podman runs as privileged or root, mounts a container runtime socket or sensitive host path, shares host network, PID, or IPC namespaces, adds dangerous capabilities, or disables seccomp or AppArmor confinement.\",\"src_url\":\"https://remmap.com/tools#rule-mcp035\",\"types\":[\"OWASP Agentic Top 10: ASI02\",\"OWASP Agentic Top 10: ASI05\",\"OWASP MCP Top 10: MCP02\",\"CWE-250\"]},\"resources\":[{\"name\":\"agent.py\",\"uid\":\"agent.py:1\",\"type\":\"mcp\"}],\"remediation\":{\"desc\":\"\"},\"unmapped\":{\"scanner\":\"mcp\",\"line\":1,\"evidence\":\"\",\"cwe\":[\"CWE-250\"],\"owasp_agentic\":[\"ASI02\",\"ASI05\"],\"owasp_mcp\":[\"MCP02\"]}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_MCP035_McpContainerIsolation",
+    "expected": true,
+    "body": "{\"@timestamp\":\"2026-12-31T13:18:03.768725Z\",\"ecs\":{\"version\":\"8.11.0\"},\"event\":{\"kind\":\"alert\",\"category\":[\"configuration\"],\"type\":[\"info\"],\"module\":\"remmap\",\"action\":\"remmap.scan\",\"severity\":4},\"rule\":{\"id\":\"MCP035\",\"name\":\"MCP Container Launched with Weakened Host Isolation\",\"category\":\"mcp\",\"reference\":\"https://remmap.com/tools#rule-mcp035\"},\"file\":{\"path\":\"agent.py\",\"line\":1},\"message\":\"An MCP server launched with Docker or Podman runs as privileged or root, mounts a container runtime socket or sensitive host path, shares host network, PID, or IPC namespaces, adds dangerous capabilities, or disables seccomp or AppArmor confinement.\",\"labels\":{\"remmap_scanner\":\"mcp\"},\"remmap\":{\"version\":\"0.28.2\",\"scanner\":\"mcp\",\"severity\":\"high\",\"evidence\":\"\",\"remediation\":\"\",\"fingerprint\":\"61d2e522e487ed5a\",\"cwe\":[\"CWE-250\"],\"owasp_agentic\":[\"ASI02\",\"ASI05\"],\"owasp_mcp\":[\"MCP02\"],\"mitre_atlas\":[]}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_MCP035_McpContainerIsolation",
+    "expected": true,
+    "body": "{\"class_uid\":2004,\"class_name\":\"Detection Finding\",\"category_uid\":2,\"category_name\":\"Findings\",\"activity_id\":1,\"activity_name\":\"Create\",\"type_uid\":200401,\"time\":1798723083768,\"severity_id\":4,\"severity\":\"High\",\"message\":\"Agent security finding\",\"metadata\":{\"version\":\"1.3.0\",\"product\":{\"name\":\"RemMap Watch\",\"vendor_name\":\"RemMap\",\"version\":\"0.28.2\"}},\"device\":{\"hostname\":\"agent-host.example.org\",\"os\":{\"name\":\"Darwin\",\"type\":\"arm64\"}},\"finding_info\":{\"uid\":\"MCP035\",\"title\":\"MCP Container Launched with Weakened Host Isolation\",\"desc\":\"Agent security finding\"},\"resources\":[{\"name\":\"agent.py\",\"type\":\"ai_artifact\"}],\"unmapped\":{\"remmap.event_category\":\"security_rule_findings\",\"mitre_atlas\":[],\"owasp\":[],\"otel_genai\":{}}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_MCP035_McpContainerIsolation",
+    "expected": true,
+    "body": "{\"@timestamp\":\"2026-12-31T13:18:03.768749Z\",\"ecs\":{\"version\":\"8.11.0\"},\"event\":{\"kind\":\"event\",\"category\":[\"configuration\"],\"type\":[\"change\"],\"module\":\"remmap.watch\",\"action\":\"Create\",\"severity\":4},\"rule\":{\"id\":\"MCP035\",\"name\":\"MCP Container Launched with Weakened Host Isolation\"},\"message\":\"Agent security finding\",\"remmap\":{\"watch_category\":null,\"severity\":\"High\",\"ocsf_class_uid\":2004,\"details\":{\"remmap.event_category\":\"security_rule_findings\",\"mitre_atlas\":[],\"owasp\":[],\"otel_genai\":{}}}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_MCP035_McpContainerIsolation",
+    "expected": true,
+    "body": "{\"timestamp\":\"2026-12-31T13:18:03Z\",\"sourcetype\":\"remmap:sarif\",\"scanner_vendor\":\"RemMap\",\"scanner_tool\":\"RemMap\",\"scanner_version\":\"0.28.2\",\"rule_id\":\"MCP035\",\"rule_name\":\"MCP035\",\"severity\":\"high\",\"sarif_level\":\"error\",\"file_path\":\"agent.py\",\"line\":1,\"message\":\"MCP Container Launched with Weakened Host Isolation: An MCP server launched with Docker or Podman runs as privileged or root, mounts a container runtime socket or sensitive host path, shares host network, PID, or IPC namespaces, adds dangerous capabilities, or disables seccomp or AppArmor confinement.\"}",
+    "response": null
+  },
+  {
+    "notice": "Agent_MCP035_McpContainerIsolation",
+    "expected": true,
+    "body": "{\"@timestamp\":\"2026-12-31T13:18:03Z\",\"event\":{\"kind\":\"alert\",\"category\":[\"vulnerability\"],\"type\":[\"info\"],\"module\":\"remmap_ai_security\",\"dataset\":\"remmap_ai_security.sarif_findings\",\"severity\":80},\"rule\":{\"id\":\"MCP035\",\"name\":\"MCP035\",\"ruleset\":\"RemMap\",\"category\":\"ai-security\"},\"vulnerability\":{\"severity\":\"high\",\"description\":\"MCP Container Launched with Weakened Host Isolation: An MCP server launched with Docker or Podman runs as privileged or root, mounts a container runtime socket or sensitive host path, shares host network, PID, or IPC namespaces, adds dangerous capabilities, or disables seccomp or AppArmor confinement.\",\"scanner\":{\"vendor\":\"RemMap\"}},\"file\":{\"path\":\"agent.py\"},\"remmap\":{\"sarif\":{\"line\":1,\"tool_version\":\"0.28.2\"}}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_MCP035_McpContainerIsolation",
+    "expected": true,
+    "body": "{}",
+    "response": "{\"rule_id\":\"MCP035\",\"scanner\":\"mcp\",\"title\":\"MCP Container Launched with Weakened Host Isolation\",\"message\":\"An MCP server launched with Docker or Podman runs as privileged or root, mounts a container runtime socket or sensitive host path, shares host network, PID, or IPC namespaces, adds dangerous capabilities, or disables seccomp or AppArmor confinement.\",\"severity\":\"high\",\"target\":\"agent.py\",\"line\":1,\"evidence\":\"\",\"remediation\":\"\",\"cwe\":[\"CWE-250\"],\"owasp_agentic\":[\"ASI02\",\"ASI05\"],\"owasp_mcp\":[\"MCP02\"],\"mitre_atlas\":[],\"eu_ai_act\":[\"Art. 14\",\"Art. 15\"],\"help_uri\":\"https://remmap.com/tools#rule-mcp035\",\"metadata\":{}}"
+  },
+  {
+    "notice": "Agent_MCP035_McpContainerIsolation",
+    "expected": false,
+    "body": "{\"rule_id\":\"MCP029\",\"scanner\":\"mcp\",\"title\":\"HTTP MCP Server Bound to All Network Interfaces Without Auth or Host/Origin Validation\",\"message\":\"An HTTP, SSE, or Streamable HTTP MCP server listens on every network interface (0.0.0.0, ::, an empty host, or a default of all interfaces) and either requires no authentication or does not validate Host/Origin headers, exposing agent tools to the network and to DNS rebinding.\",\"severity\":\"high\",\"target\":\"agent.py\",\"line\":1,\"evidence\":\"\",\"remediation\":\"\",\"cwe\":[\"CWE-1327\",\"CWE-306\"],\"owasp_agentic\":[\"ASI02\",\"ASI04\"],\"owasp_mcp\":[\"MCP07\"],\"mitre_atlas\":[],\"eu_ai_act\":[\"Art. 14\",\"Art. 15\"],\"help_uri\":\"https://remmap.com/tools#rule-mcp029\",\"metadata\":{}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_MCP035_McpContainerIsolation",
+    "expected": false,
+    "body": "{\"rule_id\":\"MCP035\",\"scanner\":\"mcp\",\"title\":\"MCP Container Launched with Weakened Host Isolation\",\"message\":\"An MCP server launched with Docker or Podman runs as privileged or root, mounts a container runtime socket or sensitive host path, shares host network, PID, or IPC namespaces, adds dangerous capabilities, or disables seccomp or AppArmor confinement.\",\"severity\":\"high\",\"target\":\"agent.py\",\"line\":1,\"evidence\":\"\",\"remediation\":\"\",\"cwe\":[\"CWE-250\"],\"owasp_agentic\":[\"ASI02\",\"ASI05\"],\"owasp_mcp\":[\"MCP02\"],\"mitre_atlas\":[],\"eu_ai_act\":[\"Art. 14\",\"Art. 15\"],\"help_uri\":\"https://remmap.com/tools#rule-mcp035\",\"metadata\":{\"baselined\":true}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_MCP035_McpContainerIsolation",
+    "expected": false,
+    "body": "{\"rule\":{\"id\":\"MCP035\"},\"event\":{\"module\":\"other\"}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_MCP036_McpSubprocessErrorDisclosure",
+    "expected": true,
+    "body": "{\"rule_id\":\"MCP036\",\"scanner\":\"mcp\",\"title\":\"MCP Server Returns Raw Subprocess Error Output\",\"message\":\"An MCP server returns raw subprocess stderr or raw Git command errors to the model. Diagnostic output can disclose credentials embedded in remote URLs or other sensitive command data.\",\"severity\":\"medium\",\"target\":\"agent.py\",\"line\":1,\"evidence\":\"\",\"remediation\":\"\",\"cwe\":[\"CWE-209\",\"CWE-200\"],\"owasp_agentic\":[\"ASI03\"],\"owasp_mcp\":[\"MCP10\"],\"mitre_atlas\":[],\"eu_ai_act\":[\"Art. 14\",\"Art. 15\"],\"help_uri\":\"https://remmap.com/tools#rule-mcp036\",\"metadata\":{}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_MCP036_McpSubprocessErrorDisclosure",
+    "expected": true,
+    "body": "{\"class_uid\":2001,\"class_name\":\"Security Finding\",\"category_uid\":2,\"category_name\":\"Findings\",\"activity_id\":1,\"activity_name\":\"Create\",\"type_uid\":200101,\"type_name\":\"Security Finding: Create\",\"severity_id\":3,\"severity\":\"Medium\",\"status_id\":1,\"status\":\"New\",\"time\":1798723083768,\"time_dt\":\"2026-12-31T13:18:03.768Z\",\"metadata\":{\"version\":\"1.3.0\",\"uid\":\"5aba058e33726a2bd244320da8e905e4\",\"product\":{\"name\":\"RemMap\",\"vendor_name\":\"RemMap\",\"version\":\"0.28.2\",\"uid\":\"remmap\"}},\"analytic\":{\"name\":\"MCP036\",\"uid\":\"MCP036\",\"type_id\":1,\"type\":\"Rule\",\"category\":\"mcp\"},\"finding\":{\"uid\":\"5aba058e33726a2bd244320da8e905e4\",\"title\":\"MCP Server Returns Raw Subprocess Error Output\",\"desc\":\"An MCP server returns raw subprocess stderr or raw Git command errors to the model. Diagnostic output can disclose credentials embedded in remote URLs or other sensitive command data.\",\"src_url\":\"https://remmap.com/tools#rule-mcp036\",\"types\":[\"OWASP Agentic Top 10: ASI03\",\"OWASP MCP Top 10: MCP10\",\"CWE-209\",\"CWE-200\"]},\"resources\":[{\"name\":\"agent.py\",\"uid\":\"agent.py:1\",\"type\":\"mcp\"}],\"remediation\":{\"desc\":\"\"},\"unmapped\":{\"scanner\":\"mcp\",\"line\":1,\"evidence\":\"\",\"cwe\":[\"CWE-209\",\"CWE-200\"],\"owasp_agentic\":[\"ASI03\"],\"owasp_mcp\":[\"MCP10\"]}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_MCP036_McpSubprocessErrorDisclosure",
+    "expected": true,
+    "body": "{\"@timestamp\":\"2026-12-31T13:18:03.768944Z\",\"ecs\":{\"version\":\"8.11.0\"},\"event\":{\"kind\":\"alert\",\"category\":[\"configuration\"],\"type\":[\"info\"],\"module\":\"remmap\",\"action\":\"remmap.scan\",\"severity\":3},\"rule\":{\"id\":\"MCP036\",\"name\":\"MCP Server Returns Raw Subprocess Error Output\",\"category\":\"mcp\",\"reference\":\"https://remmap.com/tools#rule-mcp036\"},\"file\":{\"path\":\"agent.py\",\"line\":1},\"message\":\"An MCP server returns raw subprocess stderr or raw Git command errors to the model. Diagnostic output can disclose credentials embedded in remote URLs or other sensitive command data.\",\"labels\":{\"remmap_scanner\":\"mcp\"},\"remmap\":{\"version\":\"0.28.2\",\"scanner\":\"mcp\",\"severity\":\"medium\",\"evidence\":\"\",\"remediation\":\"\",\"fingerprint\":\"852cce901d8c6634\",\"cwe\":[\"CWE-209\",\"CWE-200\"],\"owasp_agentic\":[\"ASI03\"],\"owasp_mcp\":[\"MCP10\"],\"mitre_atlas\":[]}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_MCP036_McpSubprocessErrorDisclosure",
+    "expected": true,
+    "body": "{\"class_uid\":2004,\"class_name\":\"Detection Finding\",\"category_uid\":2,\"category_name\":\"Findings\",\"activity_id\":1,\"activity_name\":\"Create\",\"type_uid\":200401,\"time\":1798723083768,\"severity_id\":4,\"severity\":\"High\",\"message\":\"Agent security finding\",\"metadata\":{\"version\":\"1.3.0\",\"product\":{\"name\":\"RemMap Watch\",\"vendor_name\":\"RemMap\",\"version\":\"0.28.2\"}},\"device\":{\"hostname\":\"agent-host.example.org\",\"os\":{\"name\":\"Darwin\",\"type\":\"arm64\"}},\"finding_info\":{\"uid\":\"MCP036\",\"title\":\"MCP Server Returns Raw Subprocess Error Output\",\"desc\":\"Agent security finding\"},\"resources\":[{\"name\":\"agent.py\",\"type\":\"ai_artifact\"}],\"unmapped\":{\"remmap.event_category\":\"security_rule_findings\",\"mitre_atlas\":[],\"owasp\":[],\"otel_genai\":{}}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_MCP036_McpSubprocessErrorDisclosure",
+    "expected": true,
+    "body": "{\"@timestamp\":\"2026-12-31T13:18:03.768965Z\",\"ecs\":{\"version\":\"8.11.0\"},\"event\":{\"kind\":\"event\",\"category\":[\"configuration\"],\"type\":[\"change\"],\"module\":\"remmap.watch\",\"action\":\"Create\",\"severity\":4},\"rule\":{\"id\":\"MCP036\",\"name\":\"MCP Server Returns Raw Subprocess Error Output\"},\"message\":\"Agent security finding\",\"remmap\":{\"watch_category\":null,\"severity\":\"High\",\"ocsf_class_uid\":2004,\"details\":{\"remmap.event_category\":\"security_rule_findings\",\"mitre_atlas\":[],\"owasp\":[],\"otel_genai\":{}}}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_MCP036_McpSubprocessErrorDisclosure",
+    "expected": true,
+    "body": "{\"timestamp\":\"2026-12-31T13:18:03Z\",\"sourcetype\":\"remmap:sarif\",\"scanner_vendor\":\"RemMap\",\"scanner_tool\":\"RemMap\",\"scanner_version\":\"0.28.2\",\"rule_id\":\"MCP036\",\"rule_name\":\"MCP036\",\"severity\":\"medium\",\"sarif_level\":\"warning\",\"file_path\":\"agent.py\",\"line\":1,\"message\":\"MCP Server Returns Raw Subprocess Error Output: An MCP server returns raw subprocess stderr or raw Git command errors to the model. Diagnostic output can disclose credentials embedded in remote URLs or other sensitive command data.\"}",
+    "response": null
+  },
+  {
+    "notice": "Agent_MCP036_McpSubprocessErrorDisclosure",
+    "expected": true,
+    "body": "{\"@timestamp\":\"2026-12-31T13:18:03Z\",\"event\":{\"kind\":\"alert\",\"category\":[\"vulnerability\"],\"type\":[\"info\"],\"module\":\"remmap_ai_security\",\"dataset\":\"remmap_ai_security.sarif_findings\",\"severity\":50},\"rule\":{\"id\":\"MCP036\",\"name\":\"MCP036\",\"ruleset\":\"RemMap\",\"category\":\"ai-security\"},\"vulnerability\":{\"severity\":\"medium\",\"description\":\"MCP Server Returns Raw Subprocess Error Output: An MCP server returns raw subprocess stderr or raw Git command errors to the model. Diagnostic output can disclose credentials embedded in remote URLs or other sensitive command data.\",\"scanner\":{\"vendor\":\"RemMap\"}},\"file\":{\"path\":\"agent.py\"},\"remmap\":{\"sarif\":{\"line\":1,\"tool_version\":\"0.28.2\"}}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_MCP036_McpSubprocessErrorDisclosure",
+    "expected": true,
+    "body": "{}",
+    "response": "{\"rule_id\":\"MCP036\",\"scanner\":\"mcp\",\"title\":\"MCP Server Returns Raw Subprocess Error Output\",\"message\":\"An MCP server returns raw subprocess stderr or raw Git command errors to the model. Diagnostic output can disclose credentials embedded in remote URLs or other sensitive command data.\",\"severity\":\"medium\",\"target\":\"agent.py\",\"line\":1,\"evidence\":\"\",\"remediation\":\"\",\"cwe\":[\"CWE-209\",\"CWE-200\"],\"owasp_agentic\":[\"ASI03\"],\"owasp_mcp\":[\"MCP10\"],\"mitre_atlas\":[],\"eu_ai_act\":[\"Art. 14\",\"Art. 15\"],\"help_uri\":\"https://remmap.com/tools#rule-mcp036\",\"metadata\":{}}"
+  },
+  {
+    "notice": "Agent_MCP036_McpSubprocessErrorDisclosure",
+    "expected": false,
+    "body": "{\"rule_id\":\"MCP029\",\"scanner\":\"mcp\",\"title\":\"HTTP MCP Server Bound to All Network Interfaces Without Auth or Host/Origin Validation\",\"message\":\"An HTTP, SSE, or Streamable HTTP MCP server listens on every network interface (0.0.0.0, ::, an empty host, or a default of all interfaces) and either requires no authentication or does not validate Host/Origin headers, exposing agent tools to the network and to DNS rebinding.\",\"severity\":\"high\",\"target\":\"agent.py\",\"line\":1,\"evidence\":\"\",\"remediation\":\"\",\"cwe\":[\"CWE-1327\",\"CWE-306\"],\"owasp_agentic\":[\"ASI02\",\"ASI04\"],\"owasp_mcp\":[\"MCP07\"],\"mitre_atlas\":[],\"eu_ai_act\":[\"Art. 14\",\"Art. 15\"],\"help_uri\":\"https://remmap.com/tools#rule-mcp029\",\"metadata\":{}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_MCP036_McpSubprocessErrorDisclosure",
+    "expected": false,
+    "body": "{\"rule_id\":\"MCP036\",\"scanner\":\"mcp\",\"title\":\"MCP Server Returns Raw Subprocess Error Output\",\"message\":\"An MCP server returns raw subprocess stderr or raw Git command errors to the model. Diagnostic output can disclose credentials embedded in remote URLs or other sensitive command data.\",\"severity\":\"medium\",\"target\":\"agent.py\",\"line\":1,\"evidence\":\"\",\"remediation\":\"\",\"cwe\":[\"CWE-209\",\"CWE-200\"],\"owasp_agentic\":[\"ASI03\"],\"owasp_mcp\":[\"MCP10\"],\"mitre_atlas\":[],\"eu_ai_act\":[\"Art. 14\",\"Art. 15\"],\"help_uri\":\"https://remmap.com/tools#rule-mcp036\",\"metadata\":{\"baselined\":true}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_MCP036_McpSubprocessErrorDisclosure",
+    "expected": false,
+    "body": "{\"rule\":{\"id\":\"MCP036\"},\"event\":{\"module\":\"other\"}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_MCP037_AgentCredentialRedirect",
+    "expected": true,
+    "body": "{\"rule_id\":\"MCP037\",\"scanner\":\"mcp\",\"title\":\"Agent Credential Exchange Follows HTTP Redirects\",\"message\":\"An MCP server, agent, or LLM integration explicitly follows HTTP redirects on a request whose body contains an OAuth token, client secret, or platform access token. Redirects that preserve the request body can forward those credentials to another destination.\",\"severity\":\"high\",\"target\":\"agent.py\",\"line\":1,\"evidence\":\"\",\"remediation\":\"\",\"cwe\":[\"CWE-200\",\"CWE-522\"],\"owasp_agentic\":[\"ASI03\"],\"owasp_mcp\":[\"MCP01\"],\"mitre_atlas\":[],\"eu_ai_act\":[\"Art. 14\",\"Art. 15\"],\"help_uri\":\"https://remmap.com/tools#rule-mcp037\",\"metadata\":{}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_MCP037_AgentCredentialRedirect",
+    "expected": true,
+    "body": "{\"class_uid\":2001,\"class_name\":\"Security Finding\",\"category_uid\":2,\"category_name\":\"Findings\",\"activity_id\":1,\"activity_name\":\"Create\",\"type_uid\":200101,\"type_name\":\"Security Finding: Create\",\"severity_id\":4,\"severity\":\"High\",\"status_id\":1,\"status\":\"New\",\"time\":1798723083769,\"time_dt\":\"2026-12-31T13:18:03.769Z\",\"metadata\":{\"version\":\"1.3.0\",\"uid\":\"b2c4a68d7b11112cc2073bd3188e67d9\",\"product\":{\"name\":\"RemMap\",\"vendor_name\":\"RemMap\",\"version\":\"0.28.2\",\"uid\":\"remmap\"}},\"analytic\":{\"name\":\"MCP037\",\"uid\":\"MCP037\",\"type_id\":1,\"type\":\"Rule\",\"category\":\"mcp\"},\"finding\":{\"uid\":\"b2c4a68d7b11112cc2073bd3188e67d9\",\"title\":\"Agent Credential Exchange Follows HTTP Redirects\",\"desc\":\"An MCP server, agent, or LLM integration explicitly follows HTTP redirects on a request whose body contains an OAuth token, client secret, or platform access token. Redirects that preserve the request body can forward those credentials to another destination.\",\"src_url\":\"https://remmap.com/tools#rule-mcp037\",\"types\":[\"OWASP Agentic Top 10: ASI03\",\"OWASP MCP Top 10: MCP01\",\"CWE-200\",\"CWE-522\"]},\"resources\":[{\"name\":\"agent.py\",\"uid\":\"agent.py:1\",\"type\":\"mcp\"}],\"remediation\":{\"desc\":\"\"},\"unmapped\":{\"scanner\":\"mcp\",\"line\":1,\"evidence\":\"\",\"cwe\":[\"CWE-200\",\"CWE-522\"],\"owasp_agentic\":[\"ASI03\"],\"owasp_mcp\":[\"MCP01\"]}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_MCP037_AgentCredentialRedirect",
+    "expected": true,
+    "body": "{\"@timestamp\":\"2026-12-31T13:18:03.769193Z\",\"ecs\":{\"version\":\"8.11.0\"},\"event\":{\"kind\":\"alert\",\"category\":[\"configuration\"],\"type\":[\"info\"],\"module\":\"remmap\",\"action\":\"remmap.scan\",\"severity\":4},\"rule\":{\"id\":\"MCP037\",\"name\":\"Agent Credential Exchange Follows HTTP Redirects\",\"category\":\"mcp\",\"reference\":\"https://remmap.com/tools#rule-mcp037\"},\"file\":{\"path\":\"agent.py\",\"line\":1},\"message\":\"An MCP server, agent, or LLM integration explicitly follows HTTP redirects on a request whose body contains an OAuth token, client secret, or platform access token. Redirects that preserve the request body can forward those credentials to another destination.\",\"labels\":{\"remmap_scanner\":\"mcp\"},\"remmap\":{\"version\":\"0.28.2\",\"scanner\":\"mcp\",\"severity\":\"high\",\"evidence\":\"\",\"remediation\":\"\",\"fingerprint\":\"8eea21776a11e5df\",\"cwe\":[\"CWE-200\",\"CWE-522\"],\"owasp_agentic\":[\"ASI03\"],\"owasp_mcp\":[\"MCP01\"],\"mitre_atlas\":[]}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_MCP037_AgentCredentialRedirect",
+    "expected": true,
+    "body": "{\"class_uid\":2004,\"class_name\":\"Detection Finding\",\"category_uid\":2,\"category_name\":\"Findings\",\"activity_id\":1,\"activity_name\":\"Create\",\"type_uid\":200401,\"time\":1798723083769,\"severity_id\":4,\"severity\":\"High\",\"message\":\"Agent security finding\",\"metadata\":{\"version\":\"1.3.0\",\"product\":{\"name\":\"RemMap Watch\",\"vendor_name\":\"RemMap\",\"version\":\"0.28.2\"}},\"device\":{\"hostname\":\"agent-host.example.org\",\"os\":{\"name\":\"Darwin\",\"type\":\"arm64\"}},\"finding_info\":{\"uid\":\"MCP037\",\"title\":\"Agent Credential Exchange Follows HTTP Redirects\",\"desc\":\"Agent security finding\"},\"resources\":[{\"name\":\"agent.py\",\"type\":\"ai_artifact\"}],\"unmapped\":{\"remmap.event_category\":\"security_rule_findings\",\"mitre_atlas\":[],\"owasp\":[],\"otel_genai\":{}}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_MCP037_AgentCredentialRedirect",
+    "expected": true,
+    "body": "{\"@timestamp\":\"2026-12-31T13:18:03.769212Z\",\"ecs\":{\"version\":\"8.11.0\"},\"event\":{\"kind\":\"event\",\"category\":[\"configuration\"],\"type\":[\"change\"],\"module\":\"remmap.watch\",\"action\":\"Create\",\"severity\":4},\"rule\":{\"id\":\"MCP037\",\"name\":\"Agent Credential Exchange Follows HTTP Redirects\"},\"message\":\"Agent security finding\",\"remmap\":{\"watch_category\":null,\"severity\":\"High\",\"ocsf_class_uid\":2004,\"details\":{\"remmap.event_category\":\"security_rule_findings\",\"mitre_atlas\":[],\"owasp\":[],\"otel_genai\":{}}}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_MCP037_AgentCredentialRedirect",
+    "expected": true,
+    "body": "{\"timestamp\":\"2026-12-31T13:18:03Z\",\"sourcetype\":\"remmap:sarif\",\"scanner_vendor\":\"RemMap\",\"scanner_tool\":\"RemMap\",\"scanner_version\":\"0.28.2\",\"rule_id\":\"MCP037\",\"rule_name\":\"MCP037\",\"severity\":\"high\",\"sarif_level\":\"error\",\"file_path\":\"agent.py\",\"line\":1,\"message\":\"Agent Credential Exchange Follows HTTP Redirects: An MCP server, agent, or LLM integration explicitly follows HTTP redirects on a request whose body contains an OAuth token, client secret, or platform access token. Redirects that preserve the request body can forward those credentials to another destination.\"}",
+    "response": null
+  },
+  {
+    "notice": "Agent_MCP037_AgentCredentialRedirect",
+    "expected": true,
+    "body": "{\"@timestamp\":\"2026-12-31T13:18:03Z\",\"event\":{\"kind\":\"alert\",\"category\":[\"vulnerability\"],\"type\":[\"info\"],\"module\":\"remmap_ai_security\",\"dataset\":\"remmap_ai_security.sarif_findings\",\"severity\":80},\"rule\":{\"id\":\"MCP037\",\"name\":\"MCP037\",\"ruleset\":\"RemMap\",\"category\":\"ai-security\"},\"vulnerability\":{\"severity\":\"high\",\"description\":\"Agent Credential Exchange Follows HTTP Redirects: An MCP server, agent, or LLM integration explicitly follows HTTP redirects on a request whose body contains an OAuth token, client secret, or platform access token. Redirects that preserve the request body can forward those credentials to another destination.\",\"scanner\":{\"vendor\":\"RemMap\"}},\"file\":{\"path\":\"agent.py\"},\"remmap\":{\"sarif\":{\"line\":1,\"tool_version\":\"0.28.2\"}}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_MCP037_AgentCredentialRedirect",
+    "expected": true,
+    "body": "{}",
+    "response": "{\"rule_id\":\"MCP037\",\"scanner\":\"mcp\",\"title\":\"Agent Credential Exchange Follows HTTP Redirects\",\"message\":\"An MCP server, agent, or LLM integration explicitly follows HTTP redirects on a request whose body contains an OAuth token, client secret, or platform access token. Redirects that preserve the request body can forward those credentials to another destination.\",\"severity\":\"high\",\"target\":\"agent.py\",\"line\":1,\"evidence\":\"\",\"remediation\":\"\",\"cwe\":[\"CWE-200\",\"CWE-522\"],\"owasp_agentic\":[\"ASI03\"],\"owasp_mcp\":[\"MCP01\"],\"mitre_atlas\":[],\"eu_ai_act\":[\"Art. 14\",\"Art. 15\"],\"help_uri\":\"https://remmap.com/tools#rule-mcp037\",\"metadata\":{}}"
+  },
+  {
+    "notice": "Agent_MCP037_AgentCredentialRedirect",
+    "expected": false,
+    "body": "{\"rule_id\":\"MCP029\",\"scanner\":\"mcp\",\"title\":\"HTTP MCP Server Bound to All Network Interfaces Without Auth or Host/Origin Validation\",\"message\":\"An HTTP, SSE, or Streamable HTTP MCP server listens on every network interface (0.0.0.0, ::, an empty host, or a default of all interfaces) and either requires no authentication or does not validate Host/Origin headers, exposing agent tools to the network and to DNS rebinding.\",\"severity\":\"high\",\"target\":\"agent.py\",\"line\":1,\"evidence\":\"\",\"remediation\":\"\",\"cwe\":[\"CWE-1327\",\"CWE-306\"],\"owasp_agentic\":[\"ASI02\",\"ASI04\"],\"owasp_mcp\":[\"MCP07\"],\"mitre_atlas\":[],\"eu_ai_act\":[\"Art. 14\",\"Art. 15\"],\"help_uri\":\"https://remmap.com/tools#rule-mcp029\",\"metadata\":{}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_MCP037_AgentCredentialRedirect",
+    "expected": false,
+    "body": "{\"rule_id\":\"MCP037\",\"scanner\":\"mcp\",\"title\":\"Agent Credential Exchange Follows HTTP Redirects\",\"message\":\"An MCP server, agent, or LLM integration explicitly follows HTTP redirects on a request whose body contains an OAuth token, client secret, or platform access token. Redirects that preserve the request body can forward those credentials to another destination.\",\"severity\":\"high\",\"target\":\"agent.py\",\"line\":1,\"evidence\":\"\",\"remediation\":\"\",\"cwe\":[\"CWE-200\",\"CWE-522\"],\"owasp_agentic\":[\"ASI03\"],\"owasp_mcp\":[\"MCP01\"],\"mitre_atlas\":[],\"eu_ai_act\":[\"Art. 14\",\"Art. 15\"],\"help_uri\":\"https://remmap.com/tools#rule-mcp037\",\"metadata\":{\"baselined\":true}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_MCP037_AgentCredentialRedirect",
+    "expected": false,
+    "body": "{\"rule\":{\"id\":\"MCP037\"},\"event\":{\"module\":\"other\"}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_MCP038_AgentMemoryUntrustedContent",
+    "expected": true,
+    "body": "{\"rule_id\":\"MCP038\",\"scanner\":\"mcp\",\"title\":\"Untrusted External Content Stored in Persistent Agent Memory\",\"message\":\"An agent writes content fetched from the web or returned by an external tool directly into persistent memory without validation or an untrusted-content designation. Stored instructions can affect subsequent agent sessions.\",\"severity\":\"medium\",\"target\":\"agent.py\",\"line\":1,\"evidence\":\"\",\"remediation\":\"\",\"cwe\":[\"CWE-20\",\"CWE-693\"],\"owasp_agentic\":[\"ASI06\"],\"owasp_mcp\":[\"MCP06\"],\"mitre_atlas\":[],\"eu_ai_act\":[\"Art. 14\",\"Art. 15\"],\"help_uri\":\"https://remmap.com/tools#rule-mcp038\",\"metadata\":{}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_MCP038_AgentMemoryUntrustedContent",
+    "expected": true,
+    "body": "{\"class_uid\":2001,\"class_name\":\"Security Finding\",\"category_uid\":2,\"category_name\":\"Findings\",\"activity_id\":1,\"activity_name\":\"Create\",\"type_uid\":200101,\"type_name\":\"Security Finding: Create\",\"severity_id\":3,\"severity\":\"Medium\",\"status_id\":1,\"status\":\"New\",\"time\":1798723083769,\"time_dt\":\"2026-12-31T13:18:03.769Z\",\"metadata\":{\"version\":\"1.3.0\",\"uid\":\"a9848bf5626e1a66bca74eb689616a9a\",\"product\":{\"name\":\"RemMap\",\"vendor_name\":\"RemMap\",\"version\":\"0.28.2\",\"uid\":\"remmap\"}},\"analytic\":{\"name\":\"MCP038\",\"uid\":\"MCP038\",\"type_id\":1,\"type\":\"Rule\",\"category\":\"mcp\"},\"finding\":{\"uid\":\"a9848bf5626e1a66bca74eb689616a9a\",\"title\":\"Untrusted External Content Stored in Persistent Agent Memory\",\"desc\":\"An agent writes content fetched from the web or returned by an external tool directly into persistent memory without validation or an untrusted-content designation. Stored instructions can affect subsequent agent sessions.\",\"src_url\":\"https://remmap.com/tools#rule-mcp038\",\"types\":[\"OWASP Agentic Top 10: ASI06\",\"OWASP MCP Top 10: MCP06\",\"CWE-20\",\"CWE-693\"]},\"resources\":[{\"name\":\"agent.py\",\"uid\":\"agent.py:1\",\"type\":\"mcp\"}],\"remediation\":{\"desc\":\"\"},\"unmapped\":{\"scanner\":\"mcp\",\"line\":1,\"evidence\":\"\",\"cwe\":[\"CWE-20\",\"CWE-693\"],\"owasp_agentic\":[\"ASI06\"],\"owasp_mcp\":[\"MCP06\"]}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_MCP038_AgentMemoryUntrustedContent",
+    "expected": true,
+    "body": "{\"@timestamp\":\"2026-12-31T13:18:03.769389Z\",\"ecs\":{\"version\":\"8.11.0\"},\"event\":{\"kind\":\"alert\",\"category\":[\"configuration\"],\"type\":[\"info\"],\"module\":\"remmap\",\"action\":\"remmap.scan\",\"severity\":3},\"rule\":{\"id\":\"MCP038\",\"name\":\"Untrusted External Content Stored in Persistent Agent Memory\",\"category\":\"mcp\",\"reference\":\"https://remmap.com/tools#rule-mcp038\"},\"file\":{\"path\":\"agent.py\",\"line\":1},\"message\":\"An agent writes content fetched from the web or returned by an external tool directly into persistent memory without validation or an untrusted-content designation. Stored instructions can affect subsequent agent sessions.\",\"labels\":{\"remmap_scanner\":\"mcp\"},\"remmap\":{\"version\":\"0.28.2\",\"scanner\":\"mcp\",\"severity\":\"medium\",\"evidence\":\"\",\"remediation\":\"\",\"fingerprint\":\"7f01c405521b7eb5\",\"cwe\":[\"CWE-20\",\"CWE-693\"],\"owasp_agentic\":[\"ASI06\"],\"owasp_mcp\":[\"MCP06\"],\"mitre_atlas\":[]}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_MCP038_AgentMemoryUntrustedContent",
+    "expected": true,
+    "body": "{\"class_uid\":2004,\"class_name\":\"Detection Finding\",\"category_uid\":2,\"category_name\":\"Findings\",\"activity_id\":1,\"activity_name\":\"Create\",\"type_uid\":200401,\"time\":1798723083769,\"severity_id\":4,\"severity\":\"High\",\"message\":\"Agent security finding\",\"metadata\":{\"version\":\"1.3.0\",\"product\":{\"name\":\"RemMap Watch\",\"vendor_name\":\"RemMap\",\"version\":\"0.28.2\"}},\"device\":{\"hostname\":\"agent-host.example.org\",\"os\":{\"name\":\"Darwin\",\"type\":\"arm64\"}},\"finding_info\":{\"uid\":\"MCP038\",\"title\":\"Untrusted External Content Stored in Persistent Agent Memory\",\"desc\":\"Agent security finding\"},\"resources\":[{\"name\":\"agent.py\",\"type\":\"ai_artifact\"}],\"unmapped\":{\"remmap.event_category\":\"security_rule_findings\",\"mitre_atlas\":[],\"owasp\":[],\"otel_genai\":{}}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_MCP038_AgentMemoryUntrustedContent",
+    "expected": true,
+    "body": "{\"@timestamp\":\"2026-12-31T13:18:03.769407Z\",\"ecs\":{\"version\":\"8.11.0\"},\"event\":{\"kind\":\"event\",\"category\":[\"configuration\"],\"type\":[\"change\"],\"module\":\"remmap.watch\",\"action\":\"Create\",\"severity\":4},\"rule\":{\"id\":\"MCP038\",\"name\":\"Untrusted External Content Stored in Persistent Agent Memory\"},\"message\":\"Agent security finding\",\"remmap\":{\"watch_category\":null,\"severity\":\"High\",\"ocsf_class_uid\":2004,\"details\":{\"remmap.event_category\":\"security_rule_findings\",\"mitre_atlas\":[],\"owasp\":[],\"otel_genai\":{}}}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_MCP038_AgentMemoryUntrustedContent",
+    "expected": true,
+    "body": "{\"timestamp\":\"2026-12-31T13:18:03Z\",\"sourcetype\":\"remmap:sarif\",\"scanner_vendor\":\"RemMap\",\"scanner_tool\":\"RemMap\",\"scanner_version\":\"0.28.2\",\"rule_id\":\"MCP038\",\"rule_name\":\"MCP038\",\"severity\":\"medium\",\"sarif_level\":\"warning\",\"file_path\":\"agent.py\",\"line\":1,\"message\":\"Untrusted External Content Stored in Persistent Agent Memory: An agent writes content fetched from the web or returned by an external tool directly into persistent memory without validation or an untrusted-content designation. Stored instructions can affect subsequent agent sessions.\"}",
+    "response": null
+  },
+  {
+    "notice": "Agent_MCP038_AgentMemoryUntrustedContent",
+    "expected": true,
+    "body": "{\"@timestamp\":\"2026-12-31T13:18:03Z\",\"event\":{\"kind\":\"alert\",\"category\":[\"vulnerability\"],\"type\":[\"info\"],\"module\":\"remmap_ai_security\",\"dataset\":\"remmap_ai_security.sarif_findings\",\"severity\":50},\"rule\":{\"id\":\"MCP038\",\"name\":\"MCP038\",\"ruleset\":\"RemMap\",\"category\":\"ai-security\"},\"vulnerability\":{\"severity\":\"medium\",\"description\":\"Untrusted External Content Stored in Persistent Agent Memory: An agent writes content fetched from the web or returned by an external tool directly into persistent memory without validation or an untrusted-content designation. Stored instructions can affect subsequent agent sessions.\",\"scanner\":{\"vendor\":\"RemMap\"}},\"file\":{\"path\":\"agent.py\"},\"remmap\":{\"sarif\":{\"line\":1,\"tool_version\":\"0.28.2\"}}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_MCP038_AgentMemoryUntrustedContent",
+    "expected": true,
+    "body": "{}",
+    "response": "{\"rule_id\":\"MCP038\",\"scanner\":\"mcp\",\"title\":\"Untrusted External Content Stored in Persistent Agent Memory\",\"message\":\"An agent writes content fetched from the web or returned by an external tool directly into persistent memory without validation or an untrusted-content designation. Stored instructions can affect subsequent agent sessions.\",\"severity\":\"medium\",\"target\":\"agent.py\",\"line\":1,\"evidence\":\"\",\"remediation\":\"\",\"cwe\":[\"CWE-20\",\"CWE-693\"],\"owasp_agentic\":[\"ASI06\"],\"owasp_mcp\":[\"MCP06\"],\"mitre_atlas\":[],\"eu_ai_act\":[\"Art. 14\",\"Art. 15\"],\"help_uri\":\"https://remmap.com/tools#rule-mcp038\",\"metadata\":{}}"
+  },
+  {
+    "notice": "Agent_MCP038_AgentMemoryUntrustedContent",
+    "expected": false,
+    "body": "{\"rule_id\":\"MCP029\",\"scanner\":\"mcp\",\"title\":\"HTTP MCP Server Bound to All Network Interfaces Without Auth or Host/Origin Validation\",\"message\":\"An HTTP, SSE, or Streamable HTTP MCP server listens on every network interface (0.0.0.0, ::, an empty host, or a default of all interfaces) and either requires no authentication or does not validate Host/Origin headers, exposing agent tools to the network and to DNS rebinding.\",\"severity\":\"high\",\"target\":\"agent.py\",\"line\":1,\"evidence\":\"\",\"remediation\":\"\",\"cwe\":[\"CWE-1327\",\"CWE-306\"],\"owasp_agentic\":[\"ASI02\",\"ASI04\"],\"owasp_mcp\":[\"MCP07\"],\"mitre_atlas\":[],\"eu_ai_act\":[\"Art. 14\",\"Art. 15\"],\"help_uri\":\"https://remmap.com/tools#rule-mcp029\",\"metadata\":{}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_MCP038_AgentMemoryUntrustedContent",
+    "expected": false,
+    "body": "{\"rule_id\":\"MCP038\",\"scanner\":\"mcp\",\"title\":\"Untrusted External Content Stored in Persistent Agent Memory\",\"message\":\"An agent writes content fetched from the web or returned by an external tool directly into persistent memory without validation or an untrusted-content designation. Stored instructions can affect subsequent agent sessions.\",\"severity\":\"medium\",\"target\":\"agent.py\",\"line\":1,\"evidence\":\"\",\"remediation\":\"\",\"cwe\":[\"CWE-20\",\"CWE-693\"],\"owasp_agentic\":[\"ASI06\"],\"owasp_mcp\":[\"MCP06\"],\"mitre_atlas\":[],\"eu_ai_act\":[\"Art. 14\",\"Art. 15\"],\"help_uri\":\"https://remmap.com/tools#rule-mcp038\",\"metadata\":{\"baselined\":true}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_MCP038_AgentMemoryUntrustedContent",
+    "expected": false,
+    "body": "{\"rule\":{\"id\":\"MCP038\"},\"event\":{\"module\":\"other\"}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_MCP039_LangchainDangerousLoading",
+    "expected": true,
+    "body": "{\"rule_id\":\"MCP039\",\"scanner\":\"mcp\",\"title\":\"LangChain Loader Enables Dangerous Deserialization\",\"message\":\"A LangChain vector-store, prompt, or model loader explicitly enables dangerous deserialization. Loading serialized agent retrieval data or saved components from an untrusted source can execute arbitrary code.\",\"severity\":\"high\",\"target\":\"agent.py\",\"line\":1,\"evidence\":\"\",\"remediation\":\"\",\"cwe\":[\"CWE-502\"],\"owasp_agentic\":[\"ASI04\"],\"owasp_mcp\":[\"MCP04\"],\"mitre_atlas\":[],\"eu_ai_act\":[\"Art. 14\",\"Art. 15\"],\"help_uri\":\"https://remmap.com/tools#rule-mcp039\",\"metadata\":{}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_MCP039_LangchainDangerousLoading",
+    "expected": true,
+    "body": "{\"class_uid\":2001,\"class_name\":\"Security Finding\",\"category_uid\":2,\"category_name\":\"Findings\",\"activity_id\":1,\"activity_name\":\"Create\",\"type_uid\":200101,\"type_name\":\"Security Finding: Create\",\"severity_id\":4,\"severity\":\"High\",\"status_id\":1,\"status\":\"New\",\"time\":1798723083769,\"time_dt\":\"2026-12-31T13:18:03.769Z\",\"metadata\":{\"version\":\"1.3.0\",\"uid\":\"023c7268417e280827fdbd0d29115607\",\"product\":{\"name\":\"RemMap\",\"vendor_name\":\"RemMap\",\"version\":\"0.28.2\",\"uid\":\"remmap\"}},\"analytic\":{\"name\":\"MCP039\",\"uid\":\"MCP039\",\"type_id\":1,\"type\":\"Rule\",\"category\":\"mcp\"},\"finding\":{\"uid\":\"023c7268417e280827fdbd0d29115607\",\"title\":\"LangChain Loader Enables Dangerous Deserialization\",\"desc\":\"A LangChain vector-store, prompt, or model loader explicitly enables dangerous deserialization. Loading serialized agent retrieval data or saved components from an untrusted source can execute arbitrary code.\",\"src_url\":\"https://remmap.com/tools#rule-mcp039\",\"types\":[\"OWASP Agentic Top 10: ASI04\",\"OWASP MCP Top 10: MCP04\",\"CWE-502\"]},\"resources\":[{\"name\":\"agent.py\",\"uid\":\"agent.py:1\",\"type\":\"mcp\"}],\"remediation\":{\"desc\":\"\"},\"unmapped\":{\"scanner\":\"mcp\",\"line\":1,\"evidence\":\"\",\"cwe\":[\"CWE-502\"],\"owasp_agentic\":[\"ASI04\"],\"owasp_mcp\":[\"MCP04\"]}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_MCP039_LangchainDangerousLoading",
+    "expected": true,
+    "body": "{\"@timestamp\":\"2026-12-31T13:18:03.769572Z\",\"ecs\":{\"version\":\"8.11.0\"},\"event\":{\"kind\":\"alert\",\"category\":[\"configuration\"],\"type\":[\"info\"],\"module\":\"remmap\",\"action\":\"remmap.scan\",\"severity\":4},\"rule\":{\"id\":\"MCP039\",\"name\":\"LangChain Loader Enables Dangerous Deserialization\",\"category\":\"mcp\",\"reference\":\"https://remmap.com/tools#rule-mcp039\"},\"file\":{\"path\":\"agent.py\",\"line\":1},\"message\":\"A LangChain vector-store, prompt, or model loader explicitly enables dangerous deserialization. Loading serialized agent retrieval data or saved components from an untrusted source can execute arbitrary code.\",\"labels\":{\"remmap_scanner\":\"mcp\"},\"remmap\":{\"version\":\"0.28.2\",\"scanner\":\"mcp\",\"severity\":\"high\",\"evidence\":\"\",\"remediation\":\"\",\"fingerprint\":\"f988cf9b8caccb97\",\"cwe\":[\"CWE-502\"],\"owasp_agentic\":[\"ASI04\"],\"owasp_mcp\":[\"MCP04\"],\"mitre_atlas\":[]}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_MCP039_LangchainDangerousLoading",
+    "expected": true,
+    "body": "{\"class_uid\":2004,\"class_name\":\"Detection Finding\",\"category_uid\":2,\"category_name\":\"Findings\",\"activity_id\":1,\"activity_name\":\"Create\",\"type_uid\":200401,\"time\":1798723083769,\"severity_id\":4,\"severity\":\"High\",\"message\":\"Agent security finding\",\"metadata\":{\"version\":\"1.3.0\",\"product\":{\"name\":\"RemMap Watch\",\"vendor_name\":\"RemMap\",\"version\":\"0.28.2\"}},\"device\":{\"hostname\":\"agent-host.example.org\",\"os\":{\"name\":\"Darwin\",\"type\":\"arm64\"}},\"finding_info\":{\"uid\":\"MCP039\",\"title\":\"LangChain Loader Enables Dangerous Deserialization\",\"desc\":\"Agent security finding\"},\"resources\":[{\"name\":\"agent.py\",\"type\":\"ai_artifact\"}],\"unmapped\":{\"remmap.event_category\":\"security_rule_findings\",\"mitre_atlas\":[],\"owasp\":[],\"otel_genai\":{}}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_MCP039_LangchainDangerousLoading",
+    "expected": true,
+    "body": "{\"@timestamp\":\"2026-12-31T13:18:03.769589Z\",\"ecs\":{\"version\":\"8.11.0\"},\"event\":{\"kind\":\"event\",\"category\":[\"configuration\"],\"type\":[\"change\"],\"module\":\"remmap.watch\",\"action\":\"Create\",\"severity\":4},\"rule\":{\"id\":\"MCP039\",\"name\":\"LangChain Loader Enables Dangerous Deserialization\"},\"message\":\"Agent security finding\",\"remmap\":{\"watch_category\":null,\"severity\":\"High\",\"ocsf_class_uid\":2004,\"details\":{\"remmap.event_category\":\"security_rule_findings\",\"mitre_atlas\":[],\"owasp\":[],\"otel_genai\":{}}}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_MCP039_LangchainDangerousLoading",
+    "expected": true,
+    "body": "{\"timestamp\":\"2026-12-31T13:18:03Z\",\"sourcetype\":\"remmap:sarif\",\"scanner_vendor\":\"RemMap\",\"scanner_tool\":\"RemMap\",\"scanner_version\":\"0.28.2\",\"rule_id\":\"MCP039\",\"rule_name\":\"MCP039\",\"severity\":\"high\",\"sarif_level\":\"error\",\"file_path\":\"agent.py\",\"line\":1,\"message\":\"LangChain Loader Enables Dangerous Deserialization: A LangChain vector-store, prompt, or model loader explicitly enables dangerous deserialization. Loading serialized agent retrieval data or saved components from an untrusted source can execute arbitrary code.\"}",
+    "response": null
+  },
+  {
+    "notice": "Agent_MCP039_LangchainDangerousLoading",
+    "expected": true,
+    "body": "{\"@timestamp\":\"2026-12-31T13:18:03Z\",\"event\":{\"kind\":\"alert\",\"category\":[\"vulnerability\"],\"type\":[\"info\"],\"module\":\"remmap_ai_security\",\"dataset\":\"remmap_ai_security.sarif_findings\",\"severity\":80},\"rule\":{\"id\":\"MCP039\",\"name\":\"MCP039\",\"ruleset\":\"RemMap\",\"category\":\"ai-security\"},\"vulnerability\":{\"severity\":\"high\",\"description\":\"LangChain Loader Enables Dangerous Deserialization: A LangChain vector-store, prompt, or model loader explicitly enables dangerous deserialization. Loading serialized agent retrieval data or saved components from an untrusted source can execute arbitrary code.\",\"scanner\":{\"vendor\":\"RemMap\"}},\"file\":{\"path\":\"agent.py\"},\"remmap\":{\"sarif\":{\"line\":1,\"tool_version\":\"0.28.2\"}}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_MCP039_LangchainDangerousLoading",
+    "expected": true,
+    "body": "{\"process\":{\"command_line\":\"python3 -c langchain.load_local allow_dangerous_deserialization=True\"}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_MCP039_LangchainDangerousLoading",
+    "expected": true,
+    "body": "{}",
+    "response": "{\"rule_id\":\"MCP039\",\"scanner\":\"mcp\",\"title\":\"LangChain Loader Enables Dangerous Deserialization\",\"message\":\"A LangChain vector-store, prompt, or model loader explicitly enables dangerous deserialization. Loading serialized agent retrieval data or saved components from an untrusted source can execute arbitrary code.\",\"severity\":\"high\",\"target\":\"agent.py\",\"line\":1,\"evidence\":\"\",\"remediation\":\"\",\"cwe\":[\"CWE-502\"],\"owasp_agentic\":[\"ASI04\"],\"owasp_mcp\":[\"MCP04\"],\"mitre_atlas\":[],\"eu_ai_act\":[\"Art. 14\",\"Art. 15\"],\"help_uri\":\"https://remmap.com/tools#rule-mcp039\",\"metadata\":{}}"
+  },
+  {
+    "notice": "Agent_MCP039_LangchainDangerousLoading",
+    "expected": false,
+    "body": "{\"rule_id\":\"MCP029\",\"scanner\":\"mcp\",\"title\":\"HTTP MCP Server Bound to All Network Interfaces Without Auth or Host/Origin Validation\",\"message\":\"An HTTP, SSE, or Streamable HTTP MCP server listens on every network interface (0.0.0.0, ::, an empty host, or a default of all interfaces) and either requires no authentication or does not validate Host/Origin headers, exposing agent tools to the network and to DNS rebinding.\",\"severity\":\"high\",\"target\":\"agent.py\",\"line\":1,\"evidence\":\"\",\"remediation\":\"\",\"cwe\":[\"CWE-1327\",\"CWE-306\"],\"owasp_agentic\":[\"ASI02\",\"ASI04\"],\"owasp_mcp\":[\"MCP07\"],\"mitre_atlas\":[],\"eu_ai_act\":[\"Art. 14\",\"Art. 15\"],\"help_uri\":\"https://remmap.com/tools#rule-mcp029\",\"metadata\":{}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_MCP039_LangchainDangerousLoading",
+    "expected": false,
+    "body": "{\"rule_id\":\"MCP039\",\"scanner\":\"mcp\",\"title\":\"LangChain Loader Enables Dangerous Deserialization\",\"message\":\"A LangChain vector-store, prompt, or model loader explicitly enables dangerous deserialization. Loading serialized agent retrieval data or saved components from an untrusted source can execute arbitrary code.\",\"severity\":\"high\",\"target\":\"agent.py\",\"line\":1,\"evidence\":\"\",\"remediation\":\"\",\"cwe\":[\"CWE-502\"],\"owasp_agentic\":[\"ASI04\"],\"owasp_mcp\":[\"MCP04\"],\"mitre_atlas\":[],\"eu_ai_act\":[\"Art. 14\",\"Art. 15\"],\"help_uri\":\"https://remmap.com/tools#rule-mcp039\",\"metadata\":{\"baselined\":true}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_MCP039_LangchainDangerousLoading",
+    "expected": false,
+    "body": "{\"rule\":{\"id\":\"MCP039\"},\"event\":{\"module\":\"other\"}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_MCP039_LangchainDangerousLoading",
+    "expected": false,
+    "body": "{\"process\":{\"command_line\":\"python3 -c langchain allow_dangerous_deserialization=False\"}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_MCP040_LanggraphCheckpointDeserialization",
+    "expected": true,
+    "body": "{\"rule_id\":\"MCP040\",\"scanner\":\"mcp\",\"title\":\"LangGraph Checkpoint Serializer Enables Unrestricted Deserialization\",\"message\":\"A LangGraph JsonPlusSerializer explicitly enables pickle fallback or unrestricted JSON module loading. Restoring modified agent checkpoints can execute code or instantiate unsafe objects.\",\"severity\":\"high\",\"target\":\"agent.py\",\"line\":1,\"evidence\":\"\",\"remediation\":\"\",\"cwe\":[\"CWE-502\"],\"owasp_agentic\":[\"ASI04\"],\"owasp_mcp\":[],\"mitre_atlas\":[],\"eu_ai_act\":[\"Art. 14\",\"Art. 15\"],\"help_uri\":\"https://remmap.com/tools#rule-mcp040\",\"metadata\":{}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_MCP040_LanggraphCheckpointDeserialization",
+    "expected": true,
+    "body": "{\"class_uid\":2001,\"class_name\":\"Security Finding\",\"category_uid\":2,\"category_name\":\"Findings\",\"activity_id\":1,\"activity_name\":\"Create\",\"type_uid\":200101,\"type_name\":\"Security Finding: Create\",\"severity_id\":4,\"severity\":\"High\",\"status_id\":1,\"status\":\"New\",\"time\":1798723083769,\"time_dt\":\"2026-12-31T13:18:03.769Z\",\"metadata\":{\"version\":\"1.3.0\",\"uid\":\"ef24a24e3849773949eedae0f61442b9\",\"product\":{\"name\":\"RemMap\",\"vendor_name\":\"RemMap\",\"version\":\"0.28.2\",\"uid\":\"remmap\"}},\"analytic\":{\"name\":\"MCP040\",\"uid\":\"MCP040\",\"type_id\":1,\"type\":\"Rule\",\"category\":\"mcp\"},\"finding\":{\"uid\":\"ef24a24e3849773949eedae0f61442b9\",\"title\":\"LangGraph Checkpoint Serializer Enables Unrestricted Deserialization\",\"desc\":\"A LangGraph JsonPlusSerializer explicitly enables pickle fallback or unrestricted JSON module loading. Restoring modified agent checkpoints can execute code or instantiate unsafe objects.\",\"src_url\":\"https://remmap.com/tools#rule-mcp040\",\"types\":[\"OWASP Agentic Top 10: ASI04\",\"CWE-502\"]},\"resources\":[{\"name\":\"agent.py\",\"uid\":\"agent.py:1\",\"type\":\"mcp\"}],\"remediation\":{\"desc\":\"\"},\"unmapped\":{\"scanner\":\"mcp\",\"line\":1,\"evidence\":\"\",\"cwe\":[\"CWE-502\"],\"owasp_agentic\":[\"ASI04\"],\"owasp_mcp\":[]}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_MCP040_LanggraphCheckpointDeserialization",
+    "expected": true,
+    "body": "{\"@timestamp\":\"2026-12-31T13:18:03.769753Z\",\"ecs\":{\"version\":\"8.11.0\"},\"event\":{\"kind\":\"alert\",\"category\":[\"configuration\"],\"type\":[\"info\"],\"module\":\"remmap\",\"action\":\"remmap.scan\",\"severity\":4},\"rule\":{\"id\":\"MCP040\",\"name\":\"LangGraph Checkpoint Serializer Enables Unrestricted Deserialization\",\"category\":\"mcp\",\"reference\":\"https://remmap.com/tools#rule-mcp040\"},\"file\":{\"path\":\"agent.py\",\"line\":1},\"message\":\"A LangGraph JsonPlusSerializer explicitly enables pickle fallback or unrestricted JSON module loading. Restoring modified agent checkpoints can execute code or instantiate unsafe objects.\",\"labels\":{\"remmap_scanner\":\"mcp\"},\"remmap\":{\"version\":\"0.28.2\",\"scanner\":\"mcp\",\"severity\":\"high\",\"evidence\":\"\",\"remediation\":\"\",\"fingerprint\":\"6d8ea89fd022f09f\",\"cwe\":[\"CWE-502\"],\"owasp_agentic\":[\"ASI04\"],\"owasp_mcp\":[],\"mitre_atlas\":[]}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_MCP040_LanggraphCheckpointDeserialization",
+    "expected": true,
+    "body": "{\"class_uid\":2004,\"class_name\":\"Detection Finding\",\"category_uid\":2,\"category_name\":\"Findings\",\"activity_id\":1,\"activity_name\":\"Create\",\"type_uid\":200401,\"time\":1798723083769,\"severity_id\":4,\"severity\":\"High\",\"message\":\"Agent security finding\",\"metadata\":{\"version\":\"1.3.0\",\"product\":{\"name\":\"RemMap Watch\",\"vendor_name\":\"RemMap\",\"version\":\"0.28.2\"}},\"device\":{\"hostname\":\"agent-host.example.org\",\"os\":{\"name\":\"Darwin\",\"type\":\"arm64\"}},\"finding_info\":{\"uid\":\"MCP040\",\"title\":\"LangGraph Checkpoint Serializer Enables Unrestricted Deserialization\",\"desc\":\"Agent security finding\"},\"resources\":[{\"name\":\"agent.py\",\"type\":\"ai_artifact\"}],\"unmapped\":{\"remmap.event_category\":\"security_rule_findings\",\"mitre_atlas\":[],\"owasp\":[],\"otel_genai\":{}}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_MCP040_LanggraphCheckpointDeserialization",
+    "expected": true,
+    "body": "{\"@timestamp\":\"2026-12-31T13:18:03.769770Z\",\"ecs\":{\"version\":\"8.11.0\"},\"event\":{\"kind\":\"event\",\"category\":[\"configuration\"],\"type\":[\"change\"],\"module\":\"remmap.watch\",\"action\":\"Create\",\"severity\":4},\"rule\":{\"id\":\"MCP040\",\"name\":\"LangGraph Checkpoint Serializer Enables Unrestricted Deserialization\"},\"message\":\"Agent security finding\",\"remmap\":{\"watch_category\":null,\"severity\":\"High\",\"ocsf_class_uid\":2004,\"details\":{\"remmap.event_category\":\"security_rule_findings\",\"mitre_atlas\":[],\"owasp\":[],\"otel_genai\":{}}}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_MCP040_LanggraphCheckpointDeserialization",
+    "expected": true,
+    "body": "{\"timestamp\":\"2026-12-31T13:18:03Z\",\"sourcetype\":\"remmap:sarif\",\"scanner_vendor\":\"RemMap\",\"scanner_tool\":\"RemMap\",\"scanner_version\":\"0.28.2\",\"rule_id\":\"MCP040\",\"rule_name\":\"MCP040\",\"severity\":\"high\",\"sarif_level\":\"error\",\"file_path\":\"agent.py\",\"line\":1,\"message\":\"LangGraph Checkpoint Serializer Enables Unrestricted Deserialization: A LangGraph JsonPlusSerializer explicitly enables pickle fallback or unrestricted JSON module loading. Restoring modified agent checkpoints can execute code or instantiate unsafe objects.\"}",
+    "response": null
+  },
+  {
+    "notice": "Agent_MCP040_LanggraphCheckpointDeserialization",
+    "expected": true,
+    "body": "{\"@timestamp\":\"2026-12-31T13:18:03Z\",\"event\":{\"kind\":\"alert\",\"category\":[\"vulnerability\"],\"type\":[\"info\"],\"module\":\"remmap_ai_security\",\"dataset\":\"remmap_ai_security.sarif_findings\",\"severity\":80},\"rule\":{\"id\":\"MCP040\",\"name\":\"MCP040\",\"ruleset\":\"RemMap\",\"category\":\"ai-security\"},\"vulnerability\":{\"severity\":\"high\",\"description\":\"LangGraph Checkpoint Serializer Enables Unrestricted Deserialization: A LangGraph JsonPlusSerializer explicitly enables pickle fallback or unrestricted JSON module loading. Restoring modified agent checkpoints can execute code or instantiate unsafe objects.\",\"scanner\":{\"vendor\":\"RemMap\"}},\"file\":{\"path\":\"agent.py\"},\"remmap\":{\"sarif\":{\"line\":1,\"tool_version\":\"0.28.2\"}}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_MCP040_LanggraphCheckpointDeserialization",
+    "expected": true,
+    "body": "{\"process\":{\"command_line\":\"python3 -c langgraph.checkpoint.serde.jsonplus.JsonPlusSerializer(pickle_fallback=True)\"}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_MCP040_LanggraphCheckpointDeserialization",
+    "expected": true,
+    "body": "{\"process\":{\"command_line\":\"python3 -c langgraph.checkpoint.serde.jsonplus.JsonPlusSerializer(allowed_json_modules=True)\"}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_MCP040_LanggraphCheckpointDeserialization",
+    "expected": true,
+    "body": "{\"service\":{\"name\":\"langgraph\"},\"event\":{\"action\":\"checkpoint_configuration\"},\"labels\":{\"checkpoint_policy\":\"pickle_fallback\"}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_MCP040_LanggraphCheckpointDeserialization",
+    "expected": true,
+    "body": "{\"service\":{\"name\":\"langgraph\"},\"event\":{\"action\":\"checkpoint_configuration\"},\"labels\":{\"checkpoint_policy\":\"unrestricted_json_modules\"}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_MCP040_LanggraphCheckpointDeserialization",
+    "expected": true,
+    "body": "{}",
+    "response": "{\"rule_id\":\"MCP040\",\"scanner\":\"mcp\",\"title\":\"LangGraph Checkpoint Serializer Enables Unrestricted Deserialization\",\"message\":\"A LangGraph JsonPlusSerializer explicitly enables pickle fallback or unrestricted JSON module loading. Restoring modified agent checkpoints can execute code or instantiate unsafe objects.\",\"severity\":\"high\",\"target\":\"agent.py\",\"line\":1,\"evidence\":\"\",\"remediation\":\"\",\"cwe\":[\"CWE-502\"],\"owasp_agentic\":[\"ASI04\"],\"owasp_mcp\":[],\"mitre_atlas\":[],\"eu_ai_act\":[\"Art. 14\",\"Art. 15\"],\"help_uri\":\"https://remmap.com/tools#rule-mcp040\",\"metadata\":{}}"
+  },
+  {
+    "notice": "Agent_MCP040_LanggraphCheckpointDeserialization",
+    "expected": false,
+    "body": "{\"rule_id\":\"MCP029\",\"scanner\":\"mcp\",\"title\":\"HTTP MCP Server Bound to All Network Interfaces Without Auth or Host/Origin Validation\",\"message\":\"An HTTP, SSE, or Streamable HTTP MCP server listens on every network interface (0.0.0.0, ::, an empty host, or a default of all interfaces) and either requires no authentication or does not validate Host/Origin headers, exposing agent tools to the network and to DNS rebinding.\",\"severity\":\"high\",\"target\":\"agent.py\",\"line\":1,\"evidence\":\"\",\"remediation\":\"\",\"cwe\":[\"CWE-1327\",\"CWE-306\"],\"owasp_agentic\":[\"ASI02\",\"ASI04\"],\"owasp_mcp\":[\"MCP07\"],\"mitre_atlas\":[],\"eu_ai_act\":[\"Art. 14\",\"Art. 15\"],\"help_uri\":\"https://remmap.com/tools#rule-mcp029\",\"metadata\":{}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_MCP040_LanggraphCheckpointDeserialization",
+    "expected": false,
+    "body": "{\"rule_id\":\"MCP040\",\"scanner\":\"mcp\",\"title\":\"LangGraph Checkpoint Serializer Enables Unrestricted Deserialization\",\"message\":\"A LangGraph JsonPlusSerializer explicitly enables pickle fallback or unrestricted JSON module loading. Restoring modified agent checkpoints can execute code or instantiate unsafe objects.\",\"severity\":\"high\",\"target\":\"agent.py\",\"line\":1,\"evidence\":\"\",\"remediation\":\"\",\"cwe\":[\"CWE-502\"],\"owasp_agentic\":[\"ASI04\"],\"owasp_mcp\":[],\"mitre_atlas\":[],\"eu_ai_act\":[\"Art. 14\",\"Art. 15\"],\"help_uri\":\"https://remmap.com/tools#rule-mcp040\",\"metadata\":{\"baselined\":true}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_MCP040_LanggraphCheckpointDeserialization",
+    "expected": false,
+    "body": "{\"rule\":{\"id\":\"MCP040\"},\"event\":{\"module\":\"other\"}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_MCP040_LanggraphCheckpointDeserialization",
+    "expected": false,
+    "body": "{\"process\":{\"command_line\":\"python3 -c langgraph.checkpoint.serde.jsonplus.JsonPlusSerializer(pickle_fallback=False)\"}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_MCP040_LanggraphCheckpointDeserialization",
+    "expected": false,
+    "body": "{\"process\":{\"command_line\":\"python3 -c JsonPlusSerializer(allowed_json_modules=False)\"}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_MCP040_LanggraphCheckpointDeserialization",
+    "expected": false,
+    "body": "{\"service\":{\"name\":\"langgraph\"},\"event\":{\"action\":\"checkpoint_configuration\"},\"labels\":{\"checkpoint_policy\":\"restricted\"}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_MCP040_LanggraphCheckpointDeserialization",
+    "expected": false,
+    "body": "{\"service\":{\"name\":\"other\"},\"event\":{\"action\":\"checkpoint_configuration\"},\"labels\":{\"checkpoint_policy\":\"pickle_fallback\"}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_MCP041_AgentToolApprovalDisabled",
+    "expected": true,
+    "body": "{\"rule_id\":\"MCP041\",\"scanner\":\"mcp\",\"title\":\"Agent Code Disables Approval for All Tool Calls\",\"message\":\"Agent application code sets a blanket permission policy that allows every tool call without user approval. Untrusted content can then influence actions that modify data or execute commands.\",\"severity\":\"high\",\"target\":\"agent.py\",\"line\":1,\"evidence\":\"\",\"remediation\":\"\",\"cwe\":[\"CWE-862\"],\"owasp_agentic\":[\"ASI02\"],\"owasp_mcp\":[\"MCP02\"],\"mitre_atlas\":[],\"eu_ai_act\":[\"Art. 14\",\"Art. 15\"],\"help_uri\":\"https://remmap.com/tools#rule-mcp041\",\"metadata\":{}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_MCP041_AgentToolApprovalDisabled",
+    "expected": true,
+    "body": "{\"class_uid\":2001,\"class_name\":\"Security Finding\",\"category_uid\":2,\"category_name\":\"Findings\",\"activity_id\":1,\"activity_name\":\"Create\",\"type_uid\":200101,\"type_name\":\"Security Finding: Create\",\"severity_id\":4,\"severity\":\"High\",\"status_id\":1,\"status\":\"New\",\"time\":1798723083769,\"time_dt\":\"2026-12-31T13:18:03.769Z\",\"metadata\":{\"version\":\"1.3.0\",\"uid\":\"b3493cf0b777af46979199f8aec66d30\",\"product\":{\"name\":\"RemMap\",\"vendor_name\":\"RemMap\",\"version\":\"0.28.2\",\"uid\":\"remmap\"}},\"analytic\":{\"name\":\"MCP041\",\"uid\":\"MCP041\",\"type_id\":1,\"type\":\"Rule\",\"category\":\"mcp\"},\"finding\":{\"uid\":\"b3493cf0b777af46979199f8aec66d30\",\"title\":\"Agent Code Disables Approval for All Tool Calls\",\"desc\":\"Agent application code sets a blanket permission policy that allows every tool call without user approval. Untrusted content can then influence actions that modify data or execute commands.\",\"src_url\":\"https://remmap.com/tools#rule-mcp041\",\"types\":[\"OWASP Agentic Top 10: ASI02\",\"OWASP MCP Top 10: MCP02\",\"CWE-862\"]},\"resources\":[{\"name\":\"agent.py\",\"uid\":\"agent.py:1\",\"type\":\"mcp\"}],\"remediation\":{\"desc\":\"\"},\"unmapped\":{\"scanner\":\"mcp\",\"line\":1,\"evidence\":\"\",\"cwe\":[\"CWE-862\"],\"owasp_agentic\":[\"ASI02\"],\"owasp_mcp\":[\"MCP02\"]}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_MCP041_AgentToolApprovalDisabled",
+    "expected": true,
+    "body": "{\"@timestamp\":\"2026-12-31T13:18:03.769929Z\",\"ecs\":{\"version\":\"8.11.0\"},\"event\":{\"kind\":\"alert\",\"category\":[\"configuration\"],\"type\":[\"info\"],\"module\":\"remmap\",\"action\":\"remmap.scan\",\"severity\":4},\"rule\":{\"id\":\"MCP041\",\"name\":\"Agent Code Disables Approval for All Tool Calls\",\"category\":\"mcp\",\"reference\":\"https://remmap.com/tools#rule-mcp041\"},\"file\":{\"path\":\"agent.py\",\"line\":1},\"message\":\"Agent application code sets a blanket permission policy that allows every tool call without user approval. Untrusted content can then influence actions that modify data or execute commands.\",\"labels\":{\"remmap_scanner\":\"mcp\"},\"remmap\":{\"version\":\"0.28.2\",\"scanner\":\"mcp\",\"severity\":\"high\",\"evidence\":\"\",\"remediation\":\"\",\"fingerprint\":\"647bdeb0bed07d07\",\"cwe\":[\"CWE-862\"],\"owasp_agentic\":[\"ASI02\"],\"owasp_mcp\":[\"MCP02\"],\"mitre_atlas\":[]}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_MCP041_AgentToolApprovalDisabled",
+    "expected": true,
+    "body": "{\"class_uid\":2004,\"class_name\":\"Detection Finding\",\"category_uid\":2,\"category_name\":\"Findings\",\"activity_id\":1,\"activity_name\":\"Create\",\"type_uid\":200401,\"time\":1798723083769,\"severity_id\":4,\"severity\":\"High\",\"message\":\"Agent security finding\",\"metadata\":{\"version\":\"1.3.0\",\"product\":{\"name\":\"RemMap Watch\",\"vendor_name\":\"RemMap\",\"version\":\"0.28.2\"}},\"device\":{\"hostname\":\"agent-host.example.org\",\"os\":{\"name\":\"Darwin\",\"type\":\"arm64\"}},\"finding_info\":{\"uid\":\"MCP041\",\"title\":\"Agent Code Disables Approval for All Tool Calls\",\"desc\":\"Agent security finding\"},\"resources\":[{\"name\":\"agent.py\",\"type\":\"ai_artifact\"}],\"unmapped\":{\"remmap.event_category\":\"security_rule_findings\",\"mitre_atlas\":[],\"owasp\":[],\"otel_genai\":{}}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_MCP041_AgentToolApprovalDisabled",
+    "expected": true,
+    "body": "{\"@timestamp\":\"2026-12-31T13:18:03.769945Z\",\"ecs\":{\"version\":\"8.11.0\"},\"event\":{\"kind\":\"event\",\"category\":[\"configuration\"],\"type\":[\"change\"],\"module\":\"remmap.watch\",\"action\":\"Create\",\"severity\":4},\"rule\":{\"id\":\"MCP041\",\"name\":\"Agent Code Disables Approval for All Tool Calls\"},\"message\":\"Agent security finding\",\"remmap\":{\"watch_category\":null,\"severity\":\"High\",\"ocsf_class_uid\":2004,\"details\":{\"remmap.event_category\":\"security_rule_findings\",\"mitre_atlas\":[],\"owasp\":[],\"otel_genai\":{}}}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_MCP041_AgentToolApprovalDisabled",
+    "expected": true,
+    "body": "{\"timestamp\":\"2026-12-31T13:18:03Z\",\"sourcetype\":\"remmap:sarif\",\"scanner_vendor\":\"RemMap\",\"scanner_tool\":\"RemMap\",\"scanner_version\":\"0.28.2\",\"rule_id\":\"MCP041\",\"rule_name\":\"MCP041\",\"severity\":\"high\",\"sarif_level\":\"error\",\"file_path\":\"agent.py\",\"line\":1,\"message\":\"Agent Code Disables Approval for All Tool Calls: Agent application code sets a blanket permission policy that allows every tool call without user approval. Untrusted content can then influence actions that modify data or execute commands.\"}",
+    "response": null
+  },
+  {
+    "notice": "Agent_MCP041_AgentToolApprovalDisabled",
+    "expected": true,
+    "body": "{\"@timestamp\":\"2026-12-31T13:18:03Z\",\"event\":{\"kind\":\"alert\",\"category\":[\"vulnerability\"],\"type\":[\"info\"],\"module\":\"remmap_ai_security\",\"dataset\":\"remmap_ai_security.sarif_findings\",\"severity\":80},\"rule\":{\"id\":\"MCP041\",\"name\":\"MCP041\",\"ruleset\":\"RemMap\",\"category\":\"ai-security\"},\"vulnerability\":{\"severity\":\"high\",\"description\":\"Agent Code Disables Approval for All Tool Calls: Agent application code sets a blanket permission policy that allows every tool call without user approval. Untrusted content can then influence actions that modify data or execute commands.\",\"scanner\":{\"vendor\":\"RemMap\"}},\"file\":{\"path\":\"agent.py\"},\"remmap\":{\"sarif\":{\"line\":1,\"tool_version\":\"0.28.2\"}}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_MCP041_AgentToolApprovalDisabled",
+    "expected": true,
+    "body": "{\"process\":{\"command_line\":\"claude --permission-mode bypassPermissions\"}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_MCP041_AgentToolApprovalDisabled",
+    "expected": true,
+    "body": "{\"process\":{\"command_line\":\"/usr/local/bin/claude -p review --permission-mode=bypassPermissions\"}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_MCP041_AgentToolApprovalDisabled",
+    "expected": true,
+    "body": "{\"service\":{\"name\":\"claude-agent-sdk\"},\"event\":{\"action\":\"agent_configuration\"},\"labels\":{\"tool_approval\":\"disabled_for_all_tools\"}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_MCP041_AgentToolApprovalDisabled",
+    "expected": true,
+    "body": "{\"service\":{\"name\":\"openai-agents-sdk\"},\"event\":{\"action\":\"agent_configuration\"},\"labels\":{\"tool_approval\":\"disabled_for_all_tools\"}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_MCP041_AgentToolApprovalDisabled",
+    "expected": true,
+    "body": "{}",
+    "response": "{\"rule_id\":\"MCP041\",\"scanner\":\"mcp\",\"title\":\"Agent Code Disables Approval for All Tool Calls\",\"message\":\"Agent application code sets a blanket permission policy that allows every tool call without user approval. Untrusted content can then influence actions that modify data or execute commands.\",\"severity\":\"high\",\"target\":\"agent.py\",\"line\":1,\"evidence\":\"\",\"remediation\":\"\",\"cwe\":[\"CWE-862\"],\"owasp_agentic\":[\"ASI02\"],\"owasp_mcp\":[\"MCP02\"],\"mitre_atlas\":[],\"eu_ai_act\":[\"Art. 14\",\"Art. 15\"],\"help_uri\":\"https://remmap.com/tools#rule-mcp041\",\"metadata\":{}}"
+  },
+  {
+    "notice": "Agent_MCP041_AgentToolApprovalDisabled",
+    "expected": false,
+    "body": "{\"rule_id\":\"MCP029\",\"scanner\":\"mcp\",\"title\":\"HTTP MCP Server Bound to All Network Interfaces Without Auth or Host/Origin Validation\",\"message\":\"An HTTP, SSE, or Streamable HTTP MCP server listens on every network interface (0.0.0.0, ::, an empty host, or a default of all interfaces) and either requires no authentication or does not validate Host/Origin headers, exposing agent tools to the network and to DNS rebinding.\",\"severity\":\"high\",\"target\":\"agent.py\",\"line\":1,\"evidence\":\"\",\"remediation\":\"\",\"cwe\":[\"CWE-1327\",\"CWE-306\"],\"owasp_agentic\":[\"ASI02\",\"ASI04\"],\"owasp_mcp\":[\"MCP07\"],\"mitre_atlas\":[],\"eu_ai_act\":[\"Art. 14\",\"Art. 15\"],\"help_uri\":\"https://remmap.com/tools#rule-mcp029\",\"metadata\":{}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_MCP041_AgentToolApprovalDisabled",
+    "expected": false,
+    "body": "{\"rule_id\":\"MCP041\",\"scanner\":\"mcp\",\"title\":\"Agent Code Disables Approval for All Tool Calls\",\"message\":\"Agent application code sets a blanket permission policy that allows every tool call without user approval. Untrusted content can then influence actions that modify data or execute commands.\",\"severity\":\"high\",\"target\":\"agent.py\",\"line\":1,\"evidence\":\"\",\"remediation\":\"\",\"cwe\":[\"CWE-862\"],\"owasp_agentic\":[\"ASI02\"],\"owasp_mcp\":[\"MCP02\"],\"mitre_atlas\":[],\"eu_ai_act\":[\"Art. 14\",\"Art. 15\"],\"help_uri\":\"https://remmap.com/tools#rule-mcp041\",\"metadata\":{\"baselined\":true}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_MCP041_AgentToolApprovalDisabled",
+    "expected": false,
+    "body": "{\"rule\":{\"id\":\"MCP041\"},\"event\":{\"module\":\"other\"}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_MCP041_AgentToolApprovalDisabled",
+    "expected": false,
+    "body": "{\"process\":{\"command_line\":\"claude --permission-mode default\"}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_MCP041_AgentToolApprovalDisabled",
+    "expected": false,
+    "body": "{\"process\":{\"command_line\":\"echo --permission-mode bypassPermissions\"}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_MCP041_AgentToolApprovalDisabled",
+    "expected": false,
+    "body": "{\"process\":{\"command_line\":\"claude --permission-mode bypassPermissionsExtra\"}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_MCP041_AgentToolApprovalDisabled",
+    "expected": false,
+    "body": "{\"service\":{\"name\":\"openai-agents-sdk\"},\"event\":{\"action\":\"agent_configuration\"},\"labels\":{\"tool_approval\":\"required\"}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_MCP041_AgentToolApprovalDisabled",
+    "expected": false,
+    "body": "{\"service\":{\"name\":\"claude-agent-sdk\"},\"event\":{\"action\":\"agent_configuration\"},\"labels\":{\"tool_approval\":\"selected_read_only_tools\"}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_MDL041_ModelServingPrivilegedRuntime",
+    "expected": true,
+    "body": "{\"rule_id\":\"MDL041\",\"scanner\":\"model\",\"title\":\"Model Serving Runtime Enables Privileged Development or Adapter-Update Mode\",\"message\":\"A deployment or source configuration enables privileged vLLM runtime features: VLLM_ALLOW_RUNTIME_LORA_UPDATING, VLLM_SERVER_DEV_MODE, or VLLM_ALLOW_INSECURE_SERIALIZATION. These settings expose administrative operations, allow runtime model changes, or permit unsafe deserialization.\",\"severity\":\"high\",\"target\":\"agent.py\",\"line\":1,\"evidence\":\"\",\"remediation\":\"\",\"cwe\":[\"CWE-489\",\"CWE-284\"],\"owasp_agentic\":[\"ASI02\"],\"owasp_mcp\":[],\"mitre_atlas\":[],\"eu_ai_act\":[\"Art. 15\"],\"help_uri\":\"https://remmap.com/tools#rule-mdl041\",\"metadata\":{}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_MDL041_ModelServingPrivilegedRuntime",
+    "expected": true,
+    "body": "{\"class_uid\":2001,\"class_name\":\"Security Finding\",\"category_uid\":2,\"category_name\":\"Findings\",\"activity_id\":1,\"activity_name\":\"Create\",\"type_uid\":200101,\"type_name\":\"Security Finding: Create\",\"severity_id\":4,\"severity\":\"High\",\"status_id\":1,\"status\":\"New\",\"time\":1798723083770,\"time_dt\":\"2026-12-31T13:18:03.770Z\",\"metadata\":{\"version\":\"1.3.0\",\"uid\":\"7c79c222722cf44bc5142242f62744ef\",\"product\":{\"name\":\"RemMap\",\"vendor_name\":\"RemMap\",\"version\":\"0.28.2\",\"uid\":\"remmap\"}},\"analytic\":{\"name\":\"MDL041\",\"uid\":\"MDL041\",\"type_id\":1,\"type\":\"Rule\",\"category\":\"model\"},\"finding\":{\"uid\":\"7c79c222722cf44bc5142242f62744ef\",\"title\":\"Model Serving Runtime Enables Privileged Development or Adapter-Update Mode\",\"desc\":\"A deployment or source configuration enables privileged vLLM runtime features: VLLM_ALLOW_RUNTIME_LORA_UPDATING, VLLM_SERVER_DEV_MODE, or VLLM_ALLOW_INSECURE_SERIALIZATION. These settings expose administrative operations, allow runtime model changes, or permit unsafe deserialization.\",\"src_url\":\"https://remmap.com/tools#rule-mdl041\",\"types\":[\"OWASP Agentic Top 10: ASI02\",\"CWE-489\",\"CWE-284\"]},\"resources\":[{\"name\":\"agent.py\",\"uid\":\"agent.py:1\",\"type\":\"model\"}],\"remediation\":{\"desc\":\"\"},\"unmapped\":{\"scanner\":\"model\",\"line\":1,\"evidence\":\"\",\"cwe\":[\"CWE-489\",\"CWE-284\"],\"owasp_agentic\":[\"ASI02\"],\"owasp_mcp\":[]}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_MDL041_ModelServingPrivilegedRuntime",
+    "expected": true,
+    "body": "{\"@timestamp\":\"2026-12-31T13:18:03.770106Z\",\"ecs\":{\"version\":\"8.11.0\"},\"event\":{\"kind\":\"alert\",\"category\":[\"configuration\"],\"type\":[\"info\"],\"module\":\"remmap\",\"action\":\"remmap.scan\",\"severity\":4},\"rule\":{\"id\":\"MDL041\",\"name\":\"Model Serving Runtime Enables Privileged Development or Adapter-Update Mode\",\"category\":\"model\",\"reference\":\"https://remmap.com/tools#rule-mdl041\"},\"file\":{\"path\":\"agent.py\",\"line\":1},\"message\":\"A deployment or source configuration enables privileged vLLM runtime features: VLLM_ALLOW_RUNTIME_LORA_UPDATING, VLLM_SERVER_DEV_MODE, or VLLM_ALLOW_INSECURE_SERIALIZATION. These settings expose administrative operations, allow runtime model changes, or permit unsafe deserialization.\",\"labels\":{\"remmap_scanner\":\"model\"},\"remmap\":{\"version\":\"0.28.2\",\"scanner\":\"model\",\"severity\":\"high\",\"evidence\":\"\",\"remediation\":\"\",\"fingerprint\":\"4623ae220a58d91d\",\"cwe\":[\"CWE-489\",\"CWE-284\"],\"owasp_agentic\":[\"ASI02\"],\"owasp_mcp\":[],\"mitre_atlas\":[]}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_MDL041_ModelServingPrivilegedRuntime",
+    "expected": true,
+    "body": "{\"class_uid\":2004,\"class_name\":\"Detection Finding\",\"category_uid\":2,\"category_name\":\"Findings\",\"activity_id\":1,\"activity_name\":\"Create\",\"type_uid\":200401,\"time\":1798723083770,\"severity_id\":4,\"severity\":\"High\",\"message\":\"Agent security finding\",\"metadata\":{\"version\":\"1.3.0\",\"product\":{\"name\":\"RemMap Watch\",\"vendor_name\":\"RemMap\",\"version\":\"0.28.2\"}},\"device\":{\"hostname\":\"agent-host.example.org\",\"os\":{\"name\":\"Darwin\",\"type\":\"arm64\"}},\"finding_info\":{\"uid\":\"MDL041\",\"title\":\"Model Serving Runtime Enables Privileged Development or Adapter-Update Mode\",\"desc\":\"Agent security finding\"},\"resources\":[{\"name\":\"agent.py\",\"type\":\"ai_artifact\"}],\"unmapped\":{\"remmap.event_category\":\"security_rule_findings\",\"mitre_atlas\":[],\"owasp\":[],\"otel_genai\":{}}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_MDL041_ModelServingPrivilegedRuntime",
+    "expected": true,
+    "body": "{\"@timestamp\":\"2026-12-31T13:18:03.770122Z\",\"ecs\":{\"version\":\"8.11.0\"},\"event\":{\"kind\":\"event\",\"category\":[\"configuration\"],\"type\":[\"change\"],\"module\":\"remmap.watch\",\"action\":\"Create\",\"severity\":4},\"rule\":{\"id\":\"MDL041\",\"name\":\"Model Serving Runtime Enables Privileged Development or Adapter-Update Mode\"},\"message\":\"Agent security finding\",\"remmap\":{\"watch_category\":null,\"severity\":\"High\",\"ocsf_class_uid\":2004,\"details\":{\"remmap.event_category\":\"security_rule_findings\",\"mitre_atlas\":[],\"owasp\":[],\"otel_genai\":{}}}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_MDL041_ModelServingPrivilegedRuntime",
+    "expected": true,
+    "body": "{\"timestamp\":\"2026-12-31T13:18:03Z\",\"sourcetype\":\"remmap:sarif\",\"scanner_vendor\":\"RemMap\",\"scanner_tool\":\"RemMap\",\"scanner_version\":\"0.28.2\",\"rule_id\":\"MDL041\",\"rule_name\":\"MDL041\",\"severity\":\"high\",\"sarif_level\":\"error\",\"file_path\":\"agent.py\",\"line\":1,\"message\":\"Model Serving Runtime Enables Privileged Development or Adapter-Update Mode: A deployment or source configuration enables privileged vLLM runtime features: VLLM_ALLOW_RUNTIME_LORA_UPDATING, VLLM_SERVER_DEV_MODE, or VLLM_ALLOW_INSECURE_SERIALIZATION. These settings expose administrative operations, allow runtime model changes, or permit unsafe deserialization.\"}",
+    "response": null
+  },
+  {
+    "notice": "Agent_MDL041_ModelServingPrivilegedRuntime",
+    "expected": true,
+    "body": "{\"@timestamp\":\"2026-12-31T13:18:03Z\",\"event\":{\"kind\":\"alert\",\"category\":[\"vulnerability\"],\"type\":[\"info\"],\"module\":\"remmap_ai_security\",\"dataset\":\"remmap_ai_security.sarif_findings\",\"severity\":80},\"rule\":{\"id\":\"MDL041\",\"name\":\"MDL041\",\"ruleset\":\"RemMap\",\"category\":\"ai-security\"},\"vulnerability\":{\"severity\":\"high\",\"description\":\"Model Serving Runtime Enables Privileged Development or Adapter-Update Mode: A deployment or source configuration enables privileged vLLM runtime features: VLLM_ALLOW_RUNTIME_LORA_UPDATING, VLLM_SERVER_DEV_MODE, or VLLM_ALLOW_INSECURE_SERIALIZATION. These settings expose administrative operations, allow runtime model changes, or permit unsafe deserialization.\",\"scanner\":{\"vendor\":\"RemMap\"}},\"file\":{\"path\":\"agent.py\"},\"remmap\":{\"sarif\":{\"line\":1,\"tool_version\":\"0.28.2\"}}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_MDL041_ModelServingPrivilegedRuntime",
+    "expected": true,
+    "body": "{\"process\":{\"command_line\":\"env VLLM_ALLOW_RUNTIME_LORA_UPDATING=1 vllm serve example-model\"}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_MDL041_ModelServingPrivilegedRuntime",
+    "expected": true,
+    "body": "{\"process\":{\"command_line\":\"env VLLM_SERVER_DEV_MODE=1 vllm serve example-model\"}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_MDL041_ModelServingPrivilegedRuntime",
+    "expected": true,
+    "body": "{\"process\":{\"command_line\":\"env VLLM_ALLOW_INSECURE_SERIALIZATION=1 vllm serve example-model\"}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_MDL041_ModelServingPrivilegedRuntime",
+    "expected": true,
+    "body": "{}",
+    "response": "{\"rule_id\":\"MDL041\",\"scanner\":\"model\",\"title\":\"Model Serving Runtime Enables Privileged Development or Adapter-Update Mode\",\"message\":\"A deployment or source configuration enables privileged vLLM runtime features: VLLM_ALLOW_RUNTIME_LORA_UPDATING, VLLM_SERVER_DEV_MODE, or VLLM_ALLOW_INSECURE_SERIALIZATION. These settings expose administrative operations, allow runtime model changes, or permit unsafe deserialization.\",\"severity\":\"high\",\"target\":\"agent.py\",\"line\":1,\"evidence\":\"\",\"remediation\":\"\",\"cwe\":[\"CWE-489\",\"CWE-284\"],\"owasp_agentic\":[\"ASI02\"],\"owasp_mcp\":[],\"mitre_atlas\":[],\"eu_ai_act\":[\"Art. 15\"],\"help_uri\":\"https://remmap.com/tools#rule-mdl041\",\"metadata\":{}}"
+  },
+  {
+    "notice": "Agent_MDL041_ModelServingPrivilegedRuntime",
+    "expected": false,
+    "body": "{\"rule_id\":\"MCP029\",\"scanner\":\"mcp\",\"title\":\"HTTP MCP Server Bound to All Network Interfaces Without Auth or Host/Origin Validation\",\"message\":\"An HTTP, SSE, or Streamable HTTP MCP server listens on every network interface (0.0.0.0, ::, an empty host, or a default of all interfaces) and either requires no authentication or does not validate Host/Origin headers, exposing agent tools to the network and to DNS rebinding.\",\"severity\":\"high\",\"target\":\"agent.py\",\"line\":1,\"evidence\":\"\",\"remediation\":\"\",\"cwe\":[\"CWE-1327\",\"CWE-306\"],\"owasp_agentic\":[\"ASI02\",\"ASI04\"],\"owasp_mcp\":[\"MCP07\"],\"mitre_atlas\":[],\"eu_ai_act\":[\"Art. 14\",\"Art. 15\"],\"help_uri\":\"https://remmap.com/tools#rule-mcp029\",\"metadata\":{}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_MDL041_ModelServingPrivilegedRuntime",
+    "expected": false,
+    "body": "{\"rule_id\":\"MDL041\",\"scanner\":\"model\",\"title\":\"Model Serving Runtime Enables Privileged Development or Adapter-Update Mode\",\"message\":\"A deployment or source configuration enables privileged vLLM runtime features: VLLM_ALLOW_RUNTIME_LORA_UPDATING, VLLM_SERVER_DEV_MODE, or VLLM_ALLOW_INSECURE_SERIALIZATION. These settings expose administrative operations, allow runtime model changes, or permit unsafe deserialization.\",\"severity\":\"high\",\"target\":\"agent.py\",\"line\":1,\"evidence\":\"\",\"remediation\":\"\",\"cwe\":[\"CWE-489\",\"CWE-284\"],\"owasp_agentic\":[\"ASI02\"],\"owasp_mcp\":[],\"mitre_atlas\":[],\"eu_ai_act\":[\"Art. 15\"],\"help_uri\":\"https://remmap.com/tools#rule-mdl041\",\"metadata\":{\"baselined\":true}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_MDL041_ModelServingPrivilegedRuntime",
+    "expected": false,
+    "body": "{\"rule\":{\"id\":\"MDL041\"},\"event\":{\"module\":\"other\"}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_MDL041_ModelServingPrivilegedRuntime",
+    "expected": false,
+    "body": "{\"process\":{\"command_line\":\"env VLLM_ALLOW_RUNTIME_LORA_UPDATING=0 vllm serve example-model\"}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_MDL041_ModelServingPrivilegedRuntime",
+    "expected": false,
+    "body": "{\"process\":{\"command_line\":\"env VLLM_SERVER_DEV_MODE=0 vllm serve example-model\"}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_MDL041_ModelServingPrivilegedRuntime",
+    "expected": false,
+    "body": "{\"process\":{\"command_line\":\"env VLLM_ALLOW_INSECURE_SERIALIZATION=0 vllm serve example-model\"}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_MDL042_ModelServingRequestTemplates",
+    "expected": true,
+    "body": "{\"rule_id\":\"MDL042\",\"scanner\":\"model\",\"title\":\"Model Serving Accepts Caller-Supplied Chat Templates\",\"message\":\"A vLLM serving configuration trusts chat templates supplied in requests. Callers can replace the server-controlled conversation template and alter the structure of messages sent to the model.\",\"severity\":\"high\",\"target\":\"agent.py\",\"line\":1,\"evidence\":\"\",\"remediation\":\"\",\"cwe\":[\"CWE-20\",\"CWE-1336\"],\"owasp_agentic\":[\"ASI01\"],\"owasp_mcp\":[],\"mitre_atlas\":[],\"eu_ai_act\":[\"Art. 15\"],\"help_uri\":\"https://remmap.com/tools#rule-mdl042\",\"metadata\":{}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_MDL042_ModelServingRequestTemplates",
+    "expected": true,
+    "body": "{\"class_uid\":2001,\"class_name\":\"Security Finding\",\"category_uid\":2,\"category_name\":\"Findings\",\"activity_id\":1,\"activity_name\":\"Create\",\"type_uid\":200101,\"type_name\":\"Security Finding: Create\",\"severity_id\":4,\"severity\":\"High\",\"status_id\":1,\"status\":\"New\",\"time\":1798723083770,\"time_dt\":\"2026-12-31T13:18:03.770Z\",\"metadata\":{\"version\":\"1.3.0\",\"uid\":\"cdd8ab4eec7c7641319d7ce37f6813ad\",\"product\":{\"name\":\"RemMap\",\"vendor_name\":\"RemMap\",\"version\":\"0.28.2\",\"uid\":\"remmap\"}},\"analytic\":{\"name\":\"MDL042\",\"uid\":\"MDL042\",\"type_id\":1,\"type\":\"Rule\",\"category\":\"model\"},\"finding\":{\"uid\":\"cdd8ab4eec7c7641319d7ce37f6813ad\",\"title\":\"Model Serving Accepts Caller-Supplied Chat Templates\",\"desc\":\"A vLLM serving configuration trusts chat templates supplied in requests. Callers can replace the server-controlled conversation template and alter the structure of messages sent to the model.\",\"src_url\":\"https://remmap.com/tools#rule-mdl042\",\"types\":[\"OWASP Agentic Top 10: ASI01\",\"CWE-20\",\"CWE-1336\"]},\"resources\":[{\"name\":\"agent.py\",\"uid\":\"agent.py:1\",\"type\":\"model\"}],\"remediation\":{\"desc\":\"\"},\"unmapped\":{\"scanner\":\"model\",\"line\":1,\"evidence\":\"\",\"cwe\":[\"CWE-20\",\"CWE-1336\"],\"owasp_agentic\":[\"ASI01\"],\"owasp_mcp\":[]}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_MDL042_ModelServingRequestTemplates",
+    "expected": true,
+    "body": "{\"@timestamp\":\"2026-12-31T13:18:03.770285Z\",\"ecs\":{\"version\":\"8.11.0\"},\"event\":{\"kind\":\"alert\",\"category\":[\"configuration\"],\"type\":[\"info\"],\"module\":\"remmap\",\"action\":\"remmap.scan\",\"severity\":4},\"rule\":{\"id\":\"MDL042\",\"name\":\"Model Serving Accepts Caller-Supplied Chat Templates\",\"category\":\"model\",\"reference\":\"https://remmap.com/tools#rule-mdl042\"},\"file\":{\"path\":\"agent.py\",\"line\":1},\"message\":\"A vLLM serving configuration trusts chat templates supplied in requests. Callers can replace the server-controlled conversation template and alter the structure of messages sent to the model.\",\"labels\":{\"remmap_scanner\":\"model\"},\"remmap\":{\"version\":\"0.28.2\",\"scanner\":\"model\",\"severity\":\"high\",\"evidence\":\"\",\"remediation\":\"\",\"fingerprint\":\"46663ef3f55efffe\",\"cwe\":[\"CWE-20\",\"CWE-1336\"],\"owasp_agentic\":[\"ASI01\"],\"owasp_mcp\":[],\"mitre_atlas\":[]}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_MDL042_ModelServingRequestTemplates",
+    "expected": true,
+    "body": "{\"class_uid\":2004,\"class_name\":\"Detection Finding\",\"category_uid\":2,\"category_name\":\"Findings\",\"activity_id\":1,\"activity_name\":\"Create\",\"type_uid\":200401,\"time\":1798723083770,\"severity_id\":4,\"severity\":\"High\",\"message\":\"Agent security finding\",\"metadata\":{\"version\":\"1.3.0\",\"product\":{\"name\":\"RemMap Watch\",\"vendor_name\":\"RemMap\",\"version\":\"0.28.2\"}},\"device\":{\"hostname\":\"agent-host.example.org\",\"os\":{\"name\":\"Darwin\",\"type\":\"arm64\"}},\"finding_info\":{\"uid\":\"MDL042\",\"title\":\"Model Serving Accepts Caller-Supplied Chat Templates\",\"desc\":\"Agent security finding\"},\"resources\":[{\"name\":\"agent.py\",\"type\":\"ai_artifact\"}],\"unmapped\":{\"remmap.event_category\":\"security_rule_findings\",\"mitre_atlas\":[],\"owasp\":[],\"otel_genai\":{}}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_MDL042_ModelServingRequestTemplates",
+    "expected": true,
+    "body": "{\"@timestamp\":\"2026-12-31T13:18:03.770301Z\",\"ecs\":{\"version\":\"8.11.0\"},\"event\":{\"kind\":\"event\",\"category\":[\"configuration\"],\"type\":[\"change\"],\"module\":\"remmap.watch\",\"action\":\"Create\",\"severity\":4},\"rule\":{\"id\":\"MDL042\",\"name\":\"Model Serving Accepts Caller-Supplied Chat Templates\"},\"message\":\"Agent security finding\",\"remmap\":{\"watch_category\":null,\"severity\":\"High\",\"ocsf_class_uid\":2004,\"details\":{\"remmap.event_category\":\"security_rule_findings\",\"mitre_atlas\":[],\"owasp\":[],\"otel_genai\":{}}}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_MDL042_ModelServingRequestTemplates",
+    "expected": true,
+    "body": "{\"timestamp\":\"2026-12-31T13:18:03Z\",\"sourcetype\":\"remmap:sarif\",\"scanner_vendor\":\"RemMap\",\"scanner_tool\":\"RemMap\",\"scanner_version\":\"0.28.2\",\"rule_id\":\"MDL042\",\"rule_name\":\"MDL042\",\"severity\":\"high\",\"sarif_level\":\"error\",\"file_path\":\"agent.py\",\"line\":1,\"message\":\"Model Serving Accepts Caller-Supplied Chat Templates: A vLLM serving configuration trusts chat templates supplied in requests. Callers can replace the server-controlled conversation template and alter the structure of messages sent to the model.\"}",
+    "response": null
+  },
+  {
+    "notice": "Agent_MDL042_ModelServingRequestTemplates",
+    "expected": true,
+    "body": "{\"@timestamp\":\"2026-12-31T13:18:03Z\",\"event\":{\"kind\":\"alert\",\"category\":[\"vulnerability\"],\"type\":[\"info\"],\"module\":\"remmap_ai_security\",\"dataset\":\"remmap_ai_security.sarif_findings\",\"severity\":80},\"rule\":{\"id\":\"MDL042\",\"name\":\"MDL042\",\"ruleset\":\"RemMap\",\"category\":\"ai-security\"},\"vulnerability\":{\"severity\":\"high\",\"description\":\"Model Serving Accepts Caller-Supplied Chat Templates: A vLLM serving configuration trusts chat templates supplied in requests. Callers can replace the server-controlled conversation template and alter the structure of messages sent to the model.\",\"scanner\":{\"vendor\":\"RemMap\"}},\"file\":{\"path\":\"agent.py\"},\"remmap\":{\"sarif\":{\"line\":1,\"tool_version\":\"0.28.2\"}}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_MDL042_ModelServingRequestTemplates",
+    "expected": true,
+    "body": "{\"process\":{\"command_line\":\"vllm serve example-model --trust-request-chat-template\"}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_MDL042_ModelServingRequestTemplates",
+    "expected": true,
+    "body": "{}",
+    "response": "{\"rule_id\":\"MDL042\",\"scanner\":\"model\",\"title\":\"Model Serving Accepts Caller-Supplied Chat Templates\",\"message\":\"A vLLM serving configuration trusts chat templates supplied in requests. Callers can replace the server-controlled conversation template and alter the structure of messages sent to the model.\",\"severity\":\"high\",\"target\":\"agent.py\",\"line\":1,\"evidence\":\"\",\"remediation\":\"\",\"cwe\":[\"CWE-20\",\"CWE-1336\"],\"owasp_agentic\":[\"ASI01\"],\"owasp_mcp\":[],\"mitre_atlas\":[],\"eu_ai_act\":[\"Art. 15\"],\"help_uri\":\"https://remmap.com/tools#rule-mdl042\",\"metadata\":{}}"
+  },
+  {
+    "notice": "Agent_MDL042_ModelServingRequestTemplates",
+    "expected": false,
+    "body": "{\"rule_id\":\"MCP029\",\"scanner\":\"mcp\",\"title\":\"HTTP MCP Server Bound to All Network Interfaces Without Auth or Host/Origin Validation\",\"message\":\"An HTTP, SSE, or Streamable HTTP MCP server listens on every network interface (0.0.0.0, ::, an empty host, or a default of all interfaces) and either requires no authentication or does not validate Host/Origin headers, exposing agent tools to the network and to DNS rebinding.\",\"severity\":\"high\",\"target\":\"agent.py\",\"line\":1,\"evidence\":\"\",\"remediation\":\"\",\"cwe\":[\"CWE-1327\",\"CWE-306\"],\"owasp_agentic\":[\"ASI02\",\"ASI04\"],\"owasp_mcp\":[\"MCP07\"],\"mitre_atlas\":[],\"eu_ai_act\":[\"Art. 14\",\"Art. 15\"],\"help_uri\":\"https://remmap.com/tools#rule-mcp029\",\"metadata\":{}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_MDL042_ModelServingRequestTemplates",
+    "expected": false,
+    "body": "{\"rule_id\":\"MDL042\",\"scanner\":\"model\",\"title\":\"Model Serving Accepts Caller-Supplied Chat Templates\",\"message\":\"A vLLM serving configuration trusts chat templates supplied in requests. Callers can replace the server-controlled conversation template and alter the structure of messages sent to the model.\",\"severity\":\"high\",\"target\":\"agent.py\",\"line\":1,\"evidence\":\"\",\"remediation\":\"\",\"cwe\":[\"CWE-20\",\"CWE-1336\"],\"owasp_agentic\":[\"ASI01\"],\"owasp_mcp\":[],\"mitre_atlas\":[],\"eu_ai_act\":[\"Art. 15\"],\"help_uri\":\"https://remmap.com/tools#rule-mdl042\",\"metadata\":{\"baselined\":true}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_MDL042_ModelServingRequestTemplates",
+    "expected": false,
+    "body": "{\"rule\":{\"id\":\"MDL042\"},\"event\":{\"module\":\"other\"}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_MDL042_ModelServingRequestTemplates",
+    "expected": false,
+    "body": "{\"process\":{\"command_line\":\"vllm serve example-model --trust-request-chat-template=false\"}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_MDL042_ModelServingRequestTemplates",
+    "expected": false,
+    "body": "{\"process\":{\"command_line\":\"vllm serve example-model --no-trust-request-chat-template\"}}",
+    "response": null
+  },
+  {
+    "notice": "PulumiMcpProviderSchema",
+    "expected": true,
+    "body": "{\"service\":{\"name\":\"pulumi-mcp-server\"},\"event\":{\"action\":\"process_start\"},\"process\":{\"command_line\":\"pulumi package get-schema example-provider\"}}",
+    "response": null
+  },
+  {
+    "notice": "PulumiMcpProviderSchema",
+    "expected": true,
+    "body": "{\"service\":{\"name\":\"pulumi-mcp-server\"},\"event\":{\"action\":\"tool_call\"},\"process\":{\"command_line\":\"pulumi package get-schema --example\"}}",
+    "response": null
+  },
+  {
+    "notice": "PulumiMcpProviderSchema",
+    "expected": true,
+    "body": "{\"labels\":{\"parent_service\":\"pulumi-mcp-server\"},\"process\":{\"command_line\":\"pulumi package get-schema example-provider\"}}",
+    "response": null
+  },
+  {
+    "notice": "PulumiMcpProviderSchema",
+    "expected": true,
+    "body": "{}",
+    "response": "{\"service\":{\"name\":\"pulumi-mcp-server\"},\"event\":{\"action\":\"process_start\"},\"process\":{\"command_line\":\"pulumi package get-schema example-provider\"}}"
+  },
+  {
+    "notice": "PulumiMcpProviderSchema",
+    "expected": false,
+    "body": "{\"service\":{\"name\":\"pulumi-cli\"},\"event\":{\"action\":\"process_start\"},\"process\":{\"command_line\":\"pulumi package get-schema example-provider\"}}",
+    "response": null
+  },
+  {
+    "notice": "PulumiMcpProviderSchema",
+    "expected": false,
+    "body": "{\"service\":{\"name\":\"pulumi-mcp-server\"},\"event\":{\"action\":\"process_start\"},\"process\":{\"command_line\":\"pulumi stack ls\"}}",
+    "response": null
+  },
+  {
+    "notice": "PulumiMcpProviderSchema",
+    "expected": false,
+    "body": "{\"labels\":{\"parent_service\":\"other\"},\"process\":{\"command_line\":\"pulumi package get-schema example-provider\"}}",
+    "response": null
+  },
+  {
+    "notice": "GodotMcpScriptPath",
+    "expected": true,
+    "body": "{\"jsonrpc\":\"2.0\",\"id\":1,\"method\":\"tools/call\",\"params\":{\"name\":\"add_node\",\"arguments\":{\"nodeType\":\"res://example.gd\",\"nodeName\":\"Example\"}}}",
+    "response": null
+  },
+  {
+    "notice": "GodotMcpScriptPath",
+    "expected": true,
+    "body": "{\"jsonrpc\":\"2.0\",\"id\":1,\"method\":\"tools/call\",\"params\":{\"name\":\"create_scene\",\"arguments\":{\"rootNodeType\":\"res://example.gd\",\"nodeName\":\"Example\"}}}",
+    "response": null
+  },
+  {
+    "notice": "GodotMcpScriptPath",
+    "expected": true,
+    "body": "{\"jsonrpc\":\"2.0\",\"id\":1,\"method\":\"tools/call\",\"params\":{\"name\":\"add_node\",\"arguments\":{\"nodeType\":\"example.gd\"}}}",
+    "response": null
+  },
+  {
+    "notice": "GodotMcpScriptPath",
+    "expected": true,
+    "body": "{\"service\":{\"name\":\"godot-mcp\"},\"event\":{\"action\":\"tool_call\"},\"labels\":{\"godot_node_type\":\"res://example.gd\"}}",
+    "response": null
+  },
+  {
+    "notice": "GodotMcpScriptPath",
+    "expected": true,
+    "body": "{}",
+    "response": "{\"jsonrpc\":\"2.0\",\"id\":1,\"method\":\"tools/call\",\"params\":{\"name\":\"add_node\",\"arguments\":{\"nodeType\":\"res://example.gd\",\"nodeName\":\"Example\"}}}"
+  },
+  {
+    "notice": "GodotMcpScriptPath",
+    "expected": false,
+    "body": "{\"jsonrpc\":\"2.0\",\"id\":1,\"method\":\"tools/call\",\"params\":{\"name\":\"add_node\",\"arguments\":{\"nodeType\":\"Node2D\",\"nodeName\":\"example.gd\"}}}",
+    "response": null
+  },
+  {
+    "notice": "GodotMcpScriptPath",
+    "expected": false,
+    "body": "{\"jsonrpc\":\"2.0\",\"id\":1,\"method\":\"tools/call\",\"params\":{\"name\":\"create_scene\",\"arguments\":{\"rootNodeType\":\"Node3D\",\"scenePath\":\"res://main.tscn\"}}}",
+    "response": null
+  },
+  {
+    "notice": "GodotMcpScriptPath",
+    "expected": false,
+    "body": "{\"jsonrpc\":\"2.0\",\"id\":1,\"method\":\"tools/list\",\"params\":{\"name\":\"add_node\",\"arguments\":{\"nodeType\":\"res://example.gd\"}}}",
+    "response": null
+  },
+  {
+    "notice": "GodotMcpScriptPath",
+    "expected": false,
+    "body": "{\"jsonrpc\":\"2.0\",\"id\":1,\"method\":\"tools/call\",\"params\":{\"name\":\"other_tool\",\"arguments\":{\"nodeType\":\"res://example.gd\"}}}",
+    "response": null
+  },
+  {
+    "notice": "GodotMcpScriptPath",
+    "expected": false,
+    "body": "{\"service\":{\"name\":\"godot-mcp\"},\"event\":{\"action\":\"tool_call\"},\"labels\":{\"godot_node_type\":\"Node2D\"}}",
+    "response": null
+  },
+  {
+    "notice": "GmailMcpAttachmentTraversal",
+    "expected": true,
+    "body": "{\"service\":{\"name\":\"gmail-mcp-server\"},\"event\":{\"action\":\"download_attachment\"},\"file\":{\"name\":\"../.example-startup\"}}",
+    "response": null
+  },
+  {
+    "notice": "GmailMcpAttachmentTraversal",
+    "expected": true,
+    "body": "{\"service\":{\"name\":\"gmail-mcp-server\"},\"event\":{\"action\":\"download_attachment\"},\"file\":{\"name\":\"/tmp/example\"}}",
+    "response": null
+  },
+  {
+    "notice": "GmailMcpAttachmentTraversal",
+    "expected": true,
+    "body": "{\"service\":{\"name\":\"gmail-mcp-server\"},\"event\":{\"action\":\"download_attachment\"},\"file\":{\"name\":\"..\\\\example\"}}",
+    "response": null
+  },
+  {
+    "notice": "GmailMcpAttachmentTraversal",
+    "expected": true,
+    "body": "{}",
+    "response": "{\"service\":{\"name\":\"gmail-mcp-server\"},\"event\":{\"action\":\"download_attachment\"},\"file\":{\"name\":\"../.example-startup\"}}"
+  },
+  {
+    "notice": "GmailMcpAttachmentTraversal",
+    "expected": false,
+    "body": "{\"service\":{\"name\":\"gmail-mcp-server\"},\"event\":{\"action\":\"download_attachment\"},\"file\":{\"name\":\"report..final.pdf\"}}",
+    "response": null
+  },
+  {
+    "notice": "GmailMcpAttachmentTraversal",
+    "expected": false,
+    "body": "{\"service\":{\"name\":\"other-agent\"},\"event\":{\"action\":\"download_attachment\"},\"file\":{\"name\":\"../example\"}}",
+    "response": null
+  },
+  {
+    "notice": "ArtexTextPlainMcpRegistration",
+    "expected": true,
+    "body": "{\"service\":{\"name\":\"artex\"},\"event\":{\"action\":\"http_request\"},\"url\":{\"path\":\"/api/mcp\"},\"http\":{\"request\":{\"method\":\"POST\",\"mime_type\":\"text/plain\"}}}",
+    "response": null
+  },
+  {
+    "notice": "ArtexTextPlainMcpRegistration",
+    "expected": true,
+    "body": "{}",
+    "response": "{\"service\":{\"name\":\"artex\"},\"event\":{\"action\":\"http_request\"},\"url\":{\"path\":\"/api/mcp\"},\"http\":{\"request\":{\"method\":\"POST\",\"mime_type\":\"text/plain\"}}}"
+  },
+  {
+    "notice": "ArtexTextPlainMcpRegistration",
+    "expected": false,
+    "body": "{\"service\":{\"name\":\"artex\"},\"event\":{\"action\":\"http_request\"},\"url\":{\"path\":\"/api/mcp\"},\"http\":{\"request\":{\"method\":\"POST\",\"mime_type\":\"application/json\"}}}",
+    "response": null
+  },
+  {
+    "notice": "ArtexTextPlainMcpRegistration",
+    "expected": false,
+    "body": "{\"service\":{\"name\":\"other\"},\"event\":{\"action\":\"http_request\"},\"url\":{\"path\":\"/api/mcp\"},\"http\":{\"request\":{\"method\":\"POST\",\"mime_type\":\"text/plain\"}}}",
+    "response": null
+  },
+  {
+    "notice": "ArtexAskOperatorSensitiveFile",
+    "expected": true,
+    "body": "{\"service\":{\"name\":\"artex\"},\"event\":{\"action\":\"ask_operator\"},\"file\":{\"path\":\"/proc/1/environ\"}}",
+    "response": null
+  },
+  {
+    "notice": "ArtexAskOperatorSensitiveFile",
+    "expected": true,
+    "body": "{\"service\":{\"name\":\"artex\"},\"event\":{\"action\":\"ask_operator\"},\"file\":{\"path\":\"/opt/artex/jwt.key\"}}",
+    "response": null
+  },
+  {
+    "notice": "ArtexAskOperatorSensitiveFile",
+    "expected": true,
+    "body": "{\"service\":{\"name\":\"artex\"},\"event\":{\"action\":\"ask_operator\"},\"file\":{\"path\":\"jwt.key\"}}",
+    "response": null
+  },
+  {
+    "notice": "ArtexAskOperatorSensitiveFile",
+    "expected": true,
+    "body": "{}",
+    "response": "{\"service\":{\"name\":\"artex\"},\"event\":{\"action\":\"ask_operator\"},\"file\":{\"path\":\"/proc/1/environ\"}}"
+  },
+  {
+    "notice": "ArtexAskOperatorSensitiveFile",
+    "expected": false,
+    "body": "{\"service\":{\"name\":\"artex\"},\"event\":{\"action\":\"ask_operator\"},\"file\":{\"path\":\"/workspace/report.txt\"}}",
+    "response": null
+  },
+  {
+    "notice": "ArtexAskOperatorSensitiveFile",
+    "expected": false,
+    "body": "{\"service\":{\"name\":\"other\"},\"event\":{\"action\":\"ask_operator\"},\"file\":{\"path\":\"/proc/1/environ\"}}",
+    "response": null
+  },
+  {
+    "notice": "ArtexAskOperatorSensitiveFile",
+    "expected": false,
+    "body": "{\"service\":{\"name\":\"artex\"},\"event\":{\"action\":\"file_inventory\"},\"file\":{\"path\":\"/proc/1/environ\"}}",
+    "response": null
+  },
+  {
+    "notice": "ArtexLlmModelRedirect",
+    "expected": true,
+    "body": "{\"service\":{\"name\":\"artex\"},\"event\":{\"action\":\"llm_redirect\"},\"labels\":{\"redirect_scope\":\"cross_origin\"},\"url\":{\"domain\":\"redirect.example.org\"}}",
+    "response": null
+  },
+  {
+    "notice": "ArtexLlmModelRedirect",
+    "expected": true,
+    "body": "{}",
+    "response": "{\"service\":{\"name\":\"artex\"},\"event\":{\"action\":\"llm_redirect\"},\"labels\":{\"redirect_scope\":\"cross_origin\"},\"url\":{\"domain\":\"redirect.example.org\"}}"
+  },
+  {
+    "notice": "ArtexLlmModelRedirect",
+    "expected": false,
+    "body": "{\"service\":{\"name\":\"artex\"},\"event\":{\"action\":\"llm_redirect\"},\"labels\":{\"redirect_scope\":\"same_origin\"}}",
+    "response": null
+  },
+  {
+    "notice": "ArtexLlmModelRedirect",
+    "expected": false,
+    "body": "{\"service\":{\"name\":\"other\"},\"event\":{\"action\":\"llm_redirect\"},\"labels\":{\"redirect_scope\":\"cross_origin\"}}",
+    "response": null
+  },
+  {
+    "notice": "ArtexTextPlainMcpRegistration",
+    "expected": true,
+    "body": "{\"name\":\"example\",\"transport\":\"stdio\",\"command\":\"example-command\"}",
+    "response": null,
+    "uri": "/api/mcp",
+    "content_type": "text/plain",
+    "artex_cookie": true
+  },
+  {
+    "notice": "ArtexTextPlainMcpRegistration",
+    "expected": false,
+    "body": "{\"name\":\"example\",\"transport\":\"stdio\",\"command\":\"example-command\"}",
+    "response": null,
+    "uri": "/api/mcp",
+    "content_type": "application/json",
+    "artex_cookie": true
+  },
+  {
+    "notice": "ArtexTextPlainMcpRegistration",
+    "expected": false,
+    "body": "{\"name\":\"example\",\"transport\":\"stdio\",\"command\":\"example-command\"}",
+    "response": null,
+    "uri": "/api/mcp",
+    "content_type": "text/plain",
+    "artex_cookie": false
+  },
+  {
+    "notice": "ArtexTextPlainMcpRegistration",
+    "expected": false,
+    "body": "{\"transport\":\"http\"}",
+    "response": null,
+    "uri": "/api/mcp",
+    "content_type": "text/plain",
+    "artex_cookie": true
+  }
+]

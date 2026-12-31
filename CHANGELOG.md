@@ -4,6 +4,8 @@
 
 ### Added
 
+- Added detections and positive and negative fixtures for RemMap MCP034–MCP041, MDL041, and MDL042, including LangGraph checkpoint deserialization and disabled agent tool approval, and for Pulumi, Godot, Gmail MCP, and ARTEX advisories (CVE-2026-82515, CVE-2026-82516, CVE-2026-161559, CVE-2026-161558, CVE-2026-147689, CVE-2026-162806, and CVE-2026-162840).
+
 - Added detections and positive and negative fixtures for pullfrog Codex configuration changes (CVE-2026-162880), ARTEX agent traffic access (CVE-2026-162817), and ARTEX browser access to internal destinations (CVE-2026-162831).
 
 - Added three ARTEX notice types for the self-declared assessment User-Agent, run markers in browser User-Agents, and Docker-related User-Agents, with higher severity on Docker API ports 2375 and 2376. Added positive, negative, allowlist, and disable tests. AOF notice types: 3 → 6.

@@ -616,6 +616,28 @@ def gen_agent_advisories():
     w.write()
 
 
+import json as _runtime_json
+
+
+def gen_agent_runtime_safeguards():
+    w = PcapWriter(os.path.join(OUT_DIR, "agent_runtime_safeguards.pcap"))
+    with open(os.path.join(os.path.dirname(__file__), "agent_runtime_safeguards.json"), encoding="utf-8") as f:
+        cases = _runtime_json.load(f)
+    crlf = "\r\n"
+    networks = ("192.0.2", "198.51.100", "203.0.113")
+    for i, case in enumerate(cases):
+        body = case["body"]
+        cookie = f"Cookie: artex_token=example{crlf}" if case.get("artex_cookie") else ""
+        req = (f"POST {case.get('uri', '/audit')} HTTP/1.1{crlf}Host: audit.example.org{crlf}User-Agent: fixture-client{crlf}"
+               f"Content-Type: {case.get('content_type', 'application/json')}{crlf}{cookie}"
+               f"Content-Length: {len(body.encode())}{crlf}{crlf}{body}")
+        content = case["response"] or ""
+        resp = f"HTTP/1.1 200 OK{crlf}Content-Type: application/json{crlf}Content-Length: {len(content.encode())}{crlf}{crlf}{content}"
+        source = f"{networks[i // 240]}.{10 + i % 240}"
+        w.add_tcp_flow(source, 40000+i, "192.0.2.250", 80, req.encode(), resp.encode())
+    w.write()
+
+
 if __name__ == "__main__":
     gen_mcp_a2a()
     gen_llm_egress()
@@ -628,4 +650,5 @@ if __name__ == "__main__":
     gen_agent_security()
     gen_aof_artex_refresh()
     gen_agent_advisories()
-    print(f"Generated 14 synthetic PCAPs in {OUT_DIR}")
+    gen_agent_runtime_safeguards()
+    print(f"Generated 15 synthetic PCAPs in {OUT_DIR}")
