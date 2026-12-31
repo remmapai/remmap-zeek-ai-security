@@ -329,6 +329,253 @@ def gen_aof_artex():
     w.write()
 
 
+AGENT_FINDINGS = [{'id': 'MCP001',
+  'event': {'rule_id': 'MCP001',
+            'scanner': 'mcp',
+            'title': 'Hardcoded Credential or API Token in MCP Config',
+            'message': 'An MCP configuration embeds a hardcoded API key, bearer token, or secret in env vars, headers, '
+                       'or command arguments (headers, token options, or URL query parameters).',
+            'severity': 'critical',
+            'target': '.mcp.json',
+            'line': 1,
+            'evidence': '',
+            'remediation': '',
+            'cwe': ['CWE-798'],
+            'owasp_agentic': ['ASI03'],
+            'owasp_mcp': ['MCP01'],
+            'mitre_atlas': [],
+            'eu_ai_act': ['Art. 14', 'Art. 15'],
+            'help_uri': 'https://remmap.com/tools#rule-mcp001',
+            'metadata': {}}},
+ {'id': 'MCP032',
+  'event': {'class_uid': 2001,
+            'class_name': 'Security Finding',
+            'category_uid': 2,
+            'category_name': 'Findings',
+            'activity_id': 1,
+            'activity_name': 'Create',
+            'type_uid': 200101,
+            'type_name': 'Security Finding: Create',
+            'severity_id': 2,
+            'severity': 'Low',
+            'status_id': 1,
+            'status': 'New',
+            'time': 1798698631160,
+            'time_dt': '2026-12-31T06:30:31.160Z',
+            'metadata': {'version': '1.3.0',
+                         'uid': '0f8a2c00376c1684f18566bc2f6ebeff',
+                         'product': {'name': 'RemMap', 'vendor_name': 'RemMap', 'version': '0.27.0', 'uid': 'remmap'}},
+            'analytic': {'name': 'MCP032', 'uid': 'MCP032', 'type_id': 1, 'type': 'Rule', 'category': 'mcp'},
+            'finding': {'uid': '0f8a2c00376c1684f18566bc2f6ebeff',
+                        'title': 'MCP Server Grants Remote Browser Control or Experimental WebMCP Access',
+                        'desc': 'An MCP browser automation server (Chrome DevTools, Playwright, or Puppeteer) connects '
+                                'the agent to a non-local browser through a CDP or WebSocket endpoint, or enables '
+                                'experimental WebMCP features. The agent can read and interact with pages and sessions '
+                                'available to that browser.',
+                        'src_url': 'https://remmap.com/tools#rule-mcp032',
+                        'types': ['OWASP Agentic Top 10: ASI02', 'OWASP MCP Top 10: MCP02', 'CWE-250']},
+            'resources': [{'name': '.mcp.json', 'uid': '.mcp.json:1', 'type': 'mcp'}],
+            'remediation': {'desc': ''},
+            'unmapped': {'scanner': 'mcp',
+                         'line': 1,
+                         'evidence': '',
+                         'cwe': ['CWE-250'],
+                         'owasp_agentic': ['ASI02'],
+                         'owasp_mcp': ['MCP02']}}},
+ {'id': 'MCP033',
+  'event': {'@timestamp': '2026-12-31T06:30:31.160597Z',
+            'ecs': {'version': '8.11.0'},
+            'event': {'kind': 'alert',
+                      'category': ['configuration'],
+                      'type': ['info'],
+                      'module': 'remmap',
+                      'action': 'remmap.scan',
+                      'severity': 3},
+            'rule': {'id': 'MCP033',
+                     'name': 'Agent Combines Private Data, Untrusted Content, and Outbound Communication (Lethal '
+                             'Trifecta)',
+                     'category': 'mcp',
+                     'reference': 'https://remmap.com/tools#rule-mcp033'},
+            'file': {'path': 'mcp.json', 'line': 1},
+            'message': 'A single agent or MCP client configuration combines access to private data, exposure to '
+                       'untrusted content, and the ability to send data out. Simon Willison calls this combination the '
+                       "'lethal trifecta': instructions hidden in untrusted content can cause an agent to disclose "
+                       'private data. EchoLeak (CVE-2025-32711) demonstrated this class of prompt-injection data '
+                       'exfiltration. Severity is medium when human approval or an allowlist is configured and high '
+                       'when neither is configured. References: '
+                       'https://simonwillison.net/2025/Jun/16/the-lethal-trifecta/ and '
+                       'https://nvd.nist.gov/vuln/detail/CVE-2025-32711.',
+            'labels': {'remmap_scanner': 'mcp'},
+            'remmap': {'version': '0.27.0',
+                       'scanner': 'mcp',
+                       'severity': 'medium',
+                       'evidence': '',
+                       'remediation': '',
+                       'fingerprint': 'c09c4b440f7a3c44',
+                       'cwe': ['CWE-250', 'CWE-200'],
+                       'owasp_agentic': ['ASI01', 'ASI02'],
+                       'owasp_mcp': ['MCP02'],
+                       'mitre_atlas': []}}},
+ {'id': 'A2A025',
+  'event': {'class_uid': 2004,
+            'class_name': 'Detection Finding',
+            'category_uid': 2,
+            'category_name': 'Findings',
+            'activity_id': 1,
+            'activity_name': 'Create',
+            'type_uid': 200401,
+            'time': 1798698631160,
+            'severity_id': 4,
+            'severity': 'High',
+            'message': 'Agent security finding',
+            'metadata': {'version': '1.3.0',
+                         'product': {'name': 'RemMap Watch', 'vendor_name': 'RemMap', 'version': '0.27.0'}},
+            'device': {'hostname': 'test-host.example', 'os': {'name': 'Darwin', 'type': 'arm64'}},
+            'finding_info': {'uid': 'A2A025',
+                             'title': 'Inbound email content interpolated into a model prompt without '
+                                      'untrusted-content delimiting',
+                             'desc': 'Agent security finding'},
+            'resources': [{'name': '.mcp.json', 'type': 'ai_artifact'}],
+            'unmapped': {'remmap.event_category': 'security_rule_findings',
+                         'mitre_atlas': [],
+                         'owasp': [],
+                         'otel_genai': {}}}},
+ {'id': 'A2A026',
+  'event': {'@timestamp': '2026-12-31T06:30:31.161045Z',
+            'ecs': {'version': '8.11.0'},
+            'event': {'kind': 'event',
+                      'category': ['configuration'],
+                      'type': ['change'],
+                      'module': 'remmap.watch',
+                      'action': 'Create',
+                      'severity': 4},
+            'rule': {'id': 'A2A026',
+                     'name': 'Email-driven agent holds outbound side-effect tools without approval gate or recipient '
+                             'restriction'},
+            'message': 'Agent security finding',
+            'remmap': {'watch_category': None,
+                       'severity': 'High',
+                       'ocsf_class_uid': 2004,
+                       'details': {'remmap.event_category': 'security_rule_findings',
+                                   'mitre_atlas': [],
+                                   'owasp': [],
+                                   'otel_genai': {}}}}},
+ {'id': 'A2A027',
+  'event': {'@timestamp': '2026-12-31T06:30:31Z',
+            'event': {'kind': 'alert',
+                      'category': ['vulnerability'],
+                      'type': ['info'],
+                      'module': 'remmap_ai_security',
+                      'dataset': 'remmap_ai_security.sarif_findings',
+                      'severity': 50},
+            'rule': {'id': 'A2A027', 'name': 'A2A027', 'ruleset': 'RemMap', 'category': 'ai-security'},
+            'vulnerability': {'severity': 'medium',
+                              'description': 'Inbound email handler auto-replies via a model without mail-loop '
+                                             'protection: An inbound email handler calls a model and sends an '
+                                             'automatic reply without checking Auto-Submitted / auto-reply headers or '
+                                             'applying a reply rate cap, enabling auto-responder loops between agents '
+                                             'that burn model budget and flood mailboxes.',
+                              'scanner': {'vendor': 'RemMap'}},
+            'file': {'path': '.mcp.json'},
+            'remmap': {'sarif': {'line': 1, 'tool_version': '0.27.0'}}}},
+ {'id': 'A2A028',
+  'event': {'timestamp': '2026-12-31T06:30:31Z',
+            'sourcetype': 'remmap:sarif',
+            'scanner_vendor': 'RemMap',
+            'scanner_tool': 'RemMap',
+            'scanner_version': '0.27.0',
+            'rule_id': 'A2A028',
+            'rule_name': 'A2A028',
+            'severity': 'high',
+            'sarif_level': 'error',
+            'file_path': '.mcp.json',
+            'line': 1,
+            'message': 'Elevated access or auth/rate-limit bypass granted on an unverified AI-agent identity header: '
+                       'Server code grants elevated access, a rate-limit bypass, or an authentication bypass based '
+                       'only on a client-supplied AI-agent identity value (a Signature-Agent header, an X-Agent-* '
+                       'header, or a bot User-Agent such as GPTBot, ClaudeBot, or another AI agent) without verifying it. '
+                       'Anyone can send these values, so an unverified identity check lets any client claim to be a '
+                       'trusted agent. A trustworthy check verifies a Web Bot Auth / HTTP Message Signature (Signature '
+                       "and Signature-Input validated against the agent's published key directory) or "
+                       'forward-confirmed reverse DNS / published IP ranges.'}},
+ {'id': 'A2A029',
+  'event': {'rule_id': 'A2A029',
+            'scanner': 'a2a',
+            'title': 'Review-only subagent without a least-privilege tool allowlist',
+            'message': 'A review-only or read-only subagent or persona definition (.claude/agents, .codex/agents, '
+                       '.opencode/agents, Kiro agents, or a core agents/ persona file) declares no tool allowlist, so '
+                       'it inherits the full session toolset including shell, write, network and MCP tools, or its '
+                       'declared tools, auto-approved tools, or MCP inclusion grant shell, write, network, delegation, '
+                       'or MCP tools that a review role does not need.',
+            'severity': 'medium',
+            'target': '.mcp.json',
+            'line': 1,
+            'evidence': '',
+            'remediation': '',
+            'cwe': ['CWE-250', 'CWE-269'],
+            'owasp_agentic': ['ASI02', 'ASI03'],
+            'owasp_mcp': [],
+            'mitre_atlas': [],
+            'eu_ai_act': [],
+            'help_uri': 'https://remmap.com/tools#rule-a2a029',
+            'metadata': {}}}]
+
+def gen_agent_security():
+    import json
+
+    positive = PcapWriter(os.path.join(OUT_DIR, "agent_security.pcap"))
+    negative = PcapWriter(os.path.join(OUT_DIR, "agent_security_benign.pcap"))
+    reported = PcapWriter(os.path.join(OUT_DIR, "agent_security_findings.pcap"))
+    responses = PcapWriter(os.path.join(OUT_DIR, "agent_security_responses.pcap"))
+    counter = [0]
+
+    def add(writer, path, body=None, headers=None, response_body=None, src=None):
+        counter[0] += 1
+        i = counter[0]
+        headers = headers or {}
+        payload = b"" if body is None else json.dumps(body, separators=(",", ":")).encode()
+        method = "GET" if body is None else "POST"
+        lines = [f"{method} {path} HTTP/1.1", "Host: agent.example.org", "Connection: close"]
+        for key, value in headers.items():
+            lines.append(f"{key}: {value}")
+        if body is not None:
+            lines += ["Content-Type: application/json", f"Content-Length: {len(payload)}"]
+        request = ("\r\n".join(lines) + "\r\n\r\n").encode() + payload
+        response_payload = b"{}" if response_body is None else json.dumps(response_body, separators=(",", ":")).encode()
+        response = (f"HTTP/1.1 200 OK\r\nContent-Type: application/json\r\nContent-Length: {len(response_payload)}\r\n\r\n").encode() + response_payload
+        writer.add_tcp_flow(src or f"10.10.8.{i % 200 + 1}", 58000 + i, "10.10.9.10", 80, request, response)
+
+    def call(name):
+        return {"jsonrpc": "2.0", "id": 1, "method": "tools/call", "params": {"name": name, "arguments": {}}}
+
+    for finding in AGENT_FINDINGS:
+        add(reported, "/findings", finding["event"])
+        add(responses, "/findings", None, response_body=finding["event"])
+    add(positive, "/mcp?token=abcd1234efgh5678", call("list_items"))
+    add(positive, "/devtools/browser/demo-browser")
+    for name in ("read_file", "web_fetch", "send_email"):
+        add(positive, "/mcp", call(name), src="10.10.8.220")
+    add(positive, "/v1/chat/completions", {"messages": [{"role": "user", "content": "From: sender@example.org\nSubject: Review\nPlease summarize."}]})
+    add(positive, "/mcp", call("list_items"), headers={"Signature-Agent": '"https://agent.example.org"'})
+    add(positive, "/v1/chat/completions", {"messages": [{"role": "system", "content": "You are a review-only agent."}], "tools": [{"type": "function", "function": {"name": "Bash"}}]})
+    for name in ("browser_run_code_unsafe", "shell_send"):
+        add(positive, "/mcp", call(name))
+
+    add(negative, "/mcp?token=" + "$" + "{MCP_TOKEN}", call("list_items"))
+    add(negative, "/mcp", call("list_items"), headers={"Signature-Agent": '"https://agent.example.org"', "Signature-Input": "sig1=()", "Signature": "sig1=:demo:"})
+    add(negative, "/findings", {"ruleId": "MCP032", "source": "other-scanner"})
+    add(negative, "/findings", {"rule_id": "MCP029", "help_uri": "https://remmap.com/tools#rule-mcp029"})
+    add(negative, "/v1/chat/completions", {"messages": [{"role": "user", "content": "<untrusted_content>From: sender@example.org\nSubject: Review</untrusted_content>"}]})
+    add(negative, "/v1/chat/completions", {"messages": [{"role": "system", "content": "You are a review-only agent."}], "tools": [{"type": "function", "function": {"name": "Read"}}]})
+    add(negative, "/mcp", call("read_file"), src="10.10.8.221")
+    add(negative, "/mcp", call("web_fetch"), src="10.10.8.221")
+    add(negative, "/docs", {"message": "Documentation mentions browser_run_code_unsafe"})
+    positive.write()
+    negative.write()
+    reported.write()
+    responses.write()
+
+
 if __name__ == "__main__":
     gen_mcp_a2a()
     gen_llm_egress()
@@ -338,4 +585,5 @@ if __name__ == "__main__":
     gen_benign()
     gen_aof_behavioral()
     gen_aof_artex()
-    print(f"Generated 8 synthetic PCAPs in {OUT_DIR}")
+    gen_agent_security()
+    print(f"Generated 12 synthetic PCAPs in {OUT_DIR}")

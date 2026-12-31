@@ -27,6 +27,7 @@ Requires **Zeek >= 6.0.0** (verified in CI against official `zeek/zeek:7.0`).
 | `scripts/dns-exfil.zeek` | — | `DNS_High_Entropy_Label`, `DNS_TXT_Tunnel_Burst`, `DNS_Subdomain_Cardinality_Spike`, `DNS_Unauthorized_DoH` |
 | `scripts/net-infra.zeek` | — | `Net_Telnet_Management`, `Net_Plaintext_SNMP`, `Net_Unexpected_BGP_Peer` |
 | `scripts/cloud-imds-exfil.zeek` | — | `Cloud_IMDSv1_Credential_Access`, `Cred_Plaintext_API_Key_HTTP` |
+| `scripts/agent-security.zeek` | — | `MCP_Launch_Credentials`, `MCP_Remote_Browser_Control`, `MCP_Lethal_Trifecta`, `A2A_Email_Agent_Risk`, `A2A_Unverified_Agent_Identity`, `A2A_Review_Subagent_Privileges`, `MCP_Risky_Tool_Invocation` |
 
 ### Module Details
 
@@ -98,3 +99,9 @@ Sources:
 - <https://www.microsoft.com/en-us/security/blog/2026/11/25/what-defenders-need-to-know-artex-agentic-ai-framework-threat-actors-abuse/>
 - <https://www.fortiguard.com/outbreak-alert/artex>
 - <https://stopartex.com>
+
+## Agent Security Detection
+
+The full package loads `scripts/agent-security.zeek`, which detects RemMap MCP001, MCP032, MCP033, and A2A025–A2A029 findings carried in unencrypted HTTP requests or responses. It also observes corresponding runtime behavior: credentials in MCP URLs, remote Chrome DevTools access, combinations of private, untrusted, and outbound MCP tools, undelimited email in model requests, unsigned agent identity headers, and privileged tools offered to review-only agents. It detects MCP calls to `browser_run_code_unsafe` and `shell_send` (CVE-2026-162819 and CVE-2026-162835).
+
+Encrypted HTTPS traffic is not inspected. Runtime email, identity, and review-agent signals are advisory indicators; exact configuration findings come from RemMap scans. Disable these detections with `RemMap::enable_agent_security_detection = F` or exempt sources with `RemMap::agent_security_exempt_subnets`.

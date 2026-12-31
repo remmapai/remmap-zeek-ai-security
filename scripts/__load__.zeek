@@ -5,3 +5,4 @@
 @load ./net-infra
 @load ./cloud-imds-exfil
 @load ./aof-behavioral
+@load ./agent-security
