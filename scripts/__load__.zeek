@@ -8,3 +8,4 @@
 @load ./agent-security
 @load ./agent-advisories
 @load ./agent-runtime-safeguards
+@load ./mcp-startup-artex

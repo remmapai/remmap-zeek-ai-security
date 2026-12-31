@@ -1,5 +1,11 @@
 # Changelog
 
+## [0.3.1] - 2026-12-31
+
+### Added
+
+- Added detections for RemMap MCP043 and MCP044 findings, MCP and AI agent runtime transmission of environment values (including at server startup), and ARTEX step-marked probes, files, and accounts. Included positive and negative fixtures.
+
 ## [0.3.0] - 2026-12-31
 
 ### Added
