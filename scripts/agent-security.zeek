@@ -179,10 +179,9 @@ event http_message_done(c: connection, is_orig: bool, stat: http_message_stat)
 
     if ( is_mcp && agent_tool_call in body )
         {
-        local tool = find_all(body, agent_tool_name);
-        if ( |tool| > 0 )
+        local name = find_last(body, agent_tool_name);
+        if ( name != "" )
             {
-            local name = tool[0];
             local src = c$id$orig_h;
             local now = network_time();
             if ( src !in agent_capability_tracker || (now - agent_capability_tracker[src]$started) > 10 mins )
