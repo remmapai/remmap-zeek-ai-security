@@ -1,0 +1,326 @@
+[
+  {
+    "notice": "FrameworkLocalCodeExecution",
+    "expected": true,
+    "body": "{\"event\":{\"action\":\"process_creation\"},\"process\":{\"command_line\":\"/usr/bin/python3 -c \\nimport sys, traceback\\n\\n_run_name = sys.argv[1]\\ndel sys.argv[1:]\\n\\n_globals = {'__name__': _run_name} if _run_name else {}\\n_source = sys.stdin.buffer.read().decode('utf-8')\\n\\ntry:\\n  exec(compile(_source, '<code>', 'exec'), _globals, _globals)\\nexcept SystemExit:\\n  # The program chose its own exit status, so let it stand rather than\\n  # reporting a deliberate clean exit as a failure.\\n  raise\\nexcept BaseException as exc:\\n  _tb = exc.__traceback__\\n  traceback.print_exception(\\n      type(exc), exc, _tb.tb_next if _tb else None, file=sys.stderr\\n  )\\n  sys.exit(1)\\n __main__\"}}",
+    "response": null
+  },
+  {
+    "notice": "FrameworkLocalCodeExecution",
+    "expected": true,
+    "body": "{\"event\":{\"action\":\"process_creation\"},\"process\":{\"command_line\":\"python -c  import sys, traceback  _run_name = sys.argv[1] del sys.argv[1:]  _globals = {'__name__': _run_name} if _run_name else {} _source = sys.stdin.buffer.read().decode('utf-8')  try:   exec(compile(_source, '<code>', 'exec'), _globals, _globals) except SystemExit:   # The program chose its own exit status, so let it stand rather than   # reporting a deliberate clean exit as a failure.   raise except BaseException as exc:   _tb = exc.__traceback__   traceback.print_exception(       type(exc), exc, _tb.tb_next if _tb else None, file=sys.stderr   )   sys.exit(1)  \"}}",
+    "response": null
+  },
+  {
+    "notice": "FrameworkLocalCodeExecution",
+    "expected": true,
+    "body": "{\"event\":{\"action\":\"process_creation\"},\"process\":{\"command_line\":\"/opt/venv/bin/python /srv/agent/tmp_code_a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1.py\"},\"labels\":{\"parent_service\":\"ai-agent\"}}",
+    "response": null
+  },
+  {
+    "notice": "FrameworkLocalCodeExecution",
+    "expected": true,
+    "body": "{\"service\":{\"type\":\"ai-agent\"},\"event\":{\"action\":\"tool_invocation\"},\"labels\":{\"tool_name\":\"Python_REPL\"}}",
+    "response": null
+  },
+  {
+    "notice": "FrameworkLocalCodeExecution",
+    "expected": true,
+    "body": "{\"service\":{\"type\":\"ai-agent\"},\"event\":{\"action\":\"tool_invocation\"},\"labels\":{\"tool_name\":\"python_repl_ast\"}}",
+    "response": null
+  },
+  {
+    "notice": "FrameworkLocalCodeExecution",
+    "expected": true,
+    "body": "/opt/venv/lib/python3.12/site-packages/autogen_ext/code_executors/local/_local_cmd_line_code_executor.py:120: UserWarning: Using LocalCommandLineCodeExecutor may execute code on the local machine which can be unsafe. For security, it is recommended to use DockerCommandLineCodeExecutor instead.",
+    "response": null
+  },
+  {
+    "notice": "FrameworkLocalCodeExecution",
+    "expected": true,
+    "body": "{}",
+    "response": "{\"event\":{\"action\":\"process_creation\"},\"process\":{\"command_line\":\"/usr/bin/python3 -c \\nimport sys, traceback\\n\\n_run_name = sys.argv[1]\\ndel sys.argv[1:]\\n\\n_globals = {'__name__': _run_name} if _run_name else {}\\n_source = sys.stdin.buffer.read().decode('utf-8')\\n\\ntry:\\n  exec(compile(_source, '<code>', 'exec'), _globals, _globals)\\nexcept SystemExit:\\n  # The program chose its own exit status, so let it stand rather than\\n  # reporting a deliberate clean exit as a failure.\\n  raise\\nexcept BaseException as exc:\\n  _tb = exc.__traceback__\\n  traceback.print_exception(\\n      type(exc), exc, _tb.tb_next if _tb else None, file=sys.stderr\\n  )\\n  sys.exit(1)\\n __main__\"}}"
+  },
+  {
+    "notice": "FrameworkLocalCodeExecution",
+    "expected": false,
+    "body": "{\"event\":{\"action\":\"process_creation\"},\"process\":{\"command_line\":\"/usr/bin/python3 -c print('hello')\"}}",
+    "response": null
+  },
+  {
+    "notice": "FrameworkLocalCodeExecution",
+    "expected": false,
+    "body": "{\"event\":{\"action\":\"process_creation\"},\"process\":{\"command_line\":\"/usr/bin/python3 agent.py --executor ContainerCodeExecutor\"}}",
+    "response": null
+  },
+  {
+    "notice": "FrameworkLocalCodeExecution",
+    "expected": false,
+    "body": "{\"event\":{\"action\":\"process_creation\"},\"process\":{\"command_line\":\"docker exec sandbox python3 -c \\nimport sys, traceback\\n\\n_run_name = sys.argv[1]\\ndel sys.argv[1:]\\n\\n_globals = {'__name__': _run_name} if _run_name else {}\\n_source = sys.stdin.buffer.read().decode('utf-8')\\n\\ntry:\\n  exec(compile(_source, '<code>', 'exec'), _globals, _globals)\\nexcept SystemExit:\\n  # The program chose its own exit status, so let it stand rather than\\n  # reporting a deliberate clean exit as a failure.\\n  raise\\nexcept BaseException as exc:\\n  _tb = exc.__traceback__\\n  traceback.print_exception(\\n      type(exc), exc, _tb.tb_next if _tb else None, file=sys.stderr\\n  )\\n  sys.exit(1)\\n __main__\"}}",
+    "response": null
+  },
+  {
+    "notice": "FrameworkLocalCodeExecution",
+    "expected": false,
+    "body": "{\"event\":{\"action\":\"process_creation\"},\"process\":{\"command_line\":\"/usr/bin/python3 -c _run_name = sys.argv[1]\"}}",
+    "response": null
+  },
+  {
+    "notice": "FrameworkLocalCodeExecution",
+    "expected": false,
+    "body": "{\"event\":{\"action\":\"file_read\"},\"process\":{\"command_line\":\"/usr/bin/python3 -c \\nimport sys, traceback\\n\\n_run_name = sys.argv[1]\\ndel sys.argv[1:]\\n\\n_globals = {'__name__': _run_name} if _run_name else {}\\n_source = sys.stdin.buffer.read().decode('utf-8')\\n\\ntry:\\n  exec(compile(_source, '<code>', 'exec'), _globals, _globals)\\nexcept SystemExit:\\n  # The program chose its own exit status, so let it stand rather than\\n  # reporting a deliberate clean exit as a failure.\\n  raise\\nexcept BaseException as exc:\\n  _tb = exc.__traceback__\\n  traceback.print_exception(\\n      type(exc), exc, _tb.tb_next if _tb else None, file=sys.stderr\\n  )\\n  sys.exit(1)\\n\"}}",
+    "response": null
+  },
+  {
+    "notice": "FrameworkLocalCodeExecution",
+    "expected": false,
+    "body": "{\"event\":{\"action\":\"process_creation\"},\"process\":{\"command_line\":\"/opt/venv/bin/python /srv/agent/main.py\"},\"labels\":{\"parent_service\":\"ai-agent\"}}",
+    "response": null
+  },
+  {
+    "notice": "FrameworkLocalCodeExecution",
+    "expected": false,
+    "body": "{\"event\":{\"action\":\"process_creation\"},\"process\":{\"command_line\":\"docker exec sandbox python /workspace/tmp_code_a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1.py\"},\"labels\":{\"parent_service\":\"ai-agent\"}}",
+    "response": null
+  },
+  {
+    "notice": "FrameworkLocalCodeExecution",
+    "expected": false,
+    "body": "{\"event\":{\"action\":\"process_creation\"},\"process\":{\"command_line\":\"python /srv/agent/tmp_code_123.py\"},\"labels\":{\"parent_service\":\"ai-agent\"}}",
+    "response": null
+  },
+  {
+    "notice": "FrameworkLocalCodeExecution",
+    "expected": false,
+    "body": "{\"event\":{\"action\":\"process_creation\"},\"process\":{\"command_line\":\"python /srv/build/tmp_code_a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1.py\"},\"labels\":{\"parent_service\":\"build-worker\"}}",
+    "response": null
+  },
+  {
+    "notice": "FrameworkLocalCodeExecution",
+    "expected": false,
+    "body": "{\"service\":{\"type\":\"ai-agent\"},\"event\":{\"action\":\"tool_invocation\"},\"labels\":{\"tool_name\":\"E2B_Python_REPL\"}}",
+    "response": null
+  },
+  {
+    "notice": "FrameworkLocalCodeExecution",
+    "expected": false,
+    "body": "{\"service\":{\"type\":\"ai-agent\"},\"event\":{\"action\":\"tool_registered\"},\"labels\":{\"tool_name\":\"Python_REPL\"}}",
+    "response": null
+  },
+  {
+    "notice": "FrameworkLocalCodeExecution",
+    "expected": false,
+    "body": "{\"service\":{\"type\":\"web-server\"},\"event\":{\"action\":\"tool_invocation\"},\"labels\":{\"tool_name\":\"Python_REPL\"}}",
+    "response": null
+  },
+  {
+    "notice": "FrameworkLocalCodeExecution",
+    "expected": false,
+    "body": "AutoGen started DockerCommandLineCodeExecutor.",
+    "response": null
+  },
+  {
+    "notice": "FrameworkLocalCodeExecution",
+    "expected": false,
+    "body": "For security, it is recommended to use DockerCommandLineCodeExecutor instead.",
+    "response": null
+  },
+  {
+    "notice": "LitellmRuntimeAuthFailOpen",
+    "expected": true,
+    "body": "LiteLLM Proxy:WARNING: auth_exception_handler.py:241 - Auth: DB unavailable — issuing restricted INTERNAL_USER fallback token (allow_requests_on_db_unavailable=True)",
+    "response": null
+  },
+  {
+    "notice": "LitellmRuntimeAuthFailOpen",
+    "expected": true,
+    "body": "Auth: DB unavailable - issuing restricted INTERNAL_USER fallback token (allow_requests_on_db_unavailable=True)",
+    "response": null
+  },
+  {
+    "notice": "LitellmRuntimeAuthFailOpen",
+    "expected": true,
+    "body": "{}",
+    "response": "LiteLLM Proxy:WARNING: auth_exception_handler.py:241 - Auth: DB unavailable — issuing restricted INTERNAL_USER fallback token (allow_requests_on_db_unavailable=True)"
+  },
+  {
+    "notice": "LitellmRuntimeAuthFailOpen",
+    "expected": false,
+    "body": "LiteLLM Proxy:WARNING: DB transport error on read; attempting reconnect-and-retry. reason=get_key_object",
+    "response": null
+  },
+  {
+    "notice": "LitellmRuntimeAuthFailOpen",
+    "expected": false,
+    "body": "LiteLLM Proxy:ERROR: Auth: DB unavailable; rejecting request",
+    "response": null
+  },
+  {
+    "notice": "LitellmRuntimeAuthFailOpen",
+    "expected": false,
+    "body": "Auth: DB unavailable — issuing restricted INTERNAL_USER fallback token (allow_requests_on_db_unavailable=False)",
+    "response": null
+  },
+  {
+    "notice": "LitellmRuntimeAuthFailOpen",
+    "expected": false,
+    "body": "LiteLLM Proxy:ERROR: writer database pool failed its TLS handshake, so allow_requests_on_db_unavailable does not keep the proxy booting",
+    "response": null
+  },
+  {
+    "notice": "LitellmRuntimeAuthFailOpen",
+    "expected": false,
+    "body": "general_settings.allow_requests_on_db_unavailable is false",
+    "response": null
+  },
+  {
+    "notice": "OllamaRuntimeWildcardOrigins",
+    "expected": true,
+    "body": "time=2026-12-31T10:00:00.000Z level=INFO source=routes.go:2550 msg=\"server config\" env=\"map[OLLAMA_DEBUG:false OLLAMA_ORIGINS:[* http://localhost https://localhost http://localhost:* https://localhost:* http://127.0.0.1 http://127.0.0.1:* app://* file://* tauri://*] OLLAMA_SCHED_SPREAD:false]\"",
+    "response": null
+  },
+  {
+    "notice": "OllamaRuntimeWildcardOrigins",
+    "expected": true,
+    "body": "time=2026-12-31T10:00:00.000Z level=INFO source=routes.go:2550 msg=\"server config\" env=\"map[OLLAMA_DEBUG:false OLLAMA_ORIGINS:[https://app.example.com * http://localhost https://localhost http://localhost:* https://localhost:* http://127.0.0.1 http://127.0.0.1:* app://* file://* tauri://*] OLLAMA_SCHED_SPREAD:false]\"",
+    "response": null
+  },
+  {
+    "notice": "OllamaRuntimeWildcardOrigins",
+    "expected": true,
+    "body": "time=2026-12-31T10:00:00.000Z level=INFO source=routes.go:2550 msg=\"server config\" env=\"map[OLLAMA_DEBUG:false OLLAMA_ORIGINS:[http://* http://localhost https://localhost http://localhost:* https://localhost:* http://127.0.0.1 http://127.0.0.1:* app://* file://* tauri://*] OLLAMA_SCHED_SPREAD:false]\"",
+    "response": null
+  },
+  {
+    "notice": "OllamaRuntimeWildcardOrigins",
+    "expected": true,
+    "body": "time=2026-12-31T10:00:00.000Z level=INFO source=routes.go:2550 msg=\"server config\" env=\"map[OLLAMA_DEBUG:false OLLAMA_ORIGINS:[https://*:* http://localhost https://localhost http://localhost:* https://localhost:* http://127.0.0.1 http://127.0.0.1:* app://* file://* tauri://*] OLLAMA_SCHED_SPREAD:false]\"",
+    "response": null
+  },
+  {
+    "notice": "OllamaRuntimeWildcardOrigins",
+    "expected": true,
+    "body": "{\"level\":\"INFO\",\"msg\":\"server config\",\"env\":{\"OLLAMA_ORIGINS\":\"[https://* http://localhost https://localhost http://localhost:* https://localhost:* http://127.0.0.1 http://127.0.0.1:* app://* file://* tauri://*]\"}}",
+    "response": null
+  },
+  {
+    "notice": "OllamaRuntimeWildcardOrigins",
+    "expected": true,
+    "body": "{}",
+    "response": "time=2026-12-31T10:00:00.000Z level=INFO source=routes.go:2550 msg=\"server config\" env=\"map[OLLAMA_DEBUG:false OLLAMA_ORIGINS:[* http://localhost https://localhost http://localhost:* https://localhost:* http://127.0.0.1 http://127.0.0.1:* app://* file://* tauri://*] OLLAMA_SCHED_SPREAD:false]\""
+  },
+  {
+    "notice": "OllamaRuntimeWildcardOrigins",
+    "expected": false,
+    "body": "time=2026-12-31T10:00:00.000Z level=INFO source=routes.go:2550 msg=\"server config\" env=\"map[OLLAMA_DEBUG:false OLLAMA_ORIGINS:[http://localhost https://localhost http://localhost:* https://localhost:* http://127.0.0.1 http://127.0.0.1:* app://* file://* tauri://*] OLLAMA_SCHED_SPREAD:false]\"",
+    "response": null
+  },
+  {
+    "notice": "OllamaRuntimeWildcardOrigins",
+    "expected": false,
+    "body": "time=2026-12-31T10:00:00.000Z level=INFO source=routes.go:2550 msg=\"server config\" env=\"map[OLLAMA_DEBUG:false OLLAMA_ORIGINS:[https://app.example.com chrome-extension://* moz-extension://* http://localhost https://localhost http://localhost:* https://localhost:* http://127.0.0.1 http://127.0.0.1:* app://* file://* tauri://*] OLLAMA_SCHED_SPREAD:false]\"",
+    "response": null
+  },
+  {
+    "notice": "OllamaRuntimeWildcardOrigins",
+    "expected": false,
+    "body": "time=2026-12-31T10:00:00.000Z level=INFO source=routes.go:2550 msg=\"server config\" env=\"map[OLLAMA_DEBUG:false OLLAMA_ORIGINS:[https://*.example.com https://app.example.com:* http://localhost https://localhost http://localhost:* https://localhost:* http://127.0.0.1 http://127.0.0.1:* app://* file://* tauri://*] OLLAMA_SCHED_SPREAD:false]\"",
+    "response": null
+  },
+  {
+    "notice": "OllamaRuntimeWildcardOrigins",
+    "expected": false,
+    "body": "time=2026-12-31T10:00:00.000Z level=INFO source=routes.go:2550 msg=\"server config\" env=\"map[OLLAMA_DEBUG:false OLLAMA_ORIGINS:[http://localhost https://localhost http://localhost:* https://localhost:* http://127.0.0.1 http://127.0.0.1:* app://* file://* tauri://*] OLLAMA_SCHED_SPREAD:*]\"",
+    "response": null
+  },
+  {
+    "notice": "OllamaRuntimeWildcardOrigins",
+    "expected": false,
+    "body": "time=2026-12-31T10:00:00.000Z level=INFO source=routes.go:2550 msg=\"unrelated inventory\" env=\"map[OLLAMA_DEBUG:false OLLAMA_ORIGINS:[* http://localhost https://localhost http://localhost:* https://localhost:* http://127.0.0.1 http://127.0.0.1:* app://* file://* tauri://*] OLLAMA_SCHED_SPREAD:false]\"",
+    "response": null
+  },
+  {
+    "notice": "OllamaRuntimeWildcardOrigins",
+    "expected": false,
+    "body": "Configured origins include * and https://app.example.com",
+    "response": null
+  },
+  {
+    "notice": "VllmRuntimePrefixCacheDisabled",
+    "expected": true,
+    "body": "{\"event\":{\"action\":\"process_creation\"},\"process\":{\"command_line\":\"vllm serve org/model --no-enable-prefix-caching --port 8000\"}}",
+    "response": null
+  },
+  {
+    "notice": "VllmRuntimePrefixCacheDisabled",
+    "expected": true,
+    "body": "{\"event\":{\"action\":\"process_creation\"},\"process\":{\"command_line\":\"/opt/venv/bin/vllm serve org/model --no-enable-prefix-caching=true\"}}",
+    "response": null
+  },
+  {
+    "notice": "VllmRuntimePrefixCacheDisabled",
+    "expected": true,
+    "body": "{\"event\":{\"action\":\"process_creation\"},\"process\":{\"command_line\":\"python3 -m vllm.entrypoints.openai.api_server --model org/model --no-enable-prefix-caching\"}}",
+    "response": null
+  },
+  {
+    "notice": "VllmRuntimePrefixCacheDisabled",
+    "expected": true,
+    "body": "{\"event\":{\"action\":\"process_creation\"},\"process\":{\"command_line\":\"docker run --rm -p 8000:8000 vllm/vllm-openai:latest --model org/model --no-enable-prefix-caching\"}}",
+    "response": null
+  },
+  {
+    "notice": "VllmRuntimePrefixCacheDisabled",
+    "expected": true,
+    "body": "{}",
+    "response": "{\"event\":{\"action\":\"process_creation\"},\"process\":{\"command_line\":\"vllm serve org/model --no-enable-prefix-caching --port 8000\"}}"
+  },
+  {
+    "notice": "VllmRuntimePrefixCacheDisabled",
+    "expected": false,
+    "body": "{\"event\":{\"action\":\"process_creation\"},\"process\":{\"command_line\":\"vllm serve org/model --enable-prefix-caching\"}}",
+    "response": null
+  },
+  {
+    "notice": "VllmRuntimePrefixCacheDisabled",
+    "expected": false,
+    "body": "{\"event\":{\"action\":\"process_creation\"},\"process\":{\"command_line\":\"vllm serve org/model\"}}",
+    "response": null
+  },
+  {
+    "notice": "VllmRuntimePrefixCacheDisabled",
+    "expected": false,
+    "body": "{\"event\":{\"action\":\"process_creation\"},\"process\":{\"command_line\":\"vllm serve org/model --no-enable-prefix-caching=false\"}}",
+    "response": null
+  },
+  {
+    "notice": "VllmRuntimePrefixCacheDisabled",
+    "expected": false,
+    "body": "{\"event\":{\"action\":\"process_creation\"},\"process\":{\"command_line\":\"vllm serve org/model --no-enable-prefix-caching-extra\"}}",
+    "response": null
+  },
+  {
+    "notice": "VllmRuntimePrefixCacheDisabled",
+    "expected": false,
+    "body": "{\"event\":{\"action\":\"process_creation\"},\"process\":{\"command_line\":\"other-server serve org/model --no-enable-prefix-caching\"}}",
+    "response": null
+  },
+  {
+    "notice": "VllmRuntimePrefixCacheDisabled",
+    "expected": false,
+    "body": "{\"event\":{\"action\":\"process_creation\"},\"process\":{\"command_line\":\"docker run example/other-server --no-enable-prefix-caching\"}}",
+    "response": null
+  },
+  {
+    "notice": "VllmRuntimePrefixCacheDisabled",
+    "expected": false,
+    "body": "{\"event\":{\"action\":\"process_creation\"},\"process\":{\"command_line\":\"grep --no-enable-prefix-caching vllm serve\"}}",
+    "response": null
+  },
+  {
+    "notice": "VllmRuntimePrefixCacheDisabled",
+    "expected": false,
+    "body": "{\"event\":{\"action\":\"inventory\"},\"process\":{\"command_line\":\"vllm serve org/model --no-enable-prefix-caching\"}}",
+    "response": null
+  }
+]

@@ -1,5 +1,11 @@
 # Changelog
 
+## [Unreleased]
+
+### Added
+
+- Added runtime detections for agent framework code execution without isolation (A2A030), LiteLLM authentication fail-open events (GWY007), Ollama wildcard browser origins (MDL043), and disabled vLLM prefix caching (OPT028). Included positive and negative fixtures.
+
 ## [0.3.1] - 2026-12-31
 
 ### Added
