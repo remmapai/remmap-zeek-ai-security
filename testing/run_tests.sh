@@ -113,4 +113,22 @@ assert_not_contains "${TMP_ROOT}/aof_allowlist/notice.log" "RemMap::AOF_Tool_Fam
 assert_not_contains "${TMP_ROOT}/aof_allowlist/notice.log" "RemMap::AOF_AI_Platform_Exploit_Probe" "Allowlisted pentest subnet suppresses AOF platform probes"
 assert_not_contains "${TMP_ROOT}/aof_allowlist/notice.log" "RemMap::AOF_Framework_Artifact" "Allowlisted pentest subnet suppresses AOF artifacts"
 
-echo "ALL 33 ZEEK VERIFICATION ASSERTIONS PASSED"
+# 8. ARTEX and fork User-Agents
+run_case "aof_artex" "aof_artex.pcap"
+assert_contains "${TMP_ROOT}/aof_artex/notice.log" "User-Agent (artex-enrich/1.0)" "ARTEX-family User-Agent artex-enrich/1.0"
+assert_contains "${TMP_ROOT}/aof_artex/notice.log" "User-Agent (artex-agent)" "ARTEX-family User-Agent artex-agent"
+assert_contains "${TMP_ROOT}/aof_artex/notice.log" "User-Agent (artex/1.0)" "ARTEX-family User-Agent artex/1.0"
+assert_contains "${TMP_ROOT}/aof_artex/notice.log" "User-Agent (artx/1.0)" "ARTEX-family User-Agent artx/1.0"
+assert_contains "${TMP_ROOT}/aof_artex/notice.log" "User-Agent (antifox)" "ARTEX-family User-Agent antifox"
+assert_contains "${TMP_ROOT}/aof_artex/notice.log" "User-Agent (scopeweaver)" "ARTEX-family User-Agent scopeweaver"
+assert_contains "${TMP_ROOT}/aof_artex/notice.log" "User-Agent (ARTEX-ENRICH/1.0)" "ARTEX-family User-Agent ARTEX-ENRICH/1.0"
+assert_contains "${TMP_ROOT}/aof_artex/notice.log" "User-Agent (ArTex-Agent)" "ARTEX-family User-Agent ArTex-Agent"
+assert_contains "${TMP_ROOT}/aof_artex/notice.log" "User-Agent (ANTIFOX/1.0)" "ARTEX-family User-Agent ANTIFOX/1.0"
+assert_not_contains "${TMP_ROOT}/aof_artex/notice.log" "10.10.7.50" "Benign ARTEX-like text 1 does not alert"
+assert_not_contains "${TMP_ROOT}/aof_artex/notice.log" "10.10.7.51" "Benign ARTEX-like text 2 does not alert"
+assert_not_contains "${TMP_ROOT}/aof_artex/notice.log" "10.10.7.52" "Benign ARTEX-like text 3 does not alert"
+assert_not_contains "${TMP_ROOT}/aof_artex/notice.log" "10.10.7.53" "Benign ARTEX-like text 4 does not alert"
+run_case "aof_artex_allowlist" "aof_artex.pcap" -e 'redef RemMap::allowed_aof_scanners += { 10.10.7.0/24 };'
+assert_not_contains "${TMP_ROOT}/aof_artex_allowlist/notice.log" "RemMap::AOF_Framework_Artifact" "Allowlisted subnet suppresses ARTEX User-Agent notices"
+
+echo "ALL 47 ZEEK VERIFICATION ASSERTIONS PASSED"

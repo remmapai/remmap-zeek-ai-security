@@ -88,3 +88,13 @@ Detects autonomous offensive AI frameworks (ARTEX, CyberStrikeAI, PentAGI, HexSt
 - **`RemMap::AOF_Tool_Family_Burst`**: Single source IP cycling through `>= 3` normalized HTTP User-Agent tool families (`curl`, `python-http`, `go-scanner`, `cloud-cli`, `browser`, etc.) with `>= 15` requests inside a rolling 60-second window. Tunable via `RemMap::aof_min_tool_families`, `RemMap::aof_min_requests`, `RemMap::aof_window`, and suppressible for authorized pentest boxes via `RemMap::allowed_aof_scanners` / `RemMap::allowed_aof_scanner_addrs`.
 - **`RemMap::AOF_AI_Platform_Exploit_Probe`**: HTTP exploitation probes targeting internet-facing **Ray** (`/api/jobs`), **Langflow** (`/api/v1/validate/code`), **LiteLLM** admin endpoints, **Dify** setup/activation, and **Flowise** RCE paths.
 - **`RemMap::AOF_Framework_Artifact`**: Explicit AOF header/User-Agent/URI artifacts (`ARTEX_UA`, `HexStrike`, `CyberStrikeAI`, `PentAGI`, `/app/data/tasks/`, FastMCP offensive tool paths).
+
+#### ARTEX and fork User-Agents
+
+`RemMap::AOF_Framework_Artifact` also raises a high-severity notice for the User-Agents `artex-enrich/1.0`, `artex-agent`, `artex/1.0`, and `artx/1.0`, and for User-Agents containing `antifox` or `scopeweaver`. This check is case-insensitive and reads only the request's User-Agent header. These User-Agents are counted as the `artex` family by `RemMap::AOF_Tool_Family_Burst`; that existing burst notice remains useful because some newer ARTEX versions no longer send default User-Agents.
+
+Sources:
+
+- <https://www.microsoft.com/en-us/security/blog/2026/11/25/what-defenders-need-to-know-artex-agentic-ai-framework-threat-actors-abuse/>
+- <https://www.fortiguard.com/outbreak-alert/artex>
+- <https://stopartex.com>

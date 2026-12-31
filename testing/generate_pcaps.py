@@ -310,6 +310,25 @@ def gen_aof_behavioral():
     w.write()
 
 
+def gen_aof_artex():
+    w = PcapWriter(os.path.join(OUT_DIR, "aof_artex.pcap"))
+    ok_resp = b"HTTP/1.1 200 OK\r\nContent-Length: 2\r\n\r\nok"
+    positives = ["artex-enrich/1.0", "artex-agent", "artex/1.0", "artx/1.0", "antifox", "scopeweaver", "ARTEX-ENRICH/1.0", "ArTex-Agent", "ANTIFOX/1.0"]
+    for i, ua in enumerate(positives):
+        req = ("GET / HTTP/1.1\r\nHost: web.example.org\r\nUser-Agent: " + ua + "\r\n\r\n").encode()
+        w.add_tcp_flow(f"10.10.7.{10 + i}", 57000 + i, "10.10.7.100", 80, req, ok_resp)
+
+    negatives = [
+        b"GET /diy/artex/1.0 HTTP/1.1\r\nHost: artex.example.org\r\nUser-Agent: Mozilla/5.0\r\n\r\n",
+        b"GET / HTTP/1.1\r\nHost: web.example.org\r\nReferer: https://example.org/artex-enrich/1.0\r\nX-Product: Artex ceiling coating\r\nUser-Agent: curl/8.5.0\r\n\r\n",
+        b"GET /products?q=antifox&r=scopeweaver HTTP/1.1\r\nHost: web.example.org\r\nUser-Agent: Artex ceiling coating guide\r\n\r\n",
+        b"GET / HTTP/1.1\r\nHost: web.example.org\r\nUser-Agent: artex/1x0\r\n\r\n",
+    ]
+    for i, req in enumerate(negatives):
+        w.add_tcp_flow(f"10.10.7.{50 + i}", 57100 + i, "10.10.7.100", 80, req, ok_resp)
+    w.write()
+
+
 if __name__ == "__main__":
     gen_mcp_a2a()
     gen_llm_egress()
@@ -318,4 +337,5 @@ if __name__ == "__main__":
     gen_cloud_imds()
     gen_benign()
     gen_aof_behavioral()
-    print(f"Generated 7 synthetic PCAPs in {OUT_DIR}")
+    gen_aof_artex()
+    print(f"Generated 8 synthetic PCAPs in {OUT_DIR}")

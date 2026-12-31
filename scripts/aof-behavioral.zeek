@@ -57,6 +57,11 @@ const aof_flowise_rce_pat = /^\/api\/v1\/(node-load-method|export-import)(\/|$|\
 
 ## Explicit AOF framework header/UA/URI artifact patterns.
 const aof_artifact_hdr_pat = /(artex_ua|artex\/|hexstrike|cyberstrikeai|pentagi|strix-agent|fastmcp-pentest)/;
+## ARTEX and fork User-Agents; checked only against the User-Agent header.
+## Sources: https://www.microsoft.com/en-us/security/blog/2026/11/25/what-defenders-need-to-know-artex-agentic-ai-framework-threat-actors-abuse/
+##          https://www.fortiguard.com/outbreak-alert/artex
+##          https://stopartex.com
+const aof_artex_ua_pat = /(artex-enrich\/1\.0|artex-agent|artex\/1\.0|artx\/1\.0|antifox|scopeweaver)/;
 const aof_artifact_uri_pat = /(\/app\/data\/tasks\/|\/hexstrike(\/|$|\?)|\/fastmcp\/tools\/exec)/;
 
 function is_allowed_aof_scanner(a: addr): bool
@@ -69,6 +74,8 @@ function is_allowed_aof_scanner(a: addr): bool
 function classify_ua_family(ua: string): string
     {
     local low = to_lower(ua);
+    if ( aof_artex_ua_pat in low )
+        return "artex";
     if ( ua_curl_pat in low )
         return "curl";
     if ( ua_python_pat in low )
@@ -149,7 +156,17 @@ event http_header(c: connection, is_orig: bool, original_name: string,
 
     local low_name = to_lower(name);
     local low_val = to_lower(value);
-    if ( aof_artifact_hdr_pat in low_name || aof_artifact_hdr_pat in low_val )
+    if ( name == "USER-AGENT" && aof_artex_ua_pat in low_val )
+        {
+        NOTICE([
+            $note=RemMap::AOF_Framework_Artifact,
+            $conn=c,
+            $msg=fmt("High severity: ARTEX, AntiFox, or ScopeWeaver HTTP User-Agent (%s) from %s to %s", value, src, c$id$resp_h),
+            $sub="Reconnaissance",
+            $identifier=cat(src, c$id$resp_h, "artex-ua"),
+        ]);
+        }
+    else if ( aof_artifact_hdr_pat in low_name || aof_artifact_hdr_pat in low_val )
         {
         NOTICE([
             $note=RemMap::AOF_Framework_Artifact,
