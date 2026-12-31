@@ -231,7 +231,7 @@ const aof_artex_docker_pat = /artex-(fc-http|chain-dial)\/1\.0([^0-9.]|$)/;
 
 event zeek_init() &priority=5
     {
-    Analyzer::register_for_ports(Analyzer::ANALYZER_HTTP, 2375/tcp);
+    Analyzer::register_for_ports(Analyzer::ANALYZER_HTTP, set(2375/tcp));
     }
 
 event http_header(c: connection, is_orig: bool, original_name: string,
