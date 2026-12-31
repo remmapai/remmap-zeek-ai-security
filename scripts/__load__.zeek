@@ -6,3 +6,4 @@
 @load ./cloud-imds-exfil
 @load ./aof-behavioral
 @load ./agent-security
+@load ./agent-advisories

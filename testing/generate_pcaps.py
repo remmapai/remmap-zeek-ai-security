@@ -590,6 +590,32 @@ def gen_aof_artex_refresh():
     w.write()
 
 
+import json as _advisory_json
+
+
+def gen_agent_advisories():
+    w = PcapWriter(os.path.join(OUT_DIR, "agent_advisories.pcap"))
+    with open(os.path.join(os.path.dirname(__file__), "agent_advisories.json"), encoding="utf-8") as f:
+        cases = _advisory_json.load(f)
+    crlf = "\r\n"
+    for i, case in enumerate(cases):
+        body = case["body"]
+        host = case["host"]
+        if body is None:
+            req = f"GET / HTTP/1.1{crlf}Host: {host}{crlf}User-Agent: {case['ua']}{crlf}{crlf}"
+        else:
+            req = (f"POST /audit HTTP/1.1{crlf}Host: {host}{crlf}User-Agent: {case['ua']}{crlf}"
+                   f"Content-Type: application/json{crlf}Content-Length: {len(body.encode())}{crlf}{crlf}{body}")
+        content = case["response"] or ""
+        if case["location"]:
+            status = f"HTTP/1.1 302 Found{crlf}Location: {case['location']}{crlf}"
+        else:
+            status = f"HTTP/1.1 200 OK{crlf}"
+        resp = f"{status}Content-Type: application/json{crlf}Content-Length: {len(content.encode())}{crlf}{crlf}{content}"
+        w.add_tcp_flow(f"192.0.2.{10+i}", 59000+i, case["dst"], 80, req.encode(), resp.encode())
+    w.write()
+
+
 if __name__ == "__main__":
     gen_mcp_a2a()
     gen_llm_egress()
@@ -601,4 +627,5 @@ if __name__ == "__main__":
     gen_aof_artex()
     gen_agent_security()
     gen_aof_artex_refresh()
-    print(f"Generated 13 synthetic PCAPs in {OUT_DIR}")
+    gen_agent_advisories()
+    print(f"Generated 14 synthetic PCAPs in {OUT_DIR}")

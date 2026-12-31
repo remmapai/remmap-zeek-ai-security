@@ -126,3 +126,21 @@ Sources:
 The full package loads `scripts/agent-security.zeek`, which detects RemMap MCP001, MCP032, MCP033, and A2A025–A2A029 findings carried in unencrypted HTTP requests or responses. It also observes corresponding runtime behavior: credentials in MCP URLs, remote Chrome DevTools access, combinations of private, untrusted, and outbound MCP tools, undelimited email in model requests, unsigned agent identity headers, and privileged tools offered to review-only agents. It detects MCP calls to `browser_run_code_unsafe` and `shell_send` (CVE-2026-162819 and CVE-2026-162835).
 
 Encrypted HTTPS traffic is not inspected. Runtime email, identity, and review-agent signals are advisory indicators; exact configuration findings come from RemMap scans. Disable these detections with `RemMap::enable_agent_security_detection = F` or exempt sources with `RemMap::agent_security_exempt_subnets`.
+
+## Agent Configuration, Traffic Isolation, and Browser Detections
+
+These detections cover pullfrog Codex configuration changes, ARTEX cross-task traffic disclosure, and ARTEX shared-browser SSRF. Review the events before taking action.
+
+| Detection | Advisory | Zeek notice |
+| --- | --- | --- |
+| Pullfrog Codex Configuration Change | [CVE-2026-162880](https://www.cve.org/CVERecord?id=CVE-2026-162880) | `RemMap::Pullfrog_Codex_Config_Write` |
+| ARTEX Agent Traffic Reading | [CVE-2026-162817](https://www.cve.org/CVERecord?id=CVE-2026-162817) | `RemMap::ARTEX_Traffic_Tool_Access` |
+| ARTEX Browser Access to Internal Destinations | [CVE-2026-162831](https://www.cve.org/CVERecord?id=CVE-2026-162831) | `RemMap::ARTEX_Browser_Internal_Access` |
+
+Forward structured agent audit logs and set `service.name` to `pullfrog` or `artex` according to the originating agent. Normalize the following events at the collector:
+
+- Pullfrog file creation or modification: set `event.action` to `creation`, `modification`, or `file_write`, and record `file.path`. Agent commands in `process.command_line` are also checked for references to both `.codex/config.toml` and `mcp_servers`.
+- ARTEX traffic tools: set `event.action` to `traffic_search` or `traffic_get`, or set `event.action` to `tool_call` and `labels.agent_tool` to the tool name. MCP calls to these tools are also covered. Traffic-tool alerts are hunting leads; compare the calling task against the owner of the returned records.
+- ARTEX internal access: record the destination in `destination.ip` or `url.domain`. For browser events, set `event.action` to `browser_navigation` or `browser_redirect` and record the final destination or redirect target host in `url.domain`.
+
+Load the full package to enable `scripts/agent-advisories.zeek`. It also detects native HTTP metadata requests and redirects to internal destinations from clients observed using ARTEX identifiers. Zeek retains that association for ten minutes and inspects only unencrypted HTTP. Disable this module with `RemMap::enable_agent_advisory_detection = F`; excluded sources can be added to `RemMap::agent_advisory_exempt_subnets`.

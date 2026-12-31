@@ -216,4 +216,38 @@ assert_not_contains "$TMP_ROOT/aof_artex_refresh_disabled/notice.log" "RemMap::A
 
 echo "ALL 20 ADDITIONAL ARTEX ZEEK VERIFICATION ASSERTIONS PASSED"
 
-echo "ALL 80 ZEEK VERIFICATION ASSERTIONS PASSED"
+
+# Agent security advisory detections
+run_case "agent_advisories" "agent_advisories.pcap"
+python3 - "$TMP_ROOT/agent_advisories/notice.log" "$SCRIPT_DIR/agent_advisories.json" <<'PY'
+import json
+import sys
+from pathlib import Path
+
+path = Path(sys.argv[1])
+lines = path.read_text().splitlines() if path.exists() else []
+cases = json.loads(Path(sys.argv[2]).read_text())
+notices = sorted({c["notice"] for c in cases})
+failures = 0
+for i, case in enumerate(cases):
+    marker = f"advisory source 192.0.2.{10+i})"
+    observed = {n for n in notices for line in lines if marker in line and f"RemMap::{n}" in line}
+    expected = {case["notice"]} if case["expected"] else set()
+    if observed == expected:
+        print(f"PASS [agent advisory {i+1}: {case['notice']} expected={case['expected']}]")
+    else:
+        failures += 1
+        print(f"FAIL [agent advisory {i+1}: expected {sorted(expected)}, got {sorted(observed)}]")
+if failures:
+    sys.exit(1)
+PY
+
+run_case "agent_advisories_disabled" "agent_advisories.pcap" -e 'redef RemMap::enable_agent_advisory_detection = F;'
+run_case "agent_advisories_exempt" "agent_advisories.pcap" -e 'redef RemMap::agent_advisory_exempt_subnets += { 192.0.2.0/24 };'
+for advisory_case in agent_advisories_disabled agent_advisories_exempt; do
+  for advisory_notice in Pullfrog_Codex_Config_Write ARTEX_Traffic_Tool_Access ARTEX_Browser_Internal_Access; do
+    assert_not_contains "$TMP_ROOT/$advisory_case/notice.log" "RemMap::$advisory_notice" "$advisory_case suppresses $advisory_notice"
+  done
+done
+
+echo "ALL 119 ZEEK VERIFICATION ASSERTIONS PASSED"
