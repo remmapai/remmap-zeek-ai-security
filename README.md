@@ -278,9 +278,44 @@ TRC031 depends on the recorded activity; review representative traces before rem
 
 The `scripts/posture-findings.zeek` module reads forwarded audit events from unencrypted HTTP. Disable it with `redef RemMap::enable_posture_findings_detection = F;` or exempt sources with `RemMap::posture_findings_exempt_subnets`.
 
+## Memory, Identity, Payment, and Runtime Safeguard Findings
+
+| Detection | Source | Zeek notice |
+| --- | --- | --- |
+| Instruction-Like Content in Stored Memory | [MEM001](https://github.com/remmapai/remmap/blob/main/docs/MEMORY-AUDIT.md) | `RemMap::Agent_MEM001_MemoryInstructionContent` |
+| Memory Entry Has No Provenance | [MEM002](https://github.com/remmapai/remmap/blob/main/docs/MEMORY-AUDIT.md) | `RemMap::Agent_MEM002_MemoryMissingProvenance` |
+| Unverified Memory Entry | [MEM003](https://github.com/remmapai/remmap/blob/main/docs/MEMORY-AUDIT.md) | `RemMap::Agent_MEM003_MemoryUnverifiedEntry` |
+| Stale or Expired Memory Entry | [MEM004](https://github.com/remmapai/remmap/blob/main/docs/MEMORY-AUDIT.md) | `RemMap::Agent_MEM004_MemoryStaleEntry` |
+| Memory Retention Is Missing or Unbounded | [MEM005](https://github.com/remmapai/remmap/blob/main/docs/MEMORY-AUDIT.md) | `RemMap::Agent_MEM005_MemoryUnboundedRetention` |
+| Shared Memory Has No Isolation Boundary | [MEM006](https://github.com/remmapai/remmap/blob/main/docs/MEMORY-AUDIT.md) | `RemMap::Agent_MEM006_MemorySharedWithoutIsolation` |
+| Retrieved Content Persisted Without Review | [MEM007](https://github.com/remmapai/remmap/blob/main/docs/MEMORY-AUDIT.md) | `RemMap::Agent_MEM007_MemoryUnreviewedRetrievalWriteback` |
+| Agent With Destructive Tools Has No Kill Switch | [GRD011](https://github.com/remmapai/remmap/blob/main/docs/RUNTIME-RESPONSE-ACTIONS.md) | `RemMap::Agent_GRD011_DestructiveToolsNoKillSwitch` |
+| Agent With Destructive Tools Has No Circuit Breaker | [GRD012](https://github.com/remmapai/remmap/blob/main/docs/RUNTIME-RESPONSE-ACTIONS.md) | `RemMap::Agent_GRD012_DestructiveToolsNoCircuitBreaker` |
+| Destructive Agent Tool Does Not Require Approval | [GRD013](https://github.com/remmapai/remmap/blob/main/docs/RUNTIME-RESPONSE-ACTIONS.md) | `RemMap::Agent_GRD013_DestructiveToolsNoApproval` |
+| Shared Service Credential Across Agents or MCP Servers | [NHI001](https://github.com/remmapai/remmap/blob/main/docs/AGENT-IDENTITY.md) | `RemMap::Agent_NHI001_SharedServiceCredential` |
+| Agent Token Delegation Without Audience or Scope Restriction | [NHI002](https://github.com/remmapai/remmap/blob/main/docs/AGENT-IDENTITY.md) | `RemMap::Agent_NHI002_UnrestrictedTokenDelegation` |
+| Non-Expiring or Long-Lived Agent Token | [NHI003](https://github.com/remmapai/remmap/blob/main/docs/AGENT-IDENTITY.md) | `RemMap::Agent_NHI003_LongLivedToken` |
+| Claimed Agent Identity Has No Verifiable Signature | [NHI004](https://github.com/remmapai/remmap/blob/main/docs/AGENT-IDENTITY.md) | `RemMap::Agent_NHI004_IdentityWithoutSignature` |
+| Subagent Inherits Full Parent Credentials | [NHI005](https://github.com/remmapai/remmap/blob/main/docs/AGENT-IDENTITY.md) | `RemMap::Agent_NHI005_SubagentInheritsParentCredentials` |
+| Agent Payment Flow Has No Spending Limit | [PAY001](https://github.com/remmapai/remmap/blob/main/docs/AGENT-PAYMENTS.md) | `RemMap::Agent_PAY001_PaymentNoSpendingLimit` |
+| Agent Payments Bypass Human Approval | [PAY002](https://github.com/remmapai/remmap/blob/main/docs/AGENT-PAYMENTS.md) | `RemMap::Agent_PAY002_PaymentApprovalBypass` |
+| Payment Signing Secret Exposed to Agent Context | [PAY003](https://github.com/remmapai/remmap/blob/main/docs/AGENT-PAYMENTS.md) | `RemMap::Agent_PAY003_PaymentSigningSecretExposure` |
+| Payment Recipient Is Not Pinned | [PAY004](https://github.com/remmapai/remmap/blob/main/docs/AGENT-PAYMENTS.md) | `RemMap::Agent_PAY004_PaymentUnpinnedRecipient` |
+| Agent Payments Lack Network or Asset Restrictions | [PAY005](https://github.com/remmapai/remmap/blob/main/docs/AGENT-PAYMENTS.md) | `RemMap::Agent_PAY005_PaymentUnrestrictedNetworkAsset` |
+| Repeated Identical Paid Tool Calls | [PAY006](https://github.com/remmapai/remmap/blob/main/docs/AGENT-PAYMENTS.md) | `RemMap::Agent_PAY006_PaymentRepeatedPaidCalls` |
+
+Forward individual findings as JSONL, OCSF, or ECS, one event per line, from these RemMap scans:
+
+- `remmap scan . --modules memory,response-actions,agent-identity --format jsonl`
+- `remmap scan . --only agent_payments --format jsonl`
+
+The detections also match the corresponding Splunk and Elastic SARIF ingestion events and RemMap Zeek notices. Baselined findings are excluded.
+
+The `scripts/memory-identity-findings.zeek` module reads forwarded audit events from unencrypted HTTP. Disable it with `redef RemMap::enable_memory_identity_findings_detection = F;` or exempt sources with `RemMap::memory_identity_findings_exempt_subnets`.
+
 ## MITRE ATLAS and ATT&CK
 
-73 AI security detections are mapped to specific techniques in MITRE ATLAS 2026.12 and MITRE ATT&CK Enterprise 20.2. See the [searchable mapping table](mappings/README.md) or the [JSON catalog](mappings/mitre-mappings.json).
+94 AI security detections are mapped to specific techniques in MITRE ATLAS 2026.12 and MITRE ATT&CK Enterprise 20.2. See the [searchable mapping table](mappings/README.md) or the [JSON catalog](mappings/mitre-mappings.json).
 
 Notice type declarations document the corresponding MITRE ATLAS and ATT&CK identifiers.
 

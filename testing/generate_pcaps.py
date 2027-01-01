@@ -738,6 +738,24 @@ def gen_posture_findings_safeguards():
     w.write()
 
 
+def gen_memory_identity_findings_safeguards():
+    w = PcapWriter(os.path.join(OUT_DIR, "memory_identity_findings_safeguards.pcap"))
+    with open(os.path.join(os.path.dirname(__file__), "memory_identity_findings_safeguards.json"), encoding="utf-8") as f:
+        cases = _runtime_json.load(f)
+    crlf = "\r\n"
+    networks = ("192.0.2", "198.51.100", "203.0.113")
+    for i, case in enumerate(cases):
+        body = case["body"]
+        req = (f"POST {case.get('uri', '/audit')} HTTP/1.1{crlf}Host: audit.example.org{crlf}User-Agent: fixture-client{crlf}"
+               f"Content-Type: {case.get('content_type', 'application/json')}{crlf}"
+               f"Content-Length: {len(body.encode())}{crlf}{crlf}{body}")
+        content = case["response"] or ""
+        resp = f"HTTP/1.1 200 OK{crlf}Content-Type: application/json{crlf}Content-Length: {len(content.encode())}{crlf}{crlf}{content}"
+        source = f"{networks[i // 240]}.{10 + i % 240}"
+        w.add_tcp_flow(source, 40000+i, "192.0.2.250", 80, req.encode(), resp.encode())
+    w.write()
+
+
 if __name__ == "__main__":
     gen_mcp_a2a()
     gen_llm_egress()
@@ -756,4 +774,5 @@ if __name__ == "__main__":
     gen_session_findings_safeguards()
     gen_mcp_startup_safeguards()
     gen_posture_findings_safeguards()
-    print(f"Generated 20 synthetic PCAPs in {OUT_DIR}")
+    gen_memory_identity_findings_safeguards()
+    print(f"Generated 21 synthetic PCAPs in {OUT_DIR}")

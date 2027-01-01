@@ -13,3 +13,4 @@
 @load ./deployment-findings
 @load ./session-findings
 @load ./posture-findings
+@load ./memory-identity-findings

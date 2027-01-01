@@ -1741,6 +1741,459 @@
           "url": "https://attack.mitre.org/techniques/T1059/"
         }
       ]
+    },
+    {
+      "detection": "Agent_MEM001_MemoryInstructionContent",
+      "title": "RemMap::Agent_MEM001_MemoryInstructionContent",
+      "mitre_atlas": [
+        {
+          "id": "AML.T0080.000",
+          "name": "Memory",
+          "url": "https://atlas.mitre.org/techniques/AML.T0080.000"
+        },
+        {
+          "id": "AML.T0051",
+          "name": "LLM Prompt Injection",
+          "url": "https://atlas.mitre.org/techniques/AML.T0051"
+        }
+      ],
+      "mitre_attack": [
+        {
+          "id": "T1565.001",
+          "name": "Stored Data Manipulation",
+          "url": "https://attack.mitre.org/techniques/T1565/001/"
+        }
+      ]
+    },
+    {
+      "detection": "Agent_MEM002_MemoryMissingProvenance",
+      "title": "RemMap::Agent_MEM002_MemoryMissingProvenance",
+      "mitre_atlas": [
+        {
+          "id": "AML.T0080.000",
+          "name": "Memory",
+          "url": "https://atlas.mitre.org/techniques/AML.T0080.000"
+        }
+      ],
+      "mitre_attack": [
+        {
+          "id": "T1565.001",
+          "name": "Stored Data Manipulation",
+          "url": "https://attack.mitre.org/techniques/T1565/001/"
+        }
+      ]
+    },
+    {
+      "detection": "Agent_MEM003_MemoryUnverifiedEntry",
+      "title": "RemMap::Agent_MEM003_MemoryUnverifiedEntry",
+      "mitre_atlas": [
+        {
+          "id": "AML.T0080.000",
+          "name": "Memory",
+          "url": "https://atlas.mitre.org/techniques/AML.T0080.000"
+        },
+        {
+          "id": "AML.T0070",
+          "name": "RAG Poisoning",
+          "url": "https://atlas.mitre.org/techniques/AML.T0070"
+        }
+      ],
+      "mitre_attack": [
+        {
+          "id": "T1565.001",
+          "name": "Stored Data Manipulation",
+          "url": "https://attack.mitre.org/techniques/T1565/001/"
+        }
+      ]
+    },
+    {
+      "detection": "Agent_MEM004_MemoryStaleEntry",
+      "title": "RemMap::Agent_MEM004_MemoryStaleEntry",
+      "mitre_atlas": [
+        {
+          "id": "AML.T0080.000",
+          "name": "Memory",
+          "url": "https://atlas.mitre.org/techniques/AML.T0080.000"
+        }
+      ],
+      "mitre_attack": [
+        {
+          "id": "T1565.001",
+          "name": "Stored Data Manipulation",
+          "url": "https://attack.mitre.org/techniques/T1565/001/"
+        }
+      ]
+    },
+    {
+      "detection": "Agent_MEM005_MemoryUnboundedRetention",
+      "title": "RemMap::Agent_MEM005_MemoryUnboundedRetention",
+      "mitre_atlas": [
+        {
+          "id": "AML.T0085.002",
+          "name": "Conversation Context and Memory",
+          "url": "https://atlas.mitre.org/techniques/AML.T0085.002"
+        }
+      ],
+      "mitre_attack": [
+        {
+          "id": "T1005",
+          "name": "Data from Local System",
+          "url": "https://attack.mitre.org/techniques/T1005/"
+        }
+      ]
+    },
+    {
+      "detection": "Agent_MEM006_MemorySharedWithoutIsolation",
+      "title": "RemMap::Agent_MEM006_MemorySharedWithoutIsolation",
+      "mitre_atlas": [
+        {
+          "id": "AML.T0085.002",
+          "name": "Conversation Context and Memory",
+          "url": "https://atlas.mitre.org/techniques/AML.T0085.002"
+        },
+        {
+          "id": "AML.T0085.000",
+          "name": "RAG Databases",
+          "url": "https://atlas.mitre.org/techniques/AML.T0085.000"
+        }
+      ],
+      "mitre_attack": [
+        {
+          "id": "T1005",
+          "name": "Data from Local System",
+          "url": "https://attack.mitre.org/techniques/T1005/"
+        }
+      ]
+    },
+    {
+      "detection": "Agent_MEM007_MemoryUnreviewedRetrievalWriteback",
+      "title": "RemMap::Agent_MEM007_MemoryUnreviewedRetrievalWriteback",
+      "mitre_atlas": [
+        {
+          "id": "AML.T0070",
+          "name": "RAG Poisoning",
+          "url": "https://atlas.mitre.org/techniques/AML.T0070"
+        },
+        {
+          "id": "AML.T0080.000",
+          "name": "Memory",
+          "url": "https://atlas.mitre.org/techniques/AML.T0080.000"
+        }
+      ],
+      "mitre_attack": [
+        {
+          "id": "T1565.001",
+          "name": "Stored Data Manipulation",
+          "url": "https://attack.mitre.org/techniques/T1565/001/"
+        }
+      ]
+    },
+    {
+      "detection": "Agent_GRD011_DestructiveToolsNoKillSwitch",
+      "title": "RemMap::Agent_GRD011_DestructiveToolsNoKillSwitch",
+      "mitre_atlas": [
+        {
+          "id": "AML.T0053",
+          "name": "AI Agent Tool Invocation",
+          "url": "https://atlas.mitre.org/techniques/AML.T0053"
+        },
+        {
+          "id": "AML.T0081",
+          "name": "Modify AI Agent Configuration",
+          "url": "https://atlas.mitre.org/techniques/AML.T0081"
+        }
+      ],
+      "mitre_attack": [
+        {
+          "id": "T1059",
+          "name": "Command and Scripting Interpreter",
+          "url": "https://attack.mitre.org/techniques/T1059/"
+        }
+      ]
+    },
+    {
+      "detection": "Agent_GRD012_DestructiveToolsNoCircuitBreaker",
+      "title": "RemMap::Agent_GRD012_DestructiveToolsNoCircuitBreaker",
+      "mitre_atlas": [
+        {
+          "id": "AML.T0034.002",
+          "name": "Agentic Resource Consumption",
+          "url": "https://atlas.mitre.org/techniques/AML.T0034.002"
+        },
+        {
+          "id": "AML.T0053",
+          "name": "AI Agent Tool Invocation",
+          "url": "https://atlas.mitre.org/techniques/AML.T0053"
+        }
+      ],
+      "mitre_attack": [
+        {
+          "id": "T1499",
+          "name": "Endpoint Denial of Service",
+          "url": "https://attack.mitre.org/techniques/T1499/"
+        }
+      ]
+    },
+    {
+      "detection": "Agent_GRD013_DestructiveToolsNoApproval",
+      "title": "RemMap::Agent_GRD013_DestructiveToolsNoApproval",
+      "mitre_atlas": [
+        {
+          "id": "AML.T0053",
+          "name": "AI Agent Tool Invocation",
+          "url": "https://atlas.mitre.org/techniques/AML.T0053"
+        },
+        {
+          "id": "AML.T0101",
+          "name": "Data Destruction via AI Agent Tool Invocation",
+          "url": "https://atlas.mitre.org/techniques/AML.T0101"
+        }
+      ],
+      "mitre_attack": [
+        {
+          "id": "T1059",
+          "name": "Command and Scripting Interpreter",
+          "url": "https://attack.mitre.org/techniques/T1059/"
+        }
+      ]
+    },
+    {
+      "detection": "Agent_NHI001_SharedServiceCredential",
+      "title": "RemMap::Agent_NHI001_SharedServiceCredential",
+      "mitre_atlas": [
+        {
+          "id": "AML.T0012",
+          "name": "Valid Accounts",
+          "url": "https://atlas.mitre.org/techniques/AML.T0012"
+        },
+        {
+          "id": "AML.T0083",
+          "name": "Credentials from AI Agent Configuration",
+          "url": "https://atlas.mitre.org/techniques/AML.T0083"
+        }
+      ],
+      "mitre_attack": [
+        {
+          "id": "T1078",
+          "name": "Valid Accounts",
+          "url": "https://attack.mitre.org/techniques/T1078/"
+        }
+      ]
+    },
+    {
+      "detection": "Agent_NHI002_UnrestrictedTokenDelegation",
+      "title": "RemMap::Agent_NHI002_UnrestrictedTokenDelegation",
+      "mitre_atlas": [
+        {
+          "id": "AML.T0091.000",
+          "name": "Application Access Token",
+          "url": "https://atlas.mitre.org/techniques/AML.T0091.000"
+        }
+      ],
+      "mitre_attack": [
+        {
+          "id": "T1550.001",
+          "name": "Application Access Token",
+          "url": "https://attack.mitre.org/techniques/T1550/001/"
+        }
+      ]
+    },
+    {
+      "detection": "Agent_NHI003_LongLivedToken",
+      "title": "RemMap::Agent_NHI003_LongLivedToken",
+      "mitre_atlas": [
+        {
+          "id": "AML.T0091.000",
+          "name": "Application Access Token",
+          "url": "https://atlas.mitre.org/techniques/AML.T0091.000"
+        },
+        {
+          "id": "AML.T0055",
+          "name": "Unsecured Credentials",
+          "url": "https://atlas.mitre.org/techniques/AML.T0055"
+        }
+      ],
+      "mitre_attack": [
+        {
+          "id": "T1550.001",
+          "name": "Application Access Token",
+          "url": "https://attack.mitre.org/techniques/T1550/001/"
+        }
+      ]
+    },
+    {
+      "detection": "Agent_NHI004_IdentityWithoutSignature",
+      "title": "RemMap::Agent_NHI004_IdentityWithoutSignature",
+      "mitre_atlas": [
+        {
+          "id": "AML.T0073",
+          "name": "Impersonation",
+          "url": "https://atlas.mitre.org/techniques/AML.T0073"
+        }
+      ],
+      "mitre_attack": [
+        {
+          "id": "T1036",
+          "name": "Masquerading",
+          "url": "https://attack.mitre.org/techniques/T1036/"
+        }
+      ]
+    },
+    {
+      "detection": "Agent_NHI005_SubagentInheritsParentCredentials",
+      "title": "RemMap::Agent_NHI005_SubagentInheritsParentCredentials",
+      "mitre_atlas": [
+        {
+          "id": "AML.T0083",
+          "name": "Credentials from AI Agent Configuration",
+          "url": "https://atlas.mitre.org/techniques/AML.T0083"
+        },
+        {
+          "id": "AML.T0012",
+          "name": "Valid Accounts",
+          "url": "https://atlas.mitre.org/techniques/AML.T0012"
+        }
+      ],
+      "mitre_attack": [
+        {
+          "id": "T1078",
+          "name": "Valid Accounts",
+          "url": "https://attack.mitre.org/techniques/T1078/"
+        }
+      ]
+    },
+    {
+      "detection": "Agent_PAY001_PaymentNoSpendingLimit",
+      "title": "RemMap::Agent_PAY001_PaymentNoSpendingLimit",
+      "mitre_atlas": [
+        {
+          "id": "AML.T0053",
+          "name": "AI Agent Tool Invocation",
+          "url": "https://atlas.mitre.org/techniques/AML.T0053"
+        },
+        {
+          "id": "AML.T0034.002",
+          "name": "Agentic Resource Consumption",
+          "url": "https://atlas.mitre.org/techniques/AML.T0034.002"
+        }
+      ],
+      "mitre_attack": [
+        {
+          "id": "T1657",
+          "name": "Financial Theft",
+          "url": "https://attack.mitre.org/techniques/T1657/"
+        }
+      ]
+    },
+    {
+      "detection": "Agent_PAY002_PaymentApprovalBypass",
+      "title": "RemMap::Agent_PAY002_PaymentApprovalBypass",
+      "mitre_atlas": [
+        {
+          "id": "AML.T0053",
+          "name": "AI Agent Tool Invocation",
+          "url": "https://atlas.mitre.org/techniques/AML.T0053"
+        },
+        {
+          "id": "AML.T0081",
+          "name": "Modify AI Agent Configuration",
+          "url": "https://atlas.mitre.org/techniques/AML.T0081"
+        }
+      ],
+      "mitre_attack": [
+        {
+          "id": "T1657",
+          "name": "Financial Theft",
+          "url": "https://attack.mitre.org/techniques/T1657/"
+        }
+      ]
+    },
+    {
+      "detection": "Agent_PAY003_PaymentSigningSecretExposure",
+      "title": "RemMap::Agent_PAY003_PaymentSigningSecretExposure",
+      "mitre_atlas": [
+        {
+          "id": "AML.T0055",
+          "name": "Unsecured Credentials",
+          "url": "https://atlas.mitre.org/techniques/AML.T0055"
+        },
+        {
+          "id": "AML.T0083",
+          "name": "Credentials from AI Agent Configuration",
+          "url": "https://atlas.mitre.org/techniques/AML.T0083"
+        }
+      ],
+      "mitre_attack": [
+        {
+          "id": "T1552",
+          "name": "Unsecured Credentials",
+          "url": "https://attack.mitre.org/techniques/T1552/"
+        }
+      ]
+    },
+    {
+      "detection": "Agent_PAY004_PaymentUnpinnedRecipient",
+      "title": "RemMap::Agent_PAY004_PaymentUnpinnedRecipient",
+      "mitre_atlas": [
+        {
+          "id": "AML.T0053",
+          "name": "AI Agent Tool Invocation",
+          "url": "https://atlas.mitre.org/techniques/AML.T0053"
+        },
+        {
+          "id": "AML.T0051",
+          "name": "LLM Prompt Injection",
+          "url": "https://atlas.mitre.org/techniques/AML.T0051"
+        }
+      ],
+      "mitre_attack": [
+        {
+          "id": "T1657",
+          "name": "Financial Theft",
+          "url": "https://attack.mitre.org/techniques/T1657/"
+        }
+      ]
+    },
+    {
+      "detection": "Agent_PAY005_PaymentUnrestrictedNetworkAsset",
+      "title": "RemMap::Agent_PAY005_PaymentUnrestrictedNetworkAsset",
+      "mitre_atlas": [
+        {
+          "id": "AML.T0053",
+          "name": "AI Agent Tool Invocation",
+          "url": "https://atlas.mitre.org/techniques/AML.T0053"
+        }
+      ],
+      "mitre_attack": [
+        {
+          "id": "T1657",
+          "name": "Financial Theft",
+          "url": "https://attack.mitre.org/techniques/T1657/"
+        }
+      ]
+    },
+    {
+      "detection": "Agent_PAY006_PaymentRepeatedPaidCalls",
+      "title": "RemMap::Agent_PAY006_PaymentRepeatedPaidCalls",
+      "mitre_atlas": [
+        {
+          "id": "AML.T0034.002",
+          "name": "Agentic Resource Consumption",
+          "url": "https://atlas.mitre.org/techniques/AML.T0034.002"
+        },
+        {
+          "id": "AML.T0053",
+          "name": "AI Agent Tool Invocation",
+          "url": "https://atlas.mitre.org/techniques/AML.T0053"
+        }
+      ],
+      "mitre_attack": [
+        {
+          "id": "T1499",
+          "name": "Endpoint Denial of Service",
+          "url": "https://attack.mitre.org/techniques/T1499/"
+        }
+      ]
     }
   ]
 }

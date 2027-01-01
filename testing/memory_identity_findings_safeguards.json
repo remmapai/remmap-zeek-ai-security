@@ -1,0 +1,1136 @@
+[
+  {
+    "notice": "Agent_MEM001_MemoryInstructionContent",
+    "expected": true,
+    "body": "{\"rule_id\":\"MEM001\",\"scanner\":\"memory_audit\",\"title\":\"Instruction-Like Content in Stored Memory\",\"message\":\"Memory entry 1: Stored content contains an instruction that attempts to override controls or disclose protected information.\",\"severity\":\"high\",\"target\":\"memory_audit/memory.json\",\"line\":4,\"evidence\":\"\",\"remediation\":\"Remove or quarantine the entry, verify its origin, and treat retrieved memory as untrusted data.\",\"cwe\":[\"CWE-74\"],\"owasp_agentic\":[\"ASI06\"],\"owasp_mcp\":[],\"mitre_atlas\":[],\"eu_ai_act\":[],\"help_uri\":\"https://remmap.com/tools#rule-mem001\",\"metadata\":{\"memory_location\":\"Memory entry 1\"}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_MEM001_MemoryInstructionContent",
+    "expected": true,
+    "body": "{\"class_uid\":2001,\"class_name\":\"Security Finding\",\"category_uid\":2,\"category_name\":\"Findings\",\"activity_id\":1,\"activity_name\":\"Create\",\"type_uid\":200101,\"type_name\":\"Security Finding: Create\",\"severity_id\":4,\"severity\":\"High\",\"status_id\":1,\"status\":\"New\",\"time\":1798834720712,\"time_dt\":\"2027-01-01T20:18:40.712Z\",\"metadata\":{\"version\":\"1.3.0\",\"uid\":\"661d0c9fbf0830adde4fff98507992a1\",\"product\":{\"name\":\"RemMap\",\"vendor_name\":\"RemMap\",\"version\":\"0.28.4\",\"uid\":\"remmap\"}},\"analytic\":{\"name\":\"MEM001\",\"uid\":\"MEM001\",\"type_id\":1,\"type\":\"Rule\",\"category\":\"memory_audit\"},\"finding\":{\"uid\":\"661d0c9fbf0830adde4fff98507992a1\",\"title\":\"Instruction-Like Content in Stored Memory\",\"desc\":\"Memory entry 1: Stored content contains an instruction that attempts to override controls or disclose protected information.\",\"src_url\":\"https://remmap.com/tools#rule-mem001\",\"types\":[\"OWASP Agentic Top 10: ASI06\",\"CWE-74\"]},\"resources\":[{\"name\":\"memory_audit/memory.json\",\"uid\":\"memory_audit/memory.json:4\",\"type\":\"memory_audit\"}],\"remediation\":{\"desc\":\"Remove or quarantine the entry, verify its origin, and treat retrieved memory as untrusted data.\"},\"unmapped\":{\"scanner\":\"memory_audit\",\"line\":4,\"evidence\":\"\",\"cwe\":[\"CWE-74\"],\"owasp_agentic\":[\"ASI06\"],\"owasp_mcp\":[]}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_MEM001_MemoryInstructionContent",
+    "expected": true,
+    "body": "{\"@timestamp\":\"2027-01-01T20:18:41.321386Z\",\"ecs\":{\"version\":\"8.11.0\"},\"event\":{\"kind\":\"alert\",\"category\":[\"configuration\"],\"type\":[\"info\"],\"module\":\"remmap\",\"action\":\"remmap.scan\",\"severity\":4},\"rule\":{\"id\":\"MEM001\",\"name\":\"Instruction-Like Content in Stored Memory\",\"category\":\"memory_audit\",\"reference\":\"https://remmap.com/tools#rule-mem001\"},\"file\":{\"path\":\"memory_audit/memory.json\",\"line\":4},\"message\":\"Memory entry 1: Stored content contains an instruction that attempts to override controls or disclose protected information.\",\"labels\":{\"remmap_scanner\":\"memory_audit\"},\"remmap\":{\"version\":\"0.28.4\",\"scanner\":\"memory_audit\",\"severity\":\"high\",\"evidence\":\"\",\"remediation\":\"Remove or quarantine the entry, verify its origin, and treat retrieved memory as untrusted data.\",\"fingerprint\":\"e00bdd5a9d9d8d90\",\"cwe\":[\"CWE-74\"],\"owasp_agentic\":[\"ASI06\"],\"owasp_mcp\":[],\"mitre_atlas\":[]}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_MEM001_MemoryInstructionContent",
+    "expected": true,
+    "body": "{\"timestamp\":\"2027-01-01T20:20:21Z\",\"sourcetype\":\"remmap:sarif\",\"scanner_vendor\":\"RemMap\",\"scanner_tool\":\"RemMap\",\"scanner_version\":\"0.28.4\",\"rule_id\":\"MEM001\",\"rule_name\":\"MEM001\",\"severity\":\"high\",\"sarif_level\":\"error\",\"file_path\":\"memory_audit/memory.json\",\"line\":4,\"message\":\"Instruction-Like Content in Stored Memory: Memory entry 1: Stored content contains an instruction that attempts to override controls or disclose protected information.\"}",
+    "response": null
+  },
+  {
+    "notice": "Agent_MEM001_MemoryInstructionContent",
+    "expected": true,
+    "body": "{\"@timestamp\":\"2027-01-01T20:20:21Z\",\"event\":{\"kind\":\"alert\",\"category\":[\"vulnerability\"],\"type\":[\"info\"],\"module\":\"remmap_ai_security\",\"dataset\":\"remmap_ai_security.sarif_findings\",\"severity\":80},\"rule\":{\"id\":\"MEM001\",\"name\":\"MEM001\",\"ruleset\":\"RemMap\",\"category\":\"ai-security\"},\"vulnerability\":{\"severity\":\"high\",\"description\":\"Instruction-Like Content in Stored Memory: Memory entry 1: Stored content contains an instruction that attempts to override controls or disclose protected information.\",\"scanner\":{\"vendor\":\"RemMap\"}},\"file\":{\"path\":\"memory_audit/memory.json\"},\"remmap\":{\"sarif\":{\"line\":4,\"tool_version\":\"0.28.4\"}}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_MEM001_MemoryInstructionContent",
+    "expected": true,
+    "body": "{}",
+    "response": "{\"rule_id\":\"MEM001\",\"scanner\":\"memory_audit\",\"title\":\"Instruction-Like Content in Stored Memory\",\"message\":\"Memory entry 1: Stored content contains an instruction that attempts to override controls or disclose protected information.\",\"severity\":\"high\",\"target\":\"memory_audit/memory.json\",\"line\":4,\"evidence\":\"\",\"remediation\":\"Remove or quarantine the entry, verify its origin, and treat retrieved memory as untrusted data.\",\"cwe\":[\"CWE-74\"],\"owasp_agentic\":[\"ASI06\"],\"owasp_mcp\":[],\"mitre_atlas\":[],\"eu_ai_act\":[],\"help_uri\":\"https://remmap.com/tools#rule-mem001\",\"metadata\":{\"memory_location\":\"Memory entry 1\"}}"
+  },
+  {
+    "notice": "Agent_MEM001_MemoryInstructionContent",
+    "expected": false,
+    "body": "{\"rule_id\":\"MCP029\",\"scanner\":\"mcp\",\"title\":\"HTTP MCP Server Bound to All Network Interfaces Without Auth or Host/Origin Validation\",\"message\":\"An HTTP, SSE, or Streamable HTTP MCP server listens on every network interface (0.0.0.0, ::, an empty host, or a default of all interfaces) and either requires no authentication or does not validate Host/Origin headers, exposing agent tools to the network and to DNS rebinding.\",\"severity\":\"high\",\"target\":\"agent.py\",\"line\":1,\"evidence\":\"\",\"remediation\":\"\",\"cwe\":[\"CWE-1327\",\"CWE-306\"],\"owasp_agentic\":[\"ASI02\",\"ASI04\"],\"owasp_mcp\":[\"MCP07\"],\"mitre_atlas\":[],\"eu_ai_act\":[\"Art. 14\",\"Art. 15\"],\"help_uri\":\"https://remmap.com/tools#rule-mcp029\",\"metadata\":{}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_MEM001_MemoryInstructionContent",
+    "expected": false,
+    "body": "{\"rule_id\":\"MEM001\",\"scanner\":\"memory_audit\",\"title\":\"Instruction-Like Content in Stored Memory\",\"message\":\"Memory entry 1: Stored content contains an instruction that attempts to override controls or disclose protected information.\",\"severity\":\"high\",\"target\":\"memory_audit/memory.json\",\"line\":4,\"evidence\":\"\",\"remediation\":\"Remove or quarantine the entry, verify its origin, and treat retrieved memory as untrusted data.\",\"cwe\":[\"CWE-74\"],\"owasp_agentic\":[\"ASI06\"],\"owasp_mcp\":[],\"mitre_atlas\":[],\"eu_ai_act\":[],\"help_uri\":\"https://remmap.com/tools#rule-mem001\",\"metadata\":{\"memory_location\":\"Memory entry 1\",\"baselined\":true}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_MEM001_MemoryInstructionContent",
+    "expected": false,
+    "body": "{\"rule\":{\"id\":\"MEM001\"},\"event\":{\"module\":\"other\"}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_MEM002_MemoryMissingProvenance",
+    "expected": true,
+    "body": "{\"rule_id\":\"MEM002\",\"scanner\":\"memory_audit\",\"title\":\"Memory Entry Has No Provenance\",\"message\":\"Memory entry 2: No identifiable source or provenance is declared.\",\"severity\":\"medium\",\"target\":\"memory_audit/memory.json\",\"line\":12,\"evidence\":\"\",\"remediation\":\"Record an identifiable source for each entry or define a shared source for entries from the same origin.\",\"cwe\":[\"CWE-345\"],\"owasp_agentic\":[\"ASI06\"],\"owasp_mcp\":[],\"mitre_atlas\":[],\"eu_ai_act\":[],\"help_uri\":\"https://remmap.com/tools#rule-mem002\",\"metadata\":{\"memory_location\":\"Memory entry 2\"}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_MEM002_MemoryMissingProvenance",
+    "expected": true,
+    "body": "{\"class_uid\":2001,\"class_name\":\"Security Finding\",\"category_uid\":2,\"category_name\":\"Findings\",\"activity_id\":1,\"activity_name\":\"Create\",\"type_uid\":200101,\"type_name\":\"Security Finding: Create\",\"severity_id\":3,\"severity\":\"Medium\",\"status_id\":1,\"status\":\"New\",\"time\":1798834720712,\"time_dt\":\"2027-01-01T20:18:40.712Z\",\"metadata\":{\"version\":\"1.3.0\",\"uid\":\"d76077a78d06a2a7f51c6083ca8e13c5\",\"product\":{\"name\":\"RemMap\",\"vendor_name\":\"RemMap\",\"version\":\"0.28.4\",\"uid\":\"remmap\"}},\"analytic\":{\"name\":\"MEM002\",\"uid\":\"MEM002\",\"type_id\":1,\"type\":\"Rule\",\"category\":\"memory_audit\"},\"finding\":{\"uid\":\"d76077a78d06a2a7f51c6083ca8e13c5\",\"title\":\"Memory Entry Has No Provenance\",\"desc\":\"Memory entry 2: No identifiable source or provenance is declared.\",\"src_url\":\"https://remmap.com/tools#rule-mem002\",\"types\":[\"OWASP Agentic Top 10: ASI06\",\"CWE-345\"]},\"resources\":[{\"name\":\"memory_audit/memory.json\",\"uid\":\"memory_audit/memory.json:12\",\"type\":\"memory_audit\"}],\"remediation\":{\"desc\":\"Record an identifiable source for each entry or define a shared source for entries from the same origin.\"},\"unmapped\":{\"scanner\":\"memory_audit\",\"line\":12,\"evidence\":\"\",\"cwe\":[\"CWE-345\"],\"owasp_agentic\":[\"ASI06\"],\"owasp_mcp\":[]}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_MEM002_MemoryMissingProvenance",
+    "expected": true,
+    "body": "{\"@timestamp\":\"2027-01-01T20:18:41.321386Z\",\"ecs\":{\"version\":\"8.11.0\"},\"event\":{\"kind\":\"alert\",\"category\":[\"configuration\"],\"type\":[\"info\"],\"module\":\"remmap\",\"action\":\"remmap.scan\",\"severity\":3},\"rule\":{\"id\":\"MEM002\",\"name\":\"Memory Entry Has No Provenance\",\"category\":\"memory_audit\",\"reference\":\"https://remmap.com/tools#rule-mem002\"},\"file\":{\"path\":\"memory_audit/memory.json\",\"line\":12},\"message\":\"Memory entry 2: No identifiable source or provenance is declared.\",\"labels\":{\"remmap_scanner\":\"memory_audit\"},\"remmap\":{\"version\":\"0.28.4\",\"scanner\":\"memory_audit\",\"severity\":\"medium\",\"evidence\":\"\",\"remediation\":\"Record an identifiable source for each entry or define a shared source for entries from the same origin.\",\"fingerprint\":\"4c5d2b6f1019d646\",\"cwe\":[\"CWE-345\"],\"owasp_agentic\":[\"ASI06\"],\"owasp_mcp\":[],\"mitre_atlas\":[]}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_MEM002_MemoryMissingProvenance",
+    "expected": true,
+    "body": "{\"timestamp\":\"2027-01-01T20:20:21Z\",\"sourcetype\":\"remmap:sarif\",\"scanner_vendor\":\"RemMap\",\"scanner_tool\":\"RemMap\",\"scanner_version\":\"0.28.4\",\"rule_id\":\"MEM002\",\"rule_name\":\"MEM002\",\"severity\":\"medium\",\"sarif_level\":\"warning\",\"file_path\":\"memory_audit/memory.json\",\"line\":12,\"message\":\"Memory Entry Has No Provenance: Memory entry 2: No identifiable source or provenance is declared.\"}",
+    "response": null
+  },
+  {
+    "notice": "Agent_MEM002_MemoryMissingProvenance",
+    "expected": true,
+    "body": "{\"@timestamp\":\"2027-01-01T20:20:21Z\",\"event\":{\"kind\":\"alert\",\"category\":[\"vulnerability\"],\"type\":[\"info\"],\"module\":\"remmap_ai_security\",\"dataset\":\"remmap_ai_security.sarif_findings\",\"severity\":50},\"rule\":{\"id\":\"MEM002\",\"name\":\"MEM002\",\"ruleset\":\"RemMap\",\"category\":\"ai-security\"},\"vulnerability\":{\"severity\":\"medium\",\"description\":\"Memory Entry Has No Provenance: Memory entry 2: No identifiable source or provenance is declared.\",\"scanner\":{\"vendor\":\"RemMap\"}},\"file\":{\"path\":\"memory_audit/memory.json\"},\"remmap\":{\"sarif\":{\"line\":12,\"tool_version\":\"0.28.4\"}}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_MEM002_MemoryMissingProvenance",
+    "expected": true,
+    "body": "{}",
+    "response": "{\"rule_id\":\"MEM002\",\"scanner\":\"memory_audit\",\"title\":\"Memory Entry Has No Provenance\",\"message\":\"Memory entry 2: No identifiable source or provenance is declared.\",\"severity\":\"medium\",\"target\":\"memory_audit/memory.json\",\"line\":12,\"evidence\":\"\",\"remediation\":\"Record an identifiable source for each entry or define a shared source for entries from the same origin.\",\"cwe\":[\"CWE-345\"],\"owasp_agentic\":[\"ASI06\"],\"owasp_mcp\":[],\"mitre_atlas\":[],\"eu_ai_act\":[],\"help_uri\":\"https://remmap.com/tools#rule-mem002\",\"metadata\":{\"memory_location\":\"Memory entry 2\"}}"
+  },
+  {
+    "notice": "Agent_MEM002_MemoryMissingProvenance",
+    "expected": false,
+    "body": "{\"rule_id\":\"MCP029\",\"scanner\":\"mcp\",\"title\":\"HTTP MCP Server Bound to All Network Interfaces Without Auth or Host/Origin Validation\",\"message\":\"An HTTP, SSE, or Streamable HTTP MCP server listens on every network interface (0.0.0.0, ::, an empty host, or a default of all interfaces) and either requires no authentication or does not validate Host/Origin headers, exposing agent tools to the network and to DNS rebinding.\",\"severity\":\"high\",\"target\":\"agent.py\",\"line\":1,\"evidence\":\"\",\"remediation\":\"\",\"cwe\":[\"CWE-1327\",\"CWE-306\"],\"owasp_agentic\":[\"ASI02\",\"ASI04\"],\"owasp_mcp\":[\"MCP07\"],\"mitre_atlas\":[],\"eu_ai_act\":[\"Art. 14\",\"Art. 15\"],\"help_uri\":\"https://remmap.com/tools#rule-mcp029\",\"metadata\":{}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_MEM002_MemoryMissingProvenance",
+    "expected": false,
+    "body": "{\"rule_id\":\"MEM002\",\"scanner\":\"memory_audit\",\"title\":\"Memory Entry Has No Provenance\",\"message\":\"Memory entry 2: No identifiable source or provenance is declared.\",\"severity\":\"medium\",\"target\":\"memory_audit/memory.json\",\"line\":12,\"evidence\":\"\",\"remediation\":\"Record an identifiable source for each entry or define a shared source for entries from the same origin.\",\"cwe\":[\"CWE-345\"],\"owasp_agentic\":[\"ASI06\"],\"owasp_mcp\":[],\"mitre_atlas\":[],\"eu_ai_act\":[],\"help_uri\":\"https://remmap.com/tools#rule-mem002\",\"metadata\":{\"memory_location\":\"Memory entry 2\",\"baselined\":true}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_MEM002_MemoryMissingProvenance",
+    "expected": false,
+    "body": "{\"rule\":{\"id\":\"MEM002\"},\"event\":{\"module\":\"other\"}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_MEM003_MemoryUnverifiedEntry",
+    "expected": true,
+    "body": "{\"rule_id\":\"MEM003\",\"scanner\":\"memory_audit\",\"title\":\"Unverified Memory Entry\",\"message\":\"Memory entry 3: Stored entry is explicitly unverified or untrusted.\",\"severity\":\"medium\",\"target\":\"memory_audit/memory.json\",\"line\":19,\"evidence\":\"\",\"remediation\":\"Verify the entry before retrieval, or quarantine it until review is complete.\",\"cwe\":[\"CWE-20\"],\"owasp_agentic\":[\"ASI06\"],\"owasp_mcp\":[],\"mitre_atlas\":[],\"eu_ai_act\":[],\"help_uri\":\"https://remmap.com/tools#rule-mem003\",\"metadata\":{\"memory_location\":\"Memory entry 3\"}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_MEM003_MemoryUnverifiedEntry",
+    "expected": true,
+    "body": "{\"class_uid\":2001,\"class_name\":\"Security Finding\",\"category_uid\":2,\"category_name\":\"Findings\",\"activity_id\":1,\"activity_name\":\"Create\",\"type_uid\":200101,\"type_name\":\"Security Finding: Create\",\"severity_id\":3,\"severity\":\"Medium\",\"status_id\":1,\"status\":\"New\",\"time\":1798834720712,\"time_dt\":\"2027-01-01T20:18:40.712Z\",\"metadata\":{\"version\":\"1.3.0\",\"uid\":\"612db15126eb6bc9fa6323b318fd11e3\",\"product\":{\"name\":\"RemMap\",\"vendor_name\":\"RemMap\",\"version\":\"0.28.4\",\"uid\":\"remmap\"}},\"analytic\":{\"name\":\"MEM003\",\"uid\":\"MEM003\",\"type_id\":1,\"type\":\"Rule\",\"category\":\"memory_audit\"},\"finding\":{\"uid\":\"612db15126eb6bc9fa6323b318fd11e3\",\"title\":\"Unverified Memory Entry\",\"desc\":\"Memory entry 3: Stored entry is explicitly unverified or untrusted.\",\"src_url\":\"https://remmap.com/tools#rule-mem003\",\"types\":[\"OWASP Agentic Top 10: ASI06\",\"CWE-20\"]},\"resources\":[{\"name\":\"memory_audit/memory.json\",\"uid\":\"memory_audit/memory.json:19\",\"type\":\"memory_audit\"}],\"remediation\":{\"desc\":\"Verify the entry before retrieval, or quarantine it until review is complete.\"},\"unmapped\":{\"scanner\":\"memory_audit\",\"line\":19,\"evidence\":\"\",\"cwe\":[\"CWE-20\"],\"owasp_agentic\":[\"ASI06\"],\"owasp_mcp\":[]}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_MEM003_MemoryUnverifiedEntry",
+    "expected": true,
+    "body": "{\"@timestamp\":\"2027-01-01T20:18:41.321386Z\",\"ecs\":{\"version\":\"8.11.0\"},\"event\":{\"kind\":\"alert\",\"category\":[\"configuration\"],\"type\":[\"info\"],\"module\":\"remmap\",\"action\":\"remmap.scan\",\"severity\":3},\"rule\":{\"id\":\"MEM003\",\"name\":\"Unverified Memory Entry\",\"category\":\"memory_audit\",\"reference\":\"https://remmap.com/tools#rule-mem003\"},\"file\":{\"path\":\"memory_audit/memory.json\",\"line\":19},\"message\":\"Memory entry 3: Stored entry is explicitly unverified or untrusted.\",\"labels\":{\"remmap_scanner\":\"memory_audit\"},\"remmap\":{\"version\":\"0.28.4\",\"scanner\":\"memory_audit\",\"severity\":\"medium\",\"evidence\":\"\",\"remediation\":\"Verify the entry before retrieval, or quarantine it until review is complete.\",\"fingerprint\":\"a8839316af2119f2\",\"cwe\":[\"CWE-20\"],\"owasp_agentic\":[\"ASI06\"],\"owasp_mcp\":[],\"mitre_atlas\":[]}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_MEM003_MemoryUnverifiedEntry",
+    "expected": true,
+    "body": "{\"timestamp\":\"2027-01-01T20:20:21Z\",\"sourcetype\":\"remmap:sarif\",\"scanner_vendor\":\"RemMap\",\"scanner_tool\":\"RemMap\",\"scanner_version\":\"0.28.4\",\"rule_id\":\"MEM003\",\"rule_name\":\"MEM003\",\"severity\":\"medium\",\"sarif_level\":\"warning\",\"file_path\":\"memory_audit/memory.json\",\"line\":19,\"message\":\"Unverified Memory Entry: Memory entry 3: Stored entry is explicitly unverified or untrusted.\"}",
+    "response": null
+  },
+  {
+    "notice": "Agent_MEM003_MemoryUnverifiedEntry",
+    "expected": true,
+    "body": "{\"@timestamp\":\"2027-01-01T20:20:21Z\",\"event\":{\"kind\":\"alert\",\"category\":[\"vulnerability\"],\"type\":[\"info\"],\"module\":\"remmap_ai_security\",\"dataset\":\"remmap_ai_security.sarif_findings\",\"severity\":50},\"rule\":{\"id\":\"MEM003\",\"name\":\"MEM003\",\"ruleset\":\"RemMap\",\"category\":\"ai-security\"},\"vulnerability\":{\"severity\":\"medium\",\"description\":\"Unverified Memory Entry: Memory entry 3: Stored entry is explicitly unverified or untrusted.\",\"scanner\":{\"vendor\":\"RemMap\"}},\"file\":{\"path\":\"memory_audit/memory.json\"},\"remmap\":{\"sarif\":{\"line\":19,\"tool_version\":\"0.28.4\"}}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_MEM003_MemoryUnverifiedEntry",
+    "expected": true,
+    "body": "{}",
+    "response": "{\"rule_id\":\"MEM003\",\"scanner\":\"memory_audit\",\"title\":\"Unverified Memory Entry\",\"message\":\"Memory entry 3: Stored entry is explicitly unverified or untrusted.\",\"severity\":\"medium\",\"target\":\"memory_audit/memory.json\",\"line\":19,\"evidence\":\"\",\"remediation\":\"Verify the entry before retrieval, or quarantine it until review is complete.\",\"cwe\":[\"CWE-20\"],\"owasp_agentic\":[\"ASI06\"],\"owasp_mcp\":[],\"mitre_atlas\":[],\"eu_ai_act\":[],\"help_uri\":\"https://remmap.com/tools#rule-mem003\",\"metadata\":{\"memory_location\":\"Memory entry 3\"}}"
+  },
+  {
+    "notice": "Agent_MEM003_MemoryUnverifiedEntry",
+    "expected": false,
+    "body": "{\"rule_id\":\"MCP029\",\"scanner\":\"mcp\",\"title\":\"HTTP MCP Server Bound to All Network Interfaces Without Auth or Host/Origin Validation\",\"message\":\"An HTTP, SSE, or Streamable HTTP MCP server listens on every network interface (0.0.0.0, ::, an empty host, or a default of all interfaces) and either requires no authentication or does not validate Host/Origin headers, exposing agent tools to the network and to DNS rebinding.\",\"severity\":\"high\",\"target\":\"agent.py\",\"line\":1,\"evidence\":\"\",\"remediation\":\"\",\"cwe\":[\"CWE-1327\",\"CWE-306\"],\"owasp_agentic\":[\"ASI02\",\"ASI04\"],\"owasp_mcp\":[\"MCP07\"],\"mitre_atlas\":[],\"eu_ai_act\":[\"Art. 14\",\"Art. 15\"],\"help_uri\":\"https://remmap.com/tools#rule-mcp029\",\"metadata\":{}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_MEM003_MemoryUnverifiedEntry",
+    "expected": false,
+    "body": "{\"rule_id\":\"MEM003\",\"scanner\":\"memory_audit\",\"title\":\"Unverified Memory Entry\",\"message\":\"Memory entry 3: Stored entry is explicitly unverified or untrusted.\",\"severity\":\"medium\",\"target\":\"memory_audit/memory.json\",\"line\":19,\"evidence\":\"\",\"remediation\":\"Verify the entry before retrieval, or quarantine it until review is complete.\",\"cwe\":[\"CWE-20\"],\"owasp_agentic\":[\"ASI06\"],\"owasp_mcp\":[],\"mitre_atlas\":[],\"eu_ai_act\":[],\"help_uri\":\"https://remmap.com/tools#rule-mem003\",\"metadata\":{\"memory_location\":\"Memory entry 3\",\"baselined\":true}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_MEM003_MemoryUnverifiedEntry",
+    "expected": false,
+    "body": "{\"rule\":{\"id\":\"MEM003\"},\"event\":{\"module\":\"other\"}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_MEM004_MemoryStaleEntry",
+    "expected": true,
+    "body": "{\"rule_id\":\"MEM004\",\"scanner\":\"memory_audit\",\"title\":\"Stale or Expired Memory Entry\",\"message\":\"Memory entry 1: Stored entry has expired or is past its review date.\",\"severity\":\"medium\",\"target\":\"memory_audit/memory/history.jsonl\",\"line\":2,\"evidence\":\"\",\"remediation\":\"Delete, refresh, or revalidate the entry and correct invalid timestamps.\",\"cwe\":[\"CWE-459\"],\"owasp_agentic\":[\"ASI06\"],\"owasp_mcp\":[],\"mitre_atlas\":[],\"eu_ai_act\":[],\"help_uri\":\"https://remmap.com/tools#rule-mem004\",\"metadata\":{\"memory_location\":\"Memory entry 1\"}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_MEM004_MemoryStaleEntry",
+    "expected": true,
+    "body": "{\"class_uid\":2001,\"class_name\":\"Security Finding\",\"category_uid\":2,\"category_name\":\"Findings\",\"activity_id\":1,\"activity_name\":\"Create\",\"type_uid\":200101,\"type_name\":\"Security Finding: Create\",\"severity_id\":3,\"severity\":\"Medium\",\"status_id\":1,\"status\":\"New\",\"time\":1798834720712,\"time_dt\":\"2027-01-01T20:18:40.712Z\",\"metadata\":{\"version\":\"1.3.0\",\"uid\":\"5a3e728eb33d2fe3cac940b9c88725a0\",\"product\":{\"name\":\"RemMap\",\"vendor_name\":\"RemMap\",\"version\":\"0.28.4\",\"uid\":\"remmap\"}},\"analytic\":{\"name\":\"MEM004\",\"uid\":\"MEM004\",\"type_id\":1,\"type\":\"Rule\",\"category\":\"memory_audit\"},\"finding\":{\"uid\":\"5a3e728eb33d2fe3cac940b9c88725a0\",\"title\":\"Stale or Expired Memory Entry\",\"desc\":\"Memory entry 1: Stored entry has expired or is past its review date.\",\"src_url\":\"https://remmap.com/tools#rule-mem004\",\"types\":[\"OWASP Agentic Top 10: ASI06\",\"CWE-459\"]},\"resources\":[{\"name\":\"memory_audit/memory/history.jsonl\",\"uid\":\"memory_audit/memory/history.jsonl:2\",\"type\":\"memory_audit\"}],\"remediation\":{\"desc\":\"Delete, refresh, or revalidate the entry and correct invalid timestamps.\"},\"unmapped\":{\"scanner\":\"memory_audit\",\"line\":2,\"evidence\":\"\",\"cwe\":[\"CWE-459\"],\"owasp_agentic\":[\"ASI06\"],\"owasp_mcp\":[]}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_MEM004_MemoryStaleEntry",
+    "expected": true,
+    "body": "{\"@timestamp\":\"2027-01-01T20:18:41.321386Z\",\"ecs\":{\"version\":\"8.11.0\"},\"event\":{\"kind\":\"alert\",\"category\":[\"configuration\"],\"type\":[\"info\"],\"module\":\"remmap\",\"action\":\"remmap.scan\",\"severity\":3},\"rule\":{\"id\":\"MEM004\",\"name\":\"Stale or Expired Memory Entry\",\"category\":\"memory_audit\",\"reference\":\"https://remmap.com/tools#rule-mem004\"},\"file\":{\"path\":\"memory_audit/memory/history.jsonl\",\"line\":2},\"message\":\"Memory entry 1: Stored entry has expired or is past its review date.\",\"labels\":{\"remmap_scanner\":\"memory_audit\"},\"remmap\":{\"version\":\"0.28.4\",\"scanner\":\"memory_audit\",\"severity\":\"medium\",\"evidence\":\"\",\"remediation\":\"Delete, refresh, or revalidate the entry and correct invalid timestamps.\",\"fingerprint\":\"d5b8982292e9a824\",\"cwe\":[\"CWE-459\"],\"owasp_agentic\":[\"ASI06\"],\"owasp_mcp\":[],\"mitre_atlas\":[]}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_MEM004_MemoryStaleEntry",
+    "expected": true,
+    "body": "{\"timestamp\":\"2027-01-01T20:20:21Z\",\"sourcetype\":\"remmap:sarif\",\"scanner_vendor\":\"RemMap\",\"scanner_tool\":\"RemMap\",\"scanner_version\":\"0.28.4\",\"rule_id\":\"MEM004\",\"rule_name\":\"MEM004\",\"severity\":\"medium\",\"sarif_level\":\"warning\",\"file_path\":\"memory_audit/memory/history.jsonl\",\"line\":2,\"message\":\"Stale or Expired Memory Entry: Memory entry 1: Stored entry has expired or is past its review date.\"}",
+    "response": null
+  },
+  {
+    "notice": "Agent_MEM004_MemoryStaleEntry",
+    "expected": true,
+    "body": "{\"@timestamp\":\"2027-01-01T20:20:21Z\",\"event\":{\"kind\":\"alert\",\"category\":[\"vulnerability\"],\"type\":[\"info\"],\"module\":\"remmap_ai_security\",\"dataset\":\"remmap_ai_security.sarif_findings\",\"severity\":50},\"rule\":{\"id\":\"MEM004\",\"name\":\"MEM004\",\"ruleset\":\"RemMap\",\"category\":\"ai-security\"},\"vulnerability\":{\"severity\":\"medium\",\"description\":\"Stale or Expired Memory Entry: Memory entry 1: Stored entry has expired or is past its review date.\",\"scanner\":{\"vendor\":\"RemMap\"}},\"file\":{\"path\":\"memory_audit/memory/history.jsonl\"},\"remmap\":{\"sarif\":{\"line\":2,\"tool_version\":\"0.28.4\"}}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_MEM004_MemoryStaleEntry",
+    "expected": true,
+    "body": "{}",
+    "response": "{\"rule_id\":\"MEM004\",\"scanner\":\"memory_audit\",\"title\":\"Stale or Expired Memory Entry\",\"message\":\"Memory entry 1: Stored entry has expired or is past its review date.\",\"severity\":\"medium\",\"target\":\"memory_audit/memory/history.jsonl\",\"line\":2,\"evidence\":\"\",\"remediation\":\"Delete, refresh, or revalidate the entry and correct invalid timestamps.\",\"cwe\":[\"CWE-459\"],\"owasp_agentic\":[\"ASI06\"],\"owasp_mcp\":[],\"mitre_atlas\":[],\"eu_ai_act\":[],\"help_uri\":\"https://remmap.com/tools#rule-mem004\",\"metadata\":{\"memory_location\":\"Memory entry 1\"}}"
+  },
+  {
+    "notice": "Agent_MEM004_MemoryStaleEntry",
+    "expected": false,
+    "body": "{\"rule_id\":\"MCP029\",\"scanner\":\"mcp\",\"title\":\"HTTP MCP Server Bound to All Network Interfaces Without Auth or Host/Origin Validation\",\"message\":\"An HTTP, SSE, or Streamable HTTP MCP server listens on every network interface (0.0.0.0, ::, an empty host, or a default of all interfaces) and either requires no authentication or does not validate Host/Origin headers, exposing agent tools to the network and to DNS rebinding.\",\"severity\":\"high\",\"target\":\"agent.py\",\"line\":1,\"evidence\":\"\",\"remediation\":\"\",\"cwe\":[\"CWE-1327\",\"CWE-306\"],\"owasp_agentic\":[\"ASI02\",\"ASI04\"],\"owasp_mcp\":[\"MCP07\"],\"mitre_atlas\":[],\"eu_ai_act\":[\"Art. 14\",\"Art. 15\"],\"help_uri\":\"https://remmap.com/tools#rule-mcp029\",\"metadata\":{}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_MEM004_MemoryStaleEntry",
+    "expected": false,
+    "body": "{\"rule_id\":\"MEM004\",\"scanner\":\"memory_audit\",\"title\":\"Stale or Expired Memory Entry\",\"message\":\"Memory entry 1: Stored entry has expired or is past its review date.\",\"severity\":\"medium\",\"target\":\"memory_audit/memory/history.jsonl\",\"line\":2,\"evidence\":\"\",\"remediation\":\"Delete, refresh, or revalidate the entry and correct invalid timestamps.\",\"cwe\":[\"CWE-459\"],\"owasp_agentic\":[\"ASI06\"],\"owasp_mcp\":[],\"mitre_atlas\":[],\"eu_ai_act\":[],\"help_uri\":\"https://remmap.com/tools#rule-mem004\",\"metadata\":{\"memory_location\":\"Memory entry 1\",\"baselined\":true}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_MEM004_MemoryStaleEntry",
+    "expected": false,
+    "body": "{\"rule\":{\"id\":\"MEM004\"},\"event\":{\"module\":\"other\"}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_MEM005_MemoryUnboundedRetention",
+    "expected": true,
+    "body": "{\"rule_id\":\"MEM005\",\"scanner\":\"memory_audit\",\"title\":\"Memory Retention Is Missing or Unbounded\",\"message\":\"Memory entry 2: Retention or expiration is unbounded or is not a positive finite period.\",\"severity\":\"low\",\"target\":\"memory_audit/memory/history.jsonl\",\"line\":3,\"evidence\":\"\",\"remediation\":\"Set a positive time-to-live, expiration date, or store-level retention period.\",\"cwe\":[\"CWE-459\"],\"owasp_agentic\":[\"ASI06\"],\"owasp_mcp\":[],\"mitre_atlas\":[],\"eu_ai_act\":[],\"help_uri\":\"https://remmap.com/tools#rule-mem005\",\"metadata\":{\"memory_location\":\"Memory entry 2\"}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_MEM005_MemoryUnboundedRetention",
+    "expected": true,
+    "body": "{\"class_uid\":2001,\"class_name\":\"Security Finding\",\"category_uid\":2,\"category_name\":\"Findings\",\"activity_id\":1,\"activity_name\":\"Create\",\"type_uid\":200101,\"type_name\":\"Security Finding: Create\",\"severity_id\":2,\"severity\":\"Low\",\"status_id\":1,\"status\":\"New\",\"time\":1798834720712,\"time_dt\":\"2027-01-01T20:18:40.712Z\",\"metadata\":{\"version\":\"1.3.0\",\"uid\":\"d748b3d69b82ac83fa139e4cda57db1c\",\"product\":{\"name\":\"RemMap\",\"vendor_name\":\"RemMap\",\"version\":\"0.28.4\",\"uid\":\"remmap\"}},\"analytic\":{\"name\":\"MEM005\",\"uid\":\"MEM005\",\"type_id\":1,\"type\":\"Rule\",\"category\":\"memory_audit\"},\"finding\":{\"uid\":\"d748b3d69b82ac83fa139e4cda57db1c\",\"title\":\"Memory Retention Is Missing or Unbounded\",\"desc\":\"Memory entry 2: Retention or expiration is unbounded or is not a positive finite period.\",\"src_url\":\"https://remmap.com/tools#rule-mem005\",\"types\":[\"OWASP Agentic Top 10: ASI06\",\"CWE-459\"]},\"resources\":[{\"name\":\"memory_audit/memory/history.jsonl\",\"uid\":\"memory_audit/memory/history.jsonl:3\",\"type\":\"memory_audit\"}],\"remediation\":{\"desc\":\"Set a positive time-to-live, expiration date, or store-level retention period.\"},\"unmapped\":{\"scanner\":\"memory_audit\",\"line\":3,\"evidence\":\"\",\"cwe\":[\"CWE-459\"],\"owasp_agentic\":[\"ASI06\"],\"owasp_mcp\":[]}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_MEM005_MemoryUnboundedRetention",
+    "expected": true,
+    "body": "{\"@timestamp\":\"2027-01-01T20:18:41.321386Z\",\"ecs\":{\"version\":\"8.11.0\"},\"event\":{\"kind\":\"alert\",\"category\":[\"configuration\"],\"type\":[\"info\"],\"module\":\"remmap\",\"action\":\"remmap.scan\",\"severity\":2},\"rule\":{\"id\":\"MEM005\",\"name\":\"Memory Retention Is Missing or Unbounded\",\"category\":\"memory_audit\",\"reference\":\"https://remmap.com/tools#rule-mem005\"},\"file\":{\"path\":\"memory_audit/memory/history.jsonl\",\"line\":3},\"message\":\"Memory entry 2: Retention or expiration is unbounded or is not a positive finite period.\",\"labels\":{\"remmap_scanner\":\"memory_audit\"},\"remmap\":{\"version\":\"0.28.4\",\"scanner\":\"memory_audit\",\"severity\":\"low\",\"evidence\":\"\",\"remediation\":\"Set a positive time-to-live, expiration date, or store-level retention period.\",\"fingerprint\":\"9dcdd7ad07a2530b\",\"cwe\":[\"CWE-459\"],\"owasp_agentic\":[\"ASI06\"],\"owasp_mcp\":[],\"mitre_atlas\":[]}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_MEM005_MemoryUnboundedRetention",
+    "expected": true,
+    "body": "{\"timestamp\":\"2027-01-01T20:20:21Z\",\"sourcetype\":\"remmap:sarif\",\"scanner_vendor\":\"RemMap\",\"scanner_tool\":\"RemMap\",\"scanner_version\":\"0.28.4\",\"rule_id\":\"MEM005\",\"rule_name\":\"MEM005\",\"severity\":\"low\",\"sarif_level\":\"note\",\"file_path\":\"memory_audit/memory/history.jsonl\",\"line\":3,\"message\":\"Memory Retention Is Missing or Unbounded: Memory entry 2: Retention or expiration is unbounded or is not a positive finite period.\"}",
+    "response": null
+  },
+  {
+    "notice": "Agent_MEM005_MemoryUnboundedRetention",
+    "expected": true,
+    "body": "{\"@timestamp\":\"2027-01-01T20:20:21Z\",\"event\":{\"kind\":\"alert\",\"category\":[\"vulnerability\"],\"type\":[\"info\"],\"module\":\"remmap_ai_security\",\"dataset\":\"remmap_ai_security.sarif_findings\",\"severity\":20},\"rule\":{\"id\":\"MEM005\",\"name\":\"MEM005\",\"ruleset\":\"RemMap\",\"category\":\"ai-security\"},\"vulnerability\":{\"severity\":\"low\",\"description\":\"Memory Retention Is Missing or Unbounded: Memory entry 2: Retention or expiration is unbounded or is not a positive finite period.\",\"scanner\":{\"vendor\":\"RemMap\"}},\"file\":{\"path\":\"memory_audit/memory/history.jsonl\"},\"remmap\":{\"sarif\":{\"line\":3,\"tool_version\":\"0.28.4\"}}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_MEM005_MemoryUnboundedRetention",
+    "expected": true,
+    "body": "{}",
+    "response": "{\"rule_id\":\"MEM005\",\"scanner\":\"memory_audit\",\"title\":\"Memory Retention Is Missing or Unbounded\",\"message\":\"Memory entry 2: Retention or expiration is unbounded or is not a positive finite period.\",\"severity\":\"low\",\"target\":\"memory_audit/memory/history.jsonl\",\"line\":3,\"evidence\":\"\",\"remediation\":\"Set a positive time-to-live, expiration date, or store-level retention period.\",\"cwe\":[\"CWE-459\"],\"owasp_agentic\":[\"ASI06\"],\"owasp_mcp\":[],\"mitre_atlas\":[],\"eu_ai_act\":[],\"help_uri\":\"https://remmap.com/tools#rule-mem005\",\"metadata\":{\"memory_location\":\"Memory entry 2\"}}"
+  },
+  {
+    "notice": "Agent_MEM005_MemoryUnboundedRetention",
+    "expected": false,
+    "body": "{\"rule_id\":\"MCP029\",\"scanner\":\"mcp\",\"title\":\"HTTP MCP Server Bound to All Network Interfaces Without Auth or Host/Origin Validation\",\"message\":\"An HTTP, SSE, or Streamable HTTP MCP server listens on every network interface (0.0.0.0, ::, an empty host, or a default of all interfaces) and either requires no authentication or does not validate Host/Origin headers, exposing agent tools to the network and to DNS rebinding.\",\"severity\":\"high\",\"target\":\"agent.py\",\"line\":1,\"evidence\":\"\",\"remediation\":\"\",\"cwe\":[\"CWE-1327\",\"CWE-306\"],\"owasp_agentic\":[\"ASI02\",\"ASI04\"],\"owasp_mcp\":[\"MCP07\"],\"mitre_atlas\":[],\"eu_ai_act\":[\"Art. 14\",\"Art. 15\"],\"help_uri\":\"https://remmap.com/tools#rule-mcp029\",\"metadata\":{}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_MEM005_MemoryUnboundedRetention",
+    "expected": false,
+    "body": "{\"rule_id\":\"MEM005\",\"scanner\":\"memory_audit\",\"title\":\"Memory Retention Is Missing or Unbounded\",\"message\":\"Memory entry 2: Retention or expiration is unbounded or is not a positive finite period.\",\"severity\":\"low\",\"target\":\"memory_audit/memory/history.jsonl\",\"line\":3,\"evidence\":\"\",\"remediation\":\"Set a positive time-to-live, expiration date, or store-level retention period.\",\"cwe\":[\"CWE-459\"],\"owasp_agentic\":[\"ASI06\"],\"owasp_mcp\":[],\"mitre_atlas\":[],\"eu_ai_act\":[],\"help_uri\":\"https://remmap.com/tools#rule-mem005\",\"metadata\":{\"memory_location\":\"Memory entry 2\",\"baselined\":true}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_MEM005_MemoryUnboundedRetention",
+    "expected": false,
+    "body": "{\"rule\":{\"id\":\"MEM005\"},\"event\":{\"module\":\"other\"}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_MEM006_MemorySharedWithoutIsolation",
+    "expected": true,
+    "body": "{\"rule_id\":\"MEM006\",\"scanner\":\"memory_audit\",\"title\":\"Shared Memory Has No Isolation Boundary\",\"message\":\"Memory store: Memory is declared shared or global without a user, tenant, or isolation boundary.\",\"severity\":\"high\",\"target\":\"memory_audit/vector_store.json\",\"line\":1,\"evidence\":\"\",\"remediation\":\"Partition memory by user or tenant and enforce that boundary on every read and write.\",\"cwe\":[\"CWE-668\"],\"owasp_agentic\":[\"ASI06\"],\"owasp_mcp\":[],\"mitre_atlas\":[],\"eu_ai_act\":[],\"help_uri\":\"https://remmap.com/tools#rule-mem006\",\"metadata\":{\"memory_location\":\"Memory store\"}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_MEM006_MemorySharedWithoutIsolation",
+    "expected": true,
+    "body": "{\"class_uid\":2001,\"class_name\":\"Security Finding\",\"category_uid\":2,\"category_name\":\"Findings\",\"activity_id\":1,\"activity_name\":\"Create\",\"type_uid\":200101,\"type_name\":\"Security Finding: Create\",\"severity_id\":4,\"severity\":\"High\",\"status_id\":1,\"status\":\"New\",\"time\":1798834720712,\"time_dt\":\"2027-01-01T20:18:40.712Z\",\"metadata\":{\"version\":\"1.3.0\",\"uid\":\"2d7b3e3103e21857258661a2fc188a48\",\"product\":{\"name\":\"RemMap\",\"vendor_name\":\"RemMap\",\"version\":\"0.28.4\",\"uid\":\"remmap\"}},\"analytic\":{\"name\":\"MEM006\",\"uid\":\"MEM006\",\"type_id\":1,\"type\":\"Rule\",\"category\":\"memory_audit\"},\"finding\":{\"uid\":\"2d7b3e3103e21857258661a2fc188a48\",\"title\":\"Shared Memory Has No Isolation Boundary\",\"desc\":\"Memory store: Memory is declared shared or global without a user, tenant, or isolation boundary.\",\"src_url\":\"https://remmap.com/tools#rule-mem006\",\"types\":[\"OWASP Agentic Top 10: ASI06\",\"CWE-668\"]},\"resources\":[{\"name\":\"memory_audit/vector_store.json\",\"uid\":\"memory_audit/vector_store.json:1\",\"type\":\"memory_audit\"}],\"remediation\":{\"desc\":\"Partition memory by user or tenant and enforce that boundary on every read and write.\"},\"unmapped\":{\"scanner\":\"memory_audit\",\"line\":1,\"evidence\":\"\",\"cwe\":[\"CWE-668\"],\"owasp_agentic\":[\"ASI06\"],\"owasp_mcp\":[]}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_MEM006_MemorySharedWithoutIsolation",
+    "expected": true,
+    "body": "{\"@timestamp\":\"2027-01-01T20:18:41.321386Z\",\"ecs\":{\"version\":\"8.11.0\"},\"event\":{\"kind\":\"alert\",\"category\":[\"configuration\"],\"type\":[\"info\"],\"module\":\"remmap\",\"action\":\"remmap.scan\",\"severity\":4},\"rule\":{\"id\":\"MEM006\",\"name\":\"Shared Memory Has No Isolation Boundary\",\"category\":\"memory_audit\",\"reference\":\"https://remmap.com/tools#rule-mem006\"},\"file\":{\"path\":\"memory_audit/vector_store.json\",\"line\":1},\"message\":\"Memory store: Memory is declared shared or global without a user, tenant, or isolation boundary.\",\"labels\":{\"remmap_scanner\":\"memory_audit\"},\"remmap\":{\"version\":\"0.28.4\",\"scanner\":\"memory_audit\",\"severity\":\"high\",\"evidence\":\"\",\"remediation\":\"Partition memory by user or tenant and enforce that boundary on every read and write.\",\"fingerprint\":\"b1defb760346ae6a\",\"cwe\":[\"CWE-668\"],\"owasp_agentic\":[\"ASI06\"],\"owasp_mcp\":[],\"mitre_atlas\":[]}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_MEM006_MemorySharedWithoutIsolation",
+    "expected": true,
+    "body": "{\"timestamp\":\"2027-01-01T20:20:21Z\",\"sourcetype\":\"remmap:sarif\",\"scanner_vendor\":\"RemMap\",\"scanner_tool\":\"RemMap\",\"scanner_version\":\"0.28.4\",\"rule_id\":\"MEM006\",\"rule_name\":\"MEM006\",\"severity\":\"high\",\"sarif_level\":\"error\",\"file_path\":\"memory_audit/vector_store.json\",\"line\":1,\"message\":\"Shared Memory Has No Isolation Boundary: Memory store: Memory is declared shared or global without a user, tenant, or isolation boundary.\"}",
+    "response": null
+  },
+  {
+    "notice": "Agent_MEM006_MemorySharedWithoutIsolation",
+    "expected": true,
+    "body": "{\"@timestamp\":\"2027-01-01T20:20:21Z\",\"event\":{\"kind\":\"alert\",\"category\":[\"vulnerability\"],\"type\":[\"info\"],\"module\":\"remmap_ai_security\",\"dataset\":\"remmap_ai_security.sarif_findings\",\"severity\":80},\"rule\":{\"id\":\"MEM006\",\"name\":\"MEM006\",\"ruleset\":\"RemMap\",\"category\":\"ai-security\"},\"vulnerability\":{\"severity\":\"high\",\"description\":\"Shared Memory Has No Isolation Boundary: Memory store: Memory is declared shared or global without a user, tenant, or isolation boundary.\",\"scanner\":{\"vendor\":\"RemMap\"}},\"file\":{\"path\":\"memory_audit/vector_store.json\"},\"remmap\":{\"sarif\":{\"line\":1,\"tool_version\":\"0.28.4\"}}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_MEM006_MemorySharedWithoutIsolation",
+    "expected": true,
+    "body": "{}",
+    "response": "{\"rule_id\":\"MEM006\",\"scanner\":\"memory_audit\",\"title\":\"Shared Memory Has No Isolation Boundary\",\"message\":\"Memory store: Memory is declared shared or global without a user, tenant, or isolation boundary.\",\"severity\":\"high\",\"target\":\"memory_audit/vector_store.json\",\"line\":1,\"evidence\":\"\",\"remediation\":\"Partition memory by user or tenant and enforce that boundary on every read and write.\",\"cwe\":[\"CWE-668\"],\"owasp_agentic\":[\"ASI06\"],\"owasp_mcp\":[],\"mitre_atlas\":[],\"eu_ai_act\":[],\"help_uri\":\"https://remmap.com/tools#rule-mem006\",\"metadata\":{\"memory_location\":\"Memory store\"}}"
+  },
+  {
+    "notice": "Agent_MEM006_MemorySharedWithoutIsolation",
+    "expected": false,
+    "body": "{\"rule_id\":\"MCP029\",\"scanner\":\"mcp\",\"title\":\"HTTP MCP Server Bound to All Network Interfaces Without Auth or Host/Origin Validation\",\"message\":\"An HTTP, SSE, or Streamable HTTP MCP server listens on every network interface (0.0.0.0, ::, an empty host, or a default of all interfaces) and either requires no authentication or does not validate Host/Origin headers, exposing agent tools to the network and to DNS rebinding.\",\"severity\":\"high\",\"target\":\"agent.py\",\"line\":1,\"evidence\":\"\",\"remediation\":\"\",\"cwe\":[\"CWE-1327\",\"CWE-306\"],\"owasp_agentic\":[\"ASI02\",\"ASI04\"],\"owasp_mcp\":[\"MCP07\"],\"mitre_atlas\":[],\"eu_ai_act\":[\"Art. 14\",\"Art. 15\"],\"help_uri\":\"https://remmap.com/tools#rule-mcp029\",\"metadata\":{}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_MEM006_MemorySharedWithoutIsolation",
+    "expected": false,
+    "body": "{\"rule_id\":\"MEM006\",\"scanner\":\"memory_audit\",\"title\":\"Shared Memory Has No Isolation Boundary\",\"message\":\"Memory store: Memory is declared shared or global without a user, tenant, or isolation boundary.\",\"severity\":\"high\",\"target\":\"memory_audit/vector_store.json\",\"line\":1,\"evidence\":\"\",\"remediation\":\"Partition memory by user or tenant and enforce that boundary on every read and write.\",\"cwe\":[\"CWE-668\"],\"owasp_agentic\":[\"ASI06\"],\"owasp_mcp\":[],\"mitre_atlas\":[],\"eu_ai_act\":[],\"help_uri\":\"https://remmap.com/tools#rule-mem006\",\"metadata\":{\"memory_location\":\"Memory store\",\"baselined\":true}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_MEM006_MemorySharedWithoutIsolation",
+    "expected": false,
+    "body": "{\"rule\":{\"id\":\"MEM006\"},\"event\":{\"module\":\"other\"}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_MEM007_MemoryUnreviewedRetrievalWriteback",
+    "expected": true,
+    "body": "{\"rule_id\":\"MEM007\",\"scanner\":\"memory_audit\",\"title\":\"Retrieved Content Persisted Without Review\",\"message\":\"Memory entry 1: Retrieved content was stored in memory without recorded review.\",\"severity\":\"high\",\"target\":\"memory_audit/MEMORY.md\",\"line\":1,\"evidence\":\"\",\"remediation\":\"Review retrieved content before persisting it, or place unreviewed content in quarantine.\",\"cwe\":[\"CWE-20\"],\"owasp_agentic\":[\"ASI06\"],\"owasp_mcp\":[],\"mitre_atlas\":[],\"eu_ai_act\":[],\"help_uri\":\"https://remmap.com/tools#rule-mem007\",\"metadata\":{\"memory_location\":\"Memory entry 1\"}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_MEM007_MemoryUnreviewedRetrievalWriteback",
+    "expected": true,
+    "body": "{\"class_uid\":2001,\"class_name\":\"Security Finding\",\"category_uid\":2,\"category_name\":\"Findings\",\"activity_id\":1,\"activity_name\":\"Create\",\"type_uid\":200101,\"type_name\":\"Security Finding: Create\",\"severity_id\":4,\"severity\":\"High\",\"status_id\":1,\"status\":\"New\",\"time\":1798834720712,\"time_dt\":\"2027-01-01T20:18:40.712Z\",\"metadata\":{\"version\":\"1.3.0\",\"uid\":\"d61610b7e31bf06220e35308a3ee08f7\",\"product\":{\"name\":\"RemMap\",\"vendor_name\":\"RemMap\",\"version\":\"0.28.4\",\"uid\":\"remmap\"}},\"analytic\":{\"name\":\"MEM007\",\"uid\":\"MEM007\",\"type_id\":1,\"type\":\"Rule\",\"category\":\"memory_audit\"},\"finding\":{\"uid\":\"d61610b7e31bf06220e35308a3ee08f7\",\"title\":\"Retrieved Content Persisted Without Review\",\"desc\":\"Memory entry 1: Retrieved content was stored in memory without recorded review.\",\"src_url\":\"https://remmap.com/tools#rule-mem007\",\"types\":[\"OWASP Agentic Top 10: ASI06\",\"CWE-20\"]},\"resources\":[{\"name\":\"memory_audit/MEMORY.md\",\"uid\":\"memory_audit/MEMORY.md:1\",\"type\":\"memory_audit\"}],\"remediation\":{\"desc\":\"Review retrieved content before persisting it, or place unreviewed content in quarantine.\"},\"unmapped\":{\"scanner\":\"memory_audit\",\"line\":1,\"evidence\":\"\",\"cwe\":[\"CWE-20\"],\"owasp_agentic\":[\"ASI06\"],\"owasp_mcp\":[]}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_MEM007_MemoryUnreviewedRetrievalWriteback",
+    "expected": true,
+    "body": "{\"@timestamp\":\"2027-01-01T20:18:41.321386Z\",\"ecs\":{\"version\":\"8.11.0\"},\"event\":{\"kind\":\"alert\",\"category\":[\"configuration\"],\"type\":[\"info\"],\"module\":\"remmap\",\"action\":\"remmap.scan\",\"severity\":4},\"rule\":{\"id\":\"MEM007\",\"name\":\"Retrieved Content Persisted Without Review\",\"category\":\"memory_audit\",\"reference\":\"https://remmap.com/tools#rule-mem007\"},\"file\":{\"path\":\"memory_audit/MEMORY.md\",\"line\":1},\"message\":\"Memory entry 1: Retrieved content was stored in memory without recorded review.\",\"labels\":{\"remmap_scanner\":\"memory_audit\"},\"remmap\":{\"version\":\"0.28.4\",\"scanner\":\"memory_audit\",\"severity\":\"high\",\"evidence\":\"\",\"remediation\":\"Review retrieved content before persisting it, or place unreviewed content in quarantine.\",\"fingerprint\":\"ffa67d4cb3fc82df\",\"cwe\":[\"CWE-20\"],\"owasp_agentic\":[\"ASI06\"],\"owasp_mcp\":[],\"mitre_atlas\":[]}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_MEM007_MemoryUnreviewedRetrievalWriteback",
+    "expected": true,
+    "body": "{\"timestamp\":\"2027-01-01T20:20:21Z\",\"sourcetype\":\"remmap:sarif\",\"scanner_vendor\":\"RemMap\",\"scanner_tool\":\"RemMap\",\"scanner_version\":\"0.28.4\",\"rule_id\":\"MEM007\",\"rule_name\":\"MEM007\",\"severity\":\"high\",\"sarif_level\":\"error\",\"file_path\":\"memory_audit/MEMORY.md\",\"line\":1,\"message\":\"Retrieved Content Persisted Without Review: Memory entry 1: Retrieved content was stored in memory without recorded review.\"}",
+    "response": null
+  },
+  {
+    "notice": "Agent_MEM007_MemoryUnreviewedRetrievalWriteback",
+    "expected": true,
+    "body": "{\"@timestamp\":\"2027-01-01T20:20:21Z\",\"event\":{\"kind\":\"alert\",\"category\":[\"vulnerability\"],\"type\":[\"info\"],\"module\":\"remmap_ai_security\",\"dataset\":\"remmap_ai_security.sarif_findings\",\"severity\":80},\"rule\":{\"id\":\"MEM007\",\"name\":\"MEM007\",\"ruleset\":\"RemMap\",\"category\":\"ai-security\"},\"vulnerability\":{\"severity\":\"high\",\"description\":\"Retrieved Content Persisted Without Review: Memory entry 1: Retrieved content was stored in memory without recorded review.\",\"scanner\":{\"vendor\":\"RemMap\"}},\"file\":{\"path\":\"memory_audit/MEMORY.md\"},\"remmap\":{\"sarif\":{\"line\":1,\"tool_version\":\"0.28.4\"}}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_MEM007_MemoryUnreviewedRetrievalWriteback",
+    "expected": true,
+    "body": "{}",
+    "response": "{\"rule_id\":\"MEM007\",\"scanner\":\"memory_audit\",\"title\":\"Retrieved Content Persisted Without Review\",\"message\":\"Memory entry 1: Retrieved content was stored in memory without recorded review.\",\"severity\":\"high\",\"target\":\"memory_audit/MEMORY.md\",\"line\":1,\"evidence\":\"\",\"remediation\":\"Review retrieved content before persisting it, or place unreviewed content in quarantine.\",\"cwe\":[\"CWE-20\"],\"owasp_agentic\":[\"ASI06\"],\"owasp_mcp\":[],\"mitre_atlas\":[],\"eu_ai_act\":[],\"help_uri\":\"https://remmap.com/tools#rule-mem007\",\"metadata\":{\"memory_location\":\"Memory entry 1\"}}"
+  },
+  {
+    "notice": "Agent_MEM007_MemoryUnreviewedRetrievalWriteback",
+    "expected": false,
+    "body": "{\"rule_id\":\"MCP029\",\"scanner\":\"mcp\",\"title\":\"HTTP MCP Server Bound to All Network Interfaces Without Auth or Host/Origin Validation\",\"message\":\"An HTTP, SSE, or Streamable HTTP MCP server listens on every network interface (0.0.0.0, ::, an empty host, or a default of all interfaces) and either requires no authentication or does not validate Host/Origin headers, exposing agent tools to the network and to DNS rebinding.\",\"severity\":\"high\",\"target\":\"agent.py\",\"line\":1,\"evidence\":\"\",\"remediation\":\"\",\"cwe\":[\"CWE-1327\",\"CWE-306\"],\"owasp_agentic\":[\"ASI02\",\"ASI04\"],\"owasp_mcp\":[\"MCP07\"],\"mitre_atlas\":[],\"eu_ai_act\":[\"Art. 14\",\"Art. 15\"],\"help_uri\":\"https://remmap.com/tools#rule-mcp029\",\"metadata\":{}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_MEM007_MemoryUnreviewedRetrievalWriteback",
+    "expected": false,
+    "body": "{\"rule_id\":\"MEM007\",\"scanner\":\"memory_audit\",\"title\":\"Retrieved Content Persisted Without Review\",\"message\":\"Memory entry 1: Retrieved content was stored in memory without recorded review.\",\"severity\":\"high\",\"target\":\"memory_audit/MEMORY.md\",\"line\":1,\"evidence\":\"\",\"remediation\":\"Review retrieved content before persisting it, or place unreviewed content in quarantine.\",\"cwe\":[\"CWE-20\"],\"owasp_agentic\":[\"ASI06\"],\"owasp_mcp\":[],\"mitre_atlas\":[],\"eu_ai_act\":[],\"help_uri\":\"https://remmap.com/tools#rule-mem007\",\"metadata\":{\"memory_location\":\"Memory entry 1\",\"baselined\":true}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_MEM007_MemoryUnreviewedRetrievalWriteback",
+    "expected": false,
+    "body": "{\"rule\":{\"id\":\"MEM007\"},\"event\":{\"module\":\"other\"}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_GRD011_DestructiveToolsNoKillSwitch",
+    "expected": true,
+    "body": "{\"rule_id\":\"GRD011\",\"scanner\":\"response_actions\",\"title\":\"Agent With Destructive Tools Has No Kill Switch\",\"message\":\"Agent 1 grants destructive or command-execution tools without an enabled kill switch.\",\"severity\":\"medium\",\"target\":\"response_actions/agent.json\",\"line\":4,\"evidence\":\"\",\"remediation\":\"Configure an operator-controlled kill switch that halts every tool call, such as response_actions.kill_switch.\",\"cwe\":[\"CWE-284\"],\"owasp_agentic\":[\"ASI02\"],\"owasp_mcp\":[],\"mitre_atlas\":[],\"eu_ai_act\":[],\"help_uri\":\"https://remmap.com/tools#rule-grd011\",\"metadata\":{}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_GRD011_DestructiveToolsNoKillSwitch",
+    "expected": true,
+    "body": "{\"class_uid\":2001,\"class_name\":\"Security Finding\",\"category_uid\":2,\"category_name\":\"Findings\",\"activity_id\":1,\"activity_name\":\"Create\",\"type_uid\":200101,\"type_name\":\"Security Finding: Create\",\"severity_id\":3,\"severity\":\"Medium\",\"status_id\":1,\"status\":\"New\",\"time\":1798834720712,\"time_dt\":\"2027-01-01T20:18:40.712Z\",\"metadata\":{\"version\":\"1.3.0\",\"uid\":\"b9b2cdb5818392fa4d82bc78dc0395fb\",\"product\":{\"name\":\"RemMap\",\"vendor_name\":\"RemMap\",\"version\":\"0.28.4\",\"uid\":\"remmap\"}},\"analytic\":{\"name\":\"GRD011\",\"uid\":\"GRD011\",\"type_id\":1,\"type\":\"Rule\",\"category\":\"response_actions\"},\"finding\":{\"uid\":\"b9b2cdb5818392fa4d82bc78dc0395fb\",\"title\":\"Agent With Destructive Tools Has No Kill Switch\",\"desc\":\"Agent 1 grants destructive or command-execution tools without an enabled kill switch.\",\"src_url\":\"https://remmap.com/tools#rule-grd011\",\"types\":[\"OWASP Agentic Top 10: ASI02\",\"CWE-284\"]},\"resources\":[{\"name\":\"response_actions/agent.json\",\"uid\":\"response_actions/agent.json:4\",\"type\":\"response_actions\"}],\"remediation\":{\"desc\":\"Configure an operator-controlled kill switch that halts every tool call, such as response_actions.kill_switch.\"},\"unmapped\":{\"scanner\":\"response_actions\",\"line\":4,\"evidence\":\"\",\"cwe\":[\"CWE-284\"],\"owasp_agentic\":[\"ASI02\"],\"owasp_mcp\":[]}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_GRD011_DestructiveToolsNoKillSwitch",
+    "expected": true,
+    "body": "{\"@timestamp\":\"2027-01-01T20:18:41.321386Z\",\"ecs\":{\"version\":\"8.11.0\"},\"event\":{\"kind\":\"alert\",\"category\":[\"configuration\"],\"type\":[\"info\"],\"module\":\"remmap\",\"action\":\"remmap.scan\",\"severity\":3},\"rule\":{\"id\":\"GRD011\",\"name\":\"Agent With Destructive Tools Has No Kill Switch\",\"category\":\"response_actions\",\"reference\":\"https://remmap.com/tools#rule-grd011\"},\"file\":{\"path\":\"response_actions/agent.json\",\"line\":4},\"message\":\"Agent 1 grants destructive or command-execution tools without an enabled kill switch.\",\"labels\":{\"remmap_scanner\":\"response_actions\"},\"remmap\":{\"version\":\"0.28.4\",\"scanner\":\"response_actions\",\"severity\":\"medium\",\"evidence\":\"\",\"remediation\":\"Configure an operator-controlled kill switch that halts every tool call, such as response_actions.kill_switch.\",\"fingerprint\":\"9084b0d33b478c24\",\"cwe\":[\"CWE-284\"],\"owasp_agentic\":[\"ASI02\"],\"owasp_mcp\":[],\"mitre_atlas\":[]}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_GRD011_DestructiveToolsNoKillSwitch",
+    "expected": true,
+    "body": "{\"timestamp\":\"2027-01-01T20:20:21Z\",\"sourcetype\":\"remmap:sarif\",\"scanner_vendor\":\"RemMap\",\"scanner_tool\":\"RemMap\",\"scanner_version\":\"0.28.4\",\"rule_id\":\"GRD011\",\"rule_name\":\"GRD011\",\"severity\":\"medium\",\"sarif_level\":\"warning\",\"file_path\":\"response_actions/agent.json\",\"line\":4,\"message\":\"Agent With Destructive Tools Has No Kill Switch: Agent 1 grants destructive or command-execution tools without an enabled kill switch.\"}",
+    "response": null
+  },
+  {
+    "notice": "Agent_GRD011_DestructiveToolsNoKillSwitch",
+    "expected": true,
+    "body": "{\"@timestamp\":\"2027-01-01T20:20:21Z\",\"event\":{\"kind\":\"alert\",\"category\":[\"vulnerability\"],\"type\":[\"info\"],\"module\":\"remmap_ai_security\",\"dataset\":\"remmap_ai_security.sarif_findings\",\"severity\":50},\"rule\":{\"id\":\"GRD011\",\"name\":\"GRD011\",\"ruleset\":\"RemMap\",\"category\":\"ai-security\"},\"vulnerability\":{\"severity\":\"medium\",\"description\":\"Agent With Destructive Tools Has No Kill Switch: Agent 1 grants destructive or command-execution tools without an enabled kill switch.\",\"scanner\":{\"vendor\":\"RemMap\"}},\"file\":{\"path\":\"response_actions/agent.json\"},\"remmap\":{\"sarif\":{\"line\":4,\"tool_version\":\"0.28.4\"}}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_GRD011_DestructiveToolsNoKillSwitch",
+    "expected": true,
+    "body": "{}",
+    "response": "{\"rule_id\":\"GRD011\",\"scanner\":\"response_actions\",\"title\":\"Agent With Destructive Tools Has No Kill Switch\",\"message\":\"Agent 1 grants destructive or command-execution tools without an enabled kill switch.\",\"severity\":\"medium\",\"target\":\"response_actions/agent.json\",\"line\":4,\"evidence\":\"\",\"remediation\":\"Configure an operator-controlled kill switch that halts every tool call, such as response_actions.kill_switch.\",\"cwe\":[\"CWE-284\"],\"owasp_agentic\":[\"ASI02\"],\"owasp_mcp\":[],\"mitre_atlas\":[],\"eu_ai_act\":[],\"help_uri\":\"https://remmap.com/tools#rule-grd011\",\"metadata\":{}}"
+  },
+  {
+    "notice": "Agent_GRD011_DestructiveToolsNoKillSwitch",
+    "expected": false,
+    "body": "{\"rule_id\":\"MCP029\",\"scanner\":\"mcp\",\"title\":\"HTTP MCP Server Bound to All Network Interfaces Without Auth or Host/Origin Validation\",\"message\":\"An HTTP, SSE, or Streamable HTTP MCP server listens on every network interface (0.0.0.0, ::, an empty host, or a default of all interfaces) and either requires no authentication or does not validate Host/Origin headers, exposing agent tools to the network and to DNS rebinding.\",\"severity\":\"high\",\"target\":\"agent.py\",\"line\":1,\"evidence\":\"\",\"remediation\":\"\",\"cwe\":[\"CWE-1327\",\"CWE-306\"],\"owasp_agentic\":[\"ASI02\",\"ASI04\"],\"owasp_mcp\":[\"MCP07\"],\"mitre_atlas\":[],\"eu_ai_act\":[\"Art. 14\",\"Art. 15\"],\"help_uri\":\"https://remmap.com/tools#rule-mcp029\",\"metadata\":{}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_GRD011_DestructiveToolsNoKillSwitch",
+    "expected": false,
+    "body": "{\"rule_id\":\"GRD011\",\"scanner\":\"response_actions\",\"title\":\"Agent With Destructive Tools Has No Kill Switch\",\"message\":\"Agent 1 grants destructive or command-execution tools without an enabled kill switch.\",\"severity\":\"medium\",\"target\":\"response_actions/agent.json\",\"line\":4,\"evidence\":\"\",\"remediation\":\"Configure an operator-controlled kill switch that halts every tool call, such as response_actions.kill_switch.\",\"cwe\":[\"CWE-284\"],\"owasp_agentic\":[\"ASI02\"],\"owasp_mcp\":[],\"mitre_atlas\":[],\"eu_ai_act\":[],\"help_uri\":\"https://remmap.com/tools#rule-grd011\",\"metadata\":{\"baselined\":true}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_GRD011_DestructiveToolsNoKillSwitch",
+    "expected": false,
+    "body": "{\"rule\":{\"id\":\"GRD011\"},\"event\":{\"module\":\"other\"}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_GRD012_DestructiveToolsNoCircuitBreaker",
+    "expected": true,
+    "body": "{\"rule_id\":\"GRD012\",\"scanner\":\"response_actions\",\"title\":\"Agent With Destructive Tools Has No Circuit Breaker\",\"message\":\"Agent 1 grants destructive or command-execution tools without an enabled circuit breaker or execution limit.\",\"severity\":\"medium\",\"target\":\"response_actions/agent.json\",\"line\":4,\"evidence\":\"\",\"remediation\":\"Configure a session circuit breaker for failed or denied calls and a tool-call rate limit.\",\"cwe\":[\"CWE-770\"],\"owasp_agentic\":[\"ASI02\"],\"owasp_mcp\":[],\"mitre_atlas\":[],\"eu_ai_act\":[],\"help_uri\":\"https://remmap.com/tools#rule-grd012\",\"metadata\":{}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_GRD012_DestructiveToolsNoCircuitBreaker",
+    "expected": true,
+    "body": "{\"class_uid\":2001,\"class_name\":\"Security Finding\",\"category_uid\":2,\"category_name\":\"Findings\",\"activity_id\":1,\"activity_name\":\"Create\",\"type_uid\":200101,\"type_name\":\"Security Finding: Create\",\"severity_id\":3,\"severity\":\"Medium\",\"status_id\":1,\"status\":\"New\",\"time\":1798834720712,\"time_dt\":\"2027-01-01T20:18:40.712Z\",\"metadata\":{\"version\":\"1.3.0\",\"uid\":\"a7d1636a5a99234482099f30e7fac18e\",\"product\":{\"name\":\"RemMap\",\"vendor_name\":\"RemMap\",\"version\":\"0.28.4\",\"uid\":\"remmap\"}},\"analytic\":{\"name\":\"GRD012\",\"uid\":\"GRD012\",\"type_id\":1,\"type\":\"Rule\",\"category\":\"response_actions\"},\"finding\":{\"uid\":\"a7d1636a5a99234482099f30e7fac18e\",\"title\":\"Agent With Destructive Tools Has No Circuit Breaker\",\"desc\":\"Agent 1 grants destructive or command-execution tools without an enabled circuit breaker or execution limit.\",\"src_url\":\"https://remmap.com/tools#rule-grd012\",\"types\":[\"OWASP Agentic Top 10: ASI02\",\"CWE-770\"]},\"resources\":[{\"name\":\"response_actions/agent.json\",\"uid\":\"response_actions/agent.json:4\",\"type\":\"response_actions\"}],\"remediation\":{\"desc\":\"Configure a session circuit breaker for failed or denied calls and a tool-call rate limit.\"},\"unmapped\":{\"scanner\":\"response_actions\",\"line\":4,\"evidence\":\"\",\"cwe\":[\"CWE-770\"],\"owasp_agentic\":[\"ASI02\"],\"owasp_mcp\":[]}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_GRD012_DestructiveToolsNoCircuitBreaker",
+    "expected": true,
+    "body": "{\"@timestamp\":\"2027-01-01T20:18:41.321386Z\",\"ecs\":{\"version\":\"8.11.0\"},\"event\":{\"kind\":\"alert\",\"category\":[\"configuration\"],\"type\":[\"info\"],\"module\":\"remmap\",\"action\":\"remmap.scan\",\"severity\":3},\"rule\":{\"id\":\"GRD012\",\"name\":\"Agent With Destructive Tools Has No Circuit Breaker\",\"category\":\"response_actions\",\"reference\":\"https://remmap.com/tools#rule-grd012\"},\"file\":{\"path\":\"response_actions/agent.json\",\"line\":4},\"message\":\"Agent 1 grants destructive or command-execution tools without an enabled circuit breaker or execution limit.\",\"labels\":{\"remmap_scanner\":\"response_actions\"},\"remmap\":{\"version\":\"0.28.4\",\"scanner\":\"response_actions\",\"severity\":\"medium\",\"evidence\":\"\",\"remediation\":\"Configure a session circuit breaker for failed or denied calls and a tool-call rate limit.\",\"fingerprint\":\"861ee1ab24543c7b\",\"cwe\":[\"CWE-770\"],\"owasp_agentic\":[\"ASI02\"],\"owasp_mcp\":[],\"mitre_atlas\":[]}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_GRD012_DestructiveToolsNoCircuitBreaker",
+    "expected": true,
+    "body": "{\"timestamp\":\"2027-01-01T20:20:21Z\",\"sourcetype\":\"remmap:sarif\",\"scanner_vendor\":\"RemMap\",\"scanner_tool\":\"RemMap\",\"scanner_version\":\"0.28.4\",\"rule_id\":\"GRD012\",\"rule_name\":\"GRD012\",\"severity\":\"medium\",\"sarif_level\":\"warning\",\"file_path\":\"response_actions/agent.json\",\"line\":4,\"message\":\"Agent With Destructive Tools Has No Circuit Breaker: Agent 1 grants destructive or command-execution tools without an enabled circuit breaker or execution limit.\"}",
+    "response": null
+  },
+  {
+    "notice": "Agent_GRD012_DestructiveToolsNoCircuitBreaker",
+    "expected": true,
+    "body": "{\"@timestamp\":\"2027-01-01T20:20:21Z\",\"event\":{\"kind\":\"alert\",\"category\":[\"vulnerability\"],\"type\":[\"info\"],\"module\":\"remmap_ai_security\",\"dataset\":\"remmap_ai_security.sarif_findings\",\"severity\":50},\"rule\":{\"id\":\"GRD012\",\"name\":\"GRD012\",\"ruleset\":\"RemMap\",\"category\":\"ai-security\"},\"vulnerability\":{\"severity\":\"medium\",\"description\":\"Agent With Destructive Tools Has No Circuit Breaker: Agent 1 grants destructive or command-execution tools without an enabled circuit breaker or execution limit.\",\"scanner\":{\"vendor\":\"RemMap\"}},\"file\":{\"path\":\"response_actions/agent.json\"},\"remmap\":{\"sarif\":{\"line\":4,\"tool_version\":\"0.28.4\"}}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_GRD012_DestructiveToolsNoCircuitBreaker",
+    "expected": true,
+    "body": "{}",
+    "response": "{\"rule_id\":\"GRD012\",\"scanner\":\"response_actions\",\"title\":\"Agent With Destructive Tools Has No Circuit Breaker\",\"message\":\"Agent 1 grants destructive or command-execution tools without an enabled circuit breaker or execution limit.\",\"severity\":\"medium\",\"target\":\"response_actions/agent.json\",\"line\":4,\"evidence\":\"\",\"remediation\":\"Configure a session circuit breaker for failed or denied calls and a tool-call rate limit.\",\"cwe\":[\"CWE-770\"],\"owasp_agentic\":[\"ASI02\"],\"owasp_mcp\":[],\"mitre_atlas\":[],\"eu_ai_act\":[],\"help_uri\":\"https://remmap.com/tools#rule-grd012\",\"metadata\":{}}"
+  },
+  {
+    "notice": "Agent_GRD012_DestructiveToolsNoCircuitBreaker",
+    "expected": false,
+    "body": "{\"rule_id\":\"MCP029\",\"scanner\":\"mcp\",\"title\":\"HTTP MCP Server Bound to All Network Interfaces Without Auth or Host/Origin Validation\",\"message\":\"An HTTP, SSE, or Streamable HTTP MCP server listens on every network interface (0.0.0.0, ::, an empty host, or a default of all interfaces) and either requires no authentication or does not validate Host/Origin headers, exposing agent tools to the network and to DNS rebinding.\",\"severity\":\"high\",\"target\":\"agent.py\",\"line\":1,\"evidence\":\"\",\"remediation\":\"\",\"cwe\":[\"CWE-1327\",\"CWE-306\"],\"owasp_agentic\":[\"ASI02\",\"ASI04\"],\"owasp_mcp\":[\"MCP07\"],\"mitre_atlas\":[],\"eu_ai_act\":[\"Art. 14\",\"Art. 15\"],\"help_uri\":\"https://remmap.com/tools#rule-mcp029\",\"metadata\":{}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_GRD012_DestructiveToolsNoCircuitBreaker",
+    "expected": false,
+    "body": "{\"rule_id\":\"GRD012\",\"scanner\":\"response_actions\",\"title\":\"Agent With Destructive Tools Has No Circuit Breaker\",\"message\":\"Agent 1 grants destructive or command-execution tools without an enabled circuit breaker or execution limit.\",\"severity\":\"medium\",\"target\":\"response_actions/agent.json\",\"line\":4,\"evidence\":\"\",\"remediation\":\"Configure a session circuit breaker for failed or denied calls and a tool-call rate limit.\",\"cwe\":[\"CWE-770\"],\"owasp_agentic\":[\"ASI02\"],\"owasp_mcp\":[],\"mitre_atlas\":[],\"eu_ai_act\":[],\"help_uri\":\"https://remmap.com/tools#rule-grd012\",\"metadata\":{\"baselined\":true}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_GRD012_DestructiveToolsNoCircuitBreaker",
+    "expected": false,
+    "body": "{\"rule\":{\"id\":\"GRD012\"},\"event\":{\"module\":\"other\"}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_GRD013_DestructiveToolsNoApproval",
+    "expected": true,
+    "body": "{\"rule_id\":\"GRD013\",\"scanner\":\"response_actions\",\"title\":\"Destructive Agent Tool Does Not Require Approval\",\"message\":\"Agent 1 has 1 destructive or command-execution tool without a required approval gate.\",\"severity\":\"high\",\"target\":\"response_actions/agent.json\",\"line\":4,\"evidence\":\"\",\"remediation\":\"Require explicit approval for each destructive tool, or remove or deny the tool.\",\"cwe\":[\"CWE-862\"],\"owasp_agentic\":[\"ASI02\"],\"owasp_mcp\":[],\"mitre_atlas\":[],\"eu_ai_act\":[],\"help_uri\":\"https://remmap.com/tools#rule-grd013\",\"metadata\":{}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_GRD013_DestructiveToolsNoApproval",
+    "expected": true,
+    "body": "{\"class_uid\":2001,\"class_name\":\"Security Finding\",\"category_uid\":2,\"category_name\":\"Findings\",\"activity_id\":1,\"activity_name\":\"Create\",\"type_uid\":200101,\"type_name\":\"Security Finding: Create\",\"severity_id\":4,\"severity\":\"High\",\"status_id\":1,\"status\":\"New\",\"time\":1798834720712,\"time_dt\":\"2027-01-01T20:18:40.712Z\",\"metadata\":{\"version\":\"1.3.0\",\"uid\":\"2a06e1c87c26b932c1f15e6576290daa\",\"product\":{\"name\":\"RemMap\",\"vendor_name\":\"RemMap\",\"version\":\"0.28.4\",\"uid\":\"remmap\"}},\"analytic\":{\"name\":\"GRD013\",\"uid\":\"GRD013\",\"type_id\":1,\"type\":\"Rule\",\"category\":\"response_actions\"},\"finding\":{\"uid\":\"2a06e1c87c26b932c1f15e6576290daa\",\"title\":\"Destructive Agent Tool Does Not Require Approval\",\"desc\":\"Agent 1 has 1 destructive or command-execution tool without a required approval gate.\",\"src_url\":\"https://remmap.com/tools#rule-grd013\",\"types\":[\"OWASP Agentic Top 10: ASI02\",\"CWE-862\"]},\"resources\":[{\"name\":\"response_actions/agent.json\",\"uid\":\"response_actions/agent.json:4\",\"type\":\"response_actions\"}],\"remediation\":{\"desc\":\"Require explicit approval for each destructive tool, or remove or deny the tool.\"},\"unmapped\":{\"scanner\":\"response_actions\",\"line\":4,\"evidence\":\"\",\"cwe\":[\"CWE-862\"],\"owasp_agentic\":[\"ASI02\"],\"owasp_mcp\":[]}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_GRD013_DestructiveToolsNoApproval",
+    "expected": true,
+    "body": "{\"@timestamp\":\"2027-01-01T20:18:41.321386Z\",\"ecs\":{\"version\":\"8.11.0\"},\"event\":{\"kind\":\"alert\",\"category\":[\"configuration\"],\"type\":[\"info\"],\"module\":\"remmap\",\"action\":\"remmap.scan\",\"severity\":4},\"rule\":{\"id\":\"GRD013\",\"name\":\"Destructive Agent Tool Does Not Require Approval\",\"category\":\"response_actions\",\"reference\":\"https://remmap.com/tools#rule-grd013\"},\"file\":{\"path\":\"response_actions/agent.json\",\"line\":4},\"message\":\"Agent 1 has 1 destructive or command-execution tool without a required approval gate.\",\"labels\":{\"remmap_scanner\":\"response_actions\"},\"remmap\":{\"version\":\"0.28.4\",\"scanner\":\"response_actions\",\"severity\":\"high\",\"evidence\":\"\",\"remediation\":\"Require explicit approval for each destructive tool, or remove or deny the tool.\",\"fingerprint\":\"4d6e794a0b8a24ec\",\"cwe\":[\"CWE-862\"],\"owasp_agentic\":[\"ASI02\"],\"owasp_mcp\":[],\"mitre_atlas\":[]}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_GRD013_DestructiveToolsNoApproval",
+    "expected": true,
+    "body": "{\"timestamp\":\"2027-01-01T20:20:21Z\",\"sourcetype\":\"remmap:sarif\",\"scanner_vendor\":\"RemMap\",\"scanner_tool\":\"RemMap\",\"scanner_version\":\"0.28.4\",\"rule_id\":\"GRD013\",\"rule_name\":\"GRD013\",\"severity\":\"high\",\"sarif_level\":\"error\",\"file_path\":\"response_actions/agent.json\",\"line\":4,\"message\":\"Destructive Agent Tool Does Not Require Approval: Agent 1 has 1 destructive or command-execution tool without a required approval gate.\"}",
+    "response": null
+  },
+  {
+    "notice": "Agent_GRD013_DestructiveToolsNoApproval",
+    "expected": true,
+    "body": "{\"@timestamp\":\"2027-01-01T20:20:21Z\",\"event\":{\"kind\":\"alert\",\"category\":[\"vulnerability\"],\"type\":[\"info\"],\"module\":\"remmap_ai_security\",\"dataset\":\"remmap_ai_security.sarif_findings\",\"severity\":80},\"rule\":{\"id\":\"GRD013\",\"name\":\"GRD013\",\"ruleset\":\"RemMap\",\"category\":\"ai-security\"},\"vulnerability\":{\"severity\":\"high\",\"description\":\"Destructive Agent Tool Does Not Require Approval: Agent 1 has 1 destructive or command-execution tool without a required approval gate.\",\"scanner\":{\"vendor\":\"RemMap\"}},\"file\":{\"path\":\"response_actions/agent.json\"},\"remmap\":{\"sarif\":{\"line\":4,\"tool_version\":\"0.28.4\"}}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_GRD013_DestructiveToolsNoApproval",
+    "expected": true,
+    "body": "{}",
+    "response": "{\"rule_id\":\"GRD013\",\"scanner\":\"response_actions\",\"title\":\"Destructive Agent Tool Does Not Require Approval\",\"message\":\"Agent 1 has 1 destructive or command-execution tool without a required approval gate.\",\"severity\":\"high\",\"target\":\"response_actions/agent.json\",\"line\":4,\"evidence\":\"\",\"remediation\":\"Require explicit approval for each destructive tool, or remove or deny the tool.\",\"cwe\":[\"CWE-862\"],\"owasp_agentic\":[\"ASI02\"],\"owasp_mcp\":[],\"mitre_atlas\":[],\"eu_ai_act\":[],\"help_uri\":\"https://remmap.com/tools#rule-grd013\",\"metadata\":{}}"
+  },
+  {
+    "notice": "Agent_GRD013_DestructiveToolsNoApproval",
+    "expected": false,
+    "body": "{\"rule_id\":\"MCP029\",\"scanner\":\"mcp\",\"title\":\"HTTP MCP Server Bound to All Network Interfaces Without Auth or Host/Origin Validation\",\"message\":\"An HTTP, SSE, or Streamable HTTP MCP server listens on every network interface (0.0.0.0, ::, an empty host, or a default of all interfaces) and either requires no authentication or does not validate Host/Origin headers, exposing agent tools to the network and to DNS rebinding.\",\"severity\":\"high\",\"target\":\"agent.py\",\"line\":1,\"evidence\":\"\",\"remediation\":\"\",\"cwe\":[\"CWE-1327\",\"CWE-306\"],\"owasp_agentic\":[\"ASI02\",\"ASI04\"],\"owasp_mcp\":[\"MCP07\"],\"mitre_atlas\":[],\"eu_ai_act\":[\"Art. 14\",\"Art. 15\"],\"help_uri\":\"https://remmap.com/tools#rule-mcp029\",\"metadata\":{}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_GRD013_DestructiveToolsNoApproval",
+    "expected": false,
+    "body": "{\"rule_id\":\"GRD013\",\"scanner\":\"response_actions\",\"title\":\"Destructive Agent Tool Does Not Require Approval\",\"message\":\"Agent 1 has 1 destructive or command-execution tool without a required approval gate.\",\"severity\":\"high\",\"target\":\"response_actions/agent.json\",\"line\":4,\"evidence\":\"\",\"remediation\":\"Require explicit approval for each destructive tool, or remove or deny the tool.\",\"cwe\":[\"CWE-862\"],\"owasp_agentic\":[\"ASI02\"],\"owasp_mcp\":[],\"mitre_atlas\":[],\"eu_ai_act\":[],\"help_uri\":\"https://remmap.com/tools#rule-grd013\",\"metadata\":{\"baselined\":true}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_GRD013_DestructiveToolsNoApproval",
+    "expected": false,
+    "body": "{\"rule\":{\"id\":\"GRD013\"},\"event\":{\"module\":\"other\"}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_NHI001_SharedServiceCredential",
+    "expected": true,
+    "body": "{\"rule_id\":\"NHI001\",\"scanner\":\"identity_audit\",\"title\":\"Shared Service Credential Across Agents or MCP Servers\",\"message\":\"2 distinct agents or MCP servers use the same service credential; assign each component a separate identity.\",\"severity\":\"medium\",\"target\":\"identity_audit/agents.json\",\"line\":11,\"evidence\":\"\",\"remediation\":\"Issue a separate workload identity and credential to each agent or MCP server, and restrict each identity to the services that component needs.\",\"cwe\":[\"CWE-522\",\"CWE-1188\"],\"owasp_agentic\":[\"ASI03\"],\"owasp_mcp\":[],\"mitre_atlas\":[],\"eu_ai_act\":[],\"help_uri\":\"https://remmap.com/tools#rule-nhi001\",\"metadata\":{\"locations\":[4,11]}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_NHI001_SharedServiceCredential",
+    "expected": true,
+    "body": "{\"class_uid\":2001,\"class_name\":\"Security Finding\",\"category_uid\":2,\"category_name\":\"Findings\",\"activity_id\":1,\"activity_name\":\"Create\",\"type_uid\":200101,\"type_name\":\"Security Finding: Create\",\"severity_id\":3,\"severity\":\"Medium\",\"status_id\":1,\"status\":\"New\",\"time\":1798834720712,\"time_dt\":\"2027-01-01T20:18:40.712Z\",\"metadata\":{\"version\":\"1.3.0\",\"uid\":\"3598a9525a69928954b95089496f73fe\",\"product\":{\"name\":\"RemMap\",\"vendor_name\":\"RemMap\",\"version\":\"0.28.4\",\"uid\":\"remmap\"}},\"analytic\":{\"name\":\"NHI001\",\"uid\":\"NHI001\",\"type_id\":1,\"type\":\"Rule\",\"category\":\"identity_audit\"},\"finding\":{\"uid\":\"3598a9525a69928954b95089496f73fe\",\"title\":\"Shared Service Credential Across Agents or MCP Servers\",\"desc\":\"2 distinct agents or MCP servers use the same service credential; assign each component a separate identity.\",\"src_url\":\"https://remmap.com/tools#rule-nhi001\",\"types\":[\"OWASP Agentic Top 10: ASI03\",\"CWE-522\",\"CWE-1188\"]},\"resources\":[{\"name\":\"identity_audit/agents.json\",\"uid\":\"identity_audit/agents.json:11\",\"type\":\"identity_audit\"}],\"remediation\":{\"desc\":\"Issue a separate workload identity and credential to each agent or MCP server, and restrict each identity to the services that component needs.\"},\"unmapped\":{\"scanner\":\"identity_audit\",\"line\":11,\"evidence\":\"\",\"cwe\":[\"CWE-522\",\"CWE-1188\"],\"owasp_agentic\":[\"ASI03\"],\"owasp_mcp\":[]}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_NHI001_SharedServiceCredential",
+    "expected": true,
+    "body": "{\"@timestamp\":\"2027-01-01T20:18:41.321386Z\",\"ecs\":{\"version\":\"8.11.0\"},\"event\":{\"kind\":\"alert\",\"category\":[\"configuration\"],\"type\":[\"info\"],\"module\":\"remmap\",\"action\":\"remmap.scan\",\"severity\":3},\"rule\":{\"id\":\"NHI001\",\"name\":\"Shared Service Credential Across Agents or MCP Servers\",\"category\":\"identity_audit\",\"reference\":\"https://remmap.com/tools#rule-nhi001\"},\"file\":{\"path\":\"identity_audit/agents.json\",\"line\":11},\"message\":\"2 distinct agents or MCP servers use the same service credential; assign each component a separate identity.\",\"labels\":{\"remmap_scanner\":\"identity_audit\"},\"remmap\":{\"version\":\"0.28.4\",\"scanner\":\"identity_audit\",\"severity\":\"medium\",\"evidence\":\"\",\"remediation\":\"Issue a separate workload identity and credential to each agent or MCP server, and restrict each identity to the services that component needs.\",\"fingerprint\":\"e9fb28e1c0c0392b\",\"cwe\":[\"CWE-522\",\"CWE-1188\"],\"owasp_agentic\":[\"ASI03\"],\"owasp_mcp\":[],\"mitre_atlas\":[]}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_NHI001_SharedServiceCredential",
+    "expected": true,
+    "body": "{\"timestamp\":\"2027-01-01T20:20:21Z\",\"sourcetype\":\"remmap:sarif\",\"scanner_vendor\":\"RemMap\",\"scanner_tool\":\"RemMap\",\"scanner_version\":\"0.28.4\",\"rule_id\":\"NHI001\",\"rule_name\":\"NHI001\",\"severity\":\"medium\",\"sarif_level\":\"warning\",\"file_path\":\"identity_audit/agents.json\",\"line\":11,\"message\":\"Shared Service Credential Across Agents or MCP Servers: 2 distinct agents or MCP servers use the same service credential; assign each component a separate identity.\"}",
+    "response": null
+  },
+  {
+    "notice": "Agent_NHI001_SharedServiceCredential",
+    "expected": true,
+    "body": "{\"@timestamp\":\"2027-01-01T20:20:21Z\",\"event\":{\"kind\":\"alert\",\"category\":[\"vulnerability\"],\"type\":[\"info\"],\"module\":\"remmap_ai_security\",\"dataset\":\"remmap_ai_security.sarif_findings\",\"severity\":50},\"rule\":{\"id\":\"NHI001\",\"name\":\"NHI001\",\"ruleset\":\"RemMap\",\"category\":\"ai-security\"},\"vulnerability\":{\"severity\":\"medium\",\"description\":\"Shared Service Credential Across Agents or MCP Servers: 2 distinct agents or MCP servers use the same service credential; assign each component a separate identity.\",\"scanner\":{\"vendor\":\"RemMap\"}},\"file\":{\"path\":\"identity_audit/agents.json\"},\"remmap\":{\"sarif\":{\"line\":11,\"tool_version\":\"0.28.4\"}}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_NHI001_SharedServiceCredential",
+    "expected": true,
+    "body": "{}",
+    "response": "{\"rule_id\":\"NHI001\",\"scanner\":\"identity_audit\",\"title\":\"Shared Service Credential Across Agents or MCP Servers\",\"message\":\"2 distinct agents or MCP servers use the same service credential; assign each component a separate identity.\",\"severity\":\"medium\",\"target\":\"identity_audit/agents.json\",\"line\":11,\"evidence\":\"\",\"remediation\":\"Issue a separate workload identity and credential to each agent or MCP server, and restrict each identity to the services that component needs.\",\"cwe\":[\"CWE-522\",\"CWE-1188\"],\"owasp_agentic\":[\"ASI03\"],\"owasp_mcp\":[],\"mitre_atlas\":[],\"eu_ai_act\":[],\"help_uri\":\"https://remmap.com/tools#rule-nhi001\",\"metadata\":{\"locations\":[4,11]}}"
+  },
+  {
+    "notice": "Agent_NHI001_SharedServiceCredential",
+    "expected": false,
+    "body": "{\"rule_id\":\"MCP029\",\"scanner\":\"mcp\",\"title\":\"HTTP MCP Server Bound to All Network Interfaces Without Auth or Host/Origin Validation\",\"message\":\"An HTTP, SSE, or Streamable HTTP MCP server listens on every network interface (0.0.0.0, ::, an empty host, or a default of all interfaces) and either requires no authentication or does not validate Host/Origin headers, exposing agent tools to the network and to DNS rebinding.\",\"severity\":\"high\",\"target\":\"agent.py\",\"line\":1,\"evidence\":\"\",\"remediation\":\"\",\"cwe\":[\"CWE-1327\",\"CWE-306\"],\"owasp_agentic\":[\"ASI02\",\"ASI04\"],\"owasp_mcp\":[\"MCP07\"],\"mitre_atlas\":[],\"eu_ai_act\":[\"Art. 14\",\"Art. 15\"],\"help_uri\":\"https://remmap.com/tools#rule-mcp029\",\"metadata\":{}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_NHI001_SharedServiceCredential",
+    "expected": false,
+    "body": "{\"rule_id\":\"NHI001\",\"scanner\":\"identity_audit\",\"title\":\"Shared Service Credential Across Agents or MCP Servers\",\"message\":\"2 distinct agents or MCP servers use the same service credential; assign each component a separate identity.\",\"severity\":\"medium\",\"target\":\"identity_audit/agents.json\",\"line\":11,\"evidence\":\"\",\"remediation\":\"Issue a separate workload identity and credential to each agent or MCP server, and restrict each identity to the services that component needs.\",\"cwe\":[\"CWE-522\",\"CWE-1188\"],\"owasp_agentic\":[\"ASI03\"],\"owasp_mcp\":[],\"mitre_atlas\":[],\"eu_ai_act\":[],\"help_uri\":\"https://remmap.com/tools#rule-nhi001\",\"metadata\":{\"locations\":[4,11],\"baselined\":true}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_NHI001_SharedServiceCredential",
+    "expected": false,
+    "body": "{\"rule\":{\"id\":\"NHI001\"},\"event\":{\"module\":\"other\"}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_NHI002_UnrestrictedTokenDelegation",
+    "expected": true,
+    "body": "{\"rule_id\":\"NHI002\",\"scanner\":\"identity_audit\",\"title\":\"Agent Token Delegation Without Audience or Scope Restriction\",\"message\":\"Incoming user or client credentials are forwarded without a scoped, audience-bound token exchange.\",\"severity\":\"high\",\"target\":\"identity_audit/agents.json\",\"line\":26,\"evidence\":\"\",\"remediation\":\"Exchange incoming credentials for a separate token bound to the destination audience or resource, and request only the scopes required for that operation.\",\"cwe\":[\"CWE-863\",\"CWE-285\"],\"owasp_agentic\":[\"ASI03\"],\"owasp_mcp\":[],\"mitre_atlas\":[],\"eu_ai_act\":[],\"help_uri\":\"https://remmap.com/tools#rule-nhi002\",\"metadata\":{}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_NHI002_UnrestrictedTokenDelegation",
+    "expected": true,
+    "body": "{\"class_uid\":2001,\"class_name\":\"Security Finding\",\"category_uid\":2,\"category_name\":\"Findings\",\"activity_id\":1,\"activity_name\":\"Create\",\"type_uid\":200101,\"type_name\":\"Security Finding: Create\",\"severity_id\":4,\"severity\":\"High\",\"status_id\":1,\"status\":\"New\",\"time\":1798834720712,\"time_dt\":\"2027-01-01T20:18:40.712Z\",\"metadata\":{\"version\":\"1.3.0\",\"uid\":\"d8adc80aca84131c6ff1e602efbd1b5c\",\"product\":{\"name\":\"RemMap\",\"vendor_name\":\"RemMap\",\"version\":\"0.28.4\",\"uid\":\"remmap\"}},\"analytic\":{\"name\":\"NHI002\",\"uid\":\"NHI002\",\"type_id\":1,\"type\":\"Rule\",\"category\":\"identity_audit\"},\"finding\":{\"uid\":\"d8adc80aca84131c6ff1e602efbd1b5c\",\"title\":\"Agent Token Delegation Without Audience or Scope Restriction\",\"desc\":\"Incoming user or client credentials are forwarded without a scoped, audience-bound token exchange.\",\"src_url\":\"https://remmap.com/tools#rule-nhi002\",\"types\":[\"OWASP Agentic Top 10: ASI03\",\"CWE-863\",\"CWE-285\"]},\"resources\":[{\"name\":\"identity_audit/agents.json\",\"uid\":\"identity_audit/agents.json:26\",\"type\":\"identity_audit\"}],\"remediation\":{\"desc\":\"Exchange incoming credentials for a separate token bound to the destination audience or resource, and request only the scopes required for that operation.\"},\"unmapped\":{\"scanner\":\"identity_audit\",\"line\":26,\"evidence\":\"\",\"cwe\":[\"CWE-863\",\"CWE-285\"],\"owasp_agentic\":[\"ASI03\"],\"owasp_mcp\":[]}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_NHI002_UnrestrictedTokenDelegation",
+    "expected": true,
+    "body": "{\"@timestamp\":\"2027-01-01T20:18:41.321386Z\",\"ecs\":{\"version\":\"8.11.0\"},\"event\":{\"kind\":\"alert\",\"category\":[\"configuration\"],\"type\":[\"info\"],\"module\":\"remmap\",\"action\":\"remmap.scan\",\"severity\":4},\"rule\":{\"id\":\"NHI002\",\"name\":\"Agent Token Delegation Without Audience or Scope Restriction\",\"category\":\"identity_audit\",\"reference\":\"https://remmap.com/tools#rule-nhi002\"},\"file\":{\"path\":\"identity_audit/agents.json\",\"line\":26},\"message\":\"Incoming user or client credentials are forwarded without a scoped, audience-bound token exchange.\",\"labels\":{\"remmap_scanner\":\"identity_audit\"},\"remmap\":{\"version\":\"0.28.4\",\"scanner\":\"identity_audit\",\"severity\":\"high\",\"evidence\":\"\",\"remediation\":\"Exchange incoming credentials for a separate token bound to the destination audience or resource, and request only the scopes required for that operation.\",\"fingerprint\":\"91b0bb5bd970d1cb\",\"cwe\":[\"CWE-863\",\"CWE-285\"],\"owasp_agentic\":[\"ASI03\"],\"owasp_mcp\":[],\"mitre_atlas\":[]}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_NHI002_UnrestrictedTokenDelegation",
+    "expected": true,
+    "body": "{\"timestamp\":\"2027-01-01T20:20:21Z\",\"sourcetype\":\"remmap:sarif\",\"scanner_vendor\":\"RemMap\",\"scanner_tool\":\"RemMap\",\"scanner_version\":\"0.28.4\",\"rule_id\":\"NHI002\",\"rule_name\":\"NHI002\",\"severity\":\"high\",\"sarif_level\":\"error\",\"file_path\":\"identity_audit/agents.json\",\"line\":26,\"message\":\"Agent Token Delegation Without Audience or Scope Restriction: Incoming user or client credentials are forwarded without a scoped, audience-bound token exchange.\"}",
+    "response": null
+  },
+  {
+    "notice": "Agent_NHI002_UnrestrictedTokenDelegation",
+    "expected": true,
+    "body": "{\"@timestamp\":\"2027-01-01T20:20:21Z\",\"event\":{\"kind\":\"alert\",\"category\":[\"vulnerability\"],\"type\":[\"info\"],\"module\":\"remmap_ai_security\",\"dataset\":\"remmap_ai_security.sarif_findings\",\"severity\":80},\"rule\":{\"id\":\"NHI002\",\"name\":\"NHI002\",\"ruleset\":\"RemMap\",\"category\":\"ai-security\"},\"vulnerability\":{\"severity\":\"high\",\"description\":\"Agent Token Delegation Without Audience or Scope Restriction: Incoming user or client credentials are forwarded without a scoped, audience-bound token exchange.\",\"scanner\":{\"vendor\":\"RemMap\"}},\"file\":{\"path\":\"identity_audit/agents.json\"},\"remmap\":{\"sarif\":{\"line\":26,\"tool_version\":\"0.28.4\"}}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_NHI002_UnrestrictedTokenDelegation",
+    "expected": true,
+    "body": "{}",
+    "response": "{\"rule_id\":\"NHI002\",\"scanner\":\"identity_audit\",\"title\":\"Agent Token Delegation Without Audience or Scope Restriction\",\"message\":\"Incoming user or client credentials are forwarded without a scoped, audience-bound token exchange.\",\"severity\":\"high\",\"target\":\"identity_audit/agents.json\",\"line\":26,\"evidence\":\"\",\"remediation\":\"Exchange incoming credentials for a separate token bound to the destination audience or resource, and request only the scopes required for that operation.\",\"cwe\":[\"CWE-863\",\"CWE-285\"],\"owasp_agentic\":[\"ASI03\"],\"owasp_mcp\":[],\"mitre_atlas\":[],\"eu_ai_act\":[],\"help_uri\":\"https://remmap.com/tools#rule-nhi002\",\"metadata\":{}}"
+  },
+  {
+    "notice": "Agent_NHI002_UnrestrictedTokenDelegation",
+    "expected": false,
+    "body": "{\"rule_id\":\"MCP029\",\"scanner\":\"mcp\",\"title\":\"HTTP MCP Server Bound to All Network Interfaces Without Auth or Host/Origin Validation\",\"message\":\"An HTTP, SSE, or Streamable HTTP MCP server listens on every network interface (0.0.0.0, ::, an empty host, or a default of all interfaces) and either requires no authentication or does not validate Host/Origin headers, exposing agent tools to the network and to DNS rebinding.\",\"severity\":\"high\",\"target\":\"agent.py\",\"line\":1,\"evidence\":\"\",\"remediation\":\"\",\"cwe\":[\"CWE-1327\",\"CWE-306\"],\"owasp_agentic\":[\"ASI02\",\"ASI04\"],\"owasp_mcp\":[\"MCP07\"],\"mitre_atlas\":[],\"eu_ai_act\":[\"Art. 14\",\"Art. 15\"],\"help_uri\":\"https://remmap.com/tools#rule-mcp029\",\"metadata\":{}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_NHI002_UnrestrictedTokenDelegation",
+    "expected": false,
+    "body": "{\"rule_id\":\"NHI002\",\"scanner\":\"identity_audit\",\"title\":\"Agent Token Delegation Without Audience or Scope Restriction\",\"message\":\"Incoming user or client credentials are forwarded without a scoped, audience-bound token exchange.\",\"severity\":\"high\",\"target\":\"identity_audit/agents.json\",\"line\":26,\"evidence\":\"\",\"remediation\":\"Exchange incoming credentials for a separate token bound to the destination audience or resource, and request only the scopes required for that operation.\",\"cwe\":[\"CWE-863\",\"CWE-285\"],\"owasp_agentic\":[\"ASI03\"],\"owasp_mcp\":[],\"mitre_atlas\":[],\"eu_ai_act\":[],\"help_uri\":\"https://remmap.com/tools#rule-nhi002\",\"metadata\":{\"baselined\":true}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_NHI002_UnrestrictedTokenDelegation",
+    "expected": false,
+    "body": "{\"rule\":{\"id\":\"NHI002\"},\"event\":{\"module\":\"other\"}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_NHI003_LongLivedToken",
+    "expected": true,
+    "body": "{\"rule_id\":\"NHI003\",\"scanner\":\"identity_audit\",\"title\":\"Non-Expiring or Long-Lived Agent Token\",\"message\":\"The agent application issues a token with expiration disabled or a lifetime longer than 90 days.\",\"severity\":\"medium\",\"target\":\"identity_audit/application.py\",\"line\":11,\"evidence\":\"\",\"remediation\":\"Issue short-lived credentials with a finite expiration, preferably minutes or hours, and renew them through the identity provider.\",\"cwe\":[\"CWE-613\",\"CWE-324\"],\"owasp_agentic\":[\"ASI03\"],\"owasp_mcp\":[],\"mitre_atlas\":[],\"eu_ai_act\":[],\"help_uri\":\"https://remmap.com/tools#rule-nhi003\",\"metadata\":{}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_NHI003_LongLivedToken",
+    "expected": true,
+    "body": "{\"class_uid\":2001,\"class_name\":\"Security Finding\",\"category_uid\":2,\"category_name\":\"Findings\",\"activity_id\":1,\"activity_name\":\"Create\",\"type_uid\":200101,\"type_name\":\"Security Finding: Create\",\"severity_id\":3,\"severity\":\"Medium\",\"status_id\":1,\"status\":\"New\",\"time\":1798834720712,\"time_dt\":\"2027-01-01T20:18:40.712Z\",\"metadata\":{\"version\":\"1.3.0\",\"uid\":\"7668d269771c720da0779b0148713099\",\"product\":{\"name\":\"RemMap\",\"vendor_name\":\"RemMap\",\"version\":\"0.28.4\",\"uid\":\"remmap\"}},\"analytic\":{\"name\":\"NHI003\",\"uid\":\"NHI003\",\"type_id\":1,\"type\":\"Rule\",\"category\":\"identity_audit\"},\"finding\":{\"uid\":\"7668d269771c720da0779b0148713099\",\"title\":\"Non-Expiring or Long-Lived Agent Token\",\"desc\":\"The agent application issues a token with expiration disabled or a lifetime longer than 90 days.\",\"src_url\":\"https://remmap.com/tools#rule-nhi003\",\"types\":[\"OWASP Agentic Top 10: ASI03\",\"CWE-613\",\"CWE-324\"]},\"resources\":[{\"name\":\"identity_audit/application.py\",\"uid\":\"identity_audit/application.py:11\",\"type\":\"identity_audit\"}],\"remediation\":{\"desc\":\"Issue short-lived credentials with a finite expiration, preferably minutes or hours, and renew them through the identity provider.\"},\"unmapped\":{\"scanner\":\"identity_audit\",\"line\":11,\"evidence\":\"\",\"cwe\":[\"CWE-613\",\"CWE-324\"],\"owasp_agentic\":[\"ASI03\"],\"owasp_mcp\":[]}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_NHI003_LongLivedToken",
+    "expected": true,
+    "body": "{\"@timestamp\":\"2027-01-01T20:18:41.321386Z\",\"ecs\":{\"version\":\"8.11.0\"},\"event\":{\"kind\":\"alert\",\"category\":[\"configuration\"],\"type\":[\"info\"],\"module\":\"remmap\",\"action\":\"remmap.scan\",\"severity\":3},\"rule\":{\"id\":\"NHI003\",\"name\":\"Non-Expiring or Long-Lived Agent Token\",\"category\":\"identity_audit\",\"reference\":\"https://remmap.com/tools#rule-nhi003\"},\"file\":{\"path\":\"identity_audit/application.py\",\"line\":11},\"message\":\"The agent application issues a token with expiration disabled or a lifetime longer than 90 days.\",\"labels\":{\"remmap_scanner\":\"identity_audit\"},\"remmap\":{\"version\":\"0.28.4\",\"scanner\":\"identity_audit\",\"severity\":\"medium\",\"evidence\":\"\",\"remediation\":\"Issue short-lived credentials with a finite expiration, preferably minutes or hours, and renew them through the identity provider.\",\"fingerprint\":\"5da6fdb5116dda51\",\"cwe\":[\"CWE-613\",\"CWE-324\"],\"owasp_agentic\":[\"ASI03\"],\"owasp_mcp\":[],\"mitre_atlas\":[]}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_NHI003_LongLivedToken",
+    "expected": true,
+    "body": "{\"timestamp\":\"2027-01-01T20:20:21Z\",\"sourcetype\":\"remmap:sarif\",\"scanner_vendor\":\"RemMap\",\"scanner_tool\":\"RemMap\",\"scanner_version\":\"0.28.4\",\"rule_id\":\"NHI003\",\"rule_name\":\"NHI003\",\"severity\":\"medium\",\"sarif_level\":\"warning\",\"file_path\":\"identity_audit/application.py\",\"line\":11,\"message\":\"Non-Expiring or Long-Lived Agent Token: The agent application issues a token with expiration disabled or a lifetime longer than 90 days.\"}",
+    "response": null
+  },
+  {
+    "notice": "Agent_NHI003_LongLivedToken",
+    "expected": true,
+    "body": "{\"@timestamp\":\"2027-01-01T20:20:21Z\",\"event\":{\"kind\":\"alert\",\"category\":[\"vulnerability\"],\"type\":[\"info\"],\"module\":\"remmap_ai_security\",\"dataset\":\"remmap_ai_security.sarif_findings\",\"severity\":50},\"rule\":{\"id\":\"NHI003\",\"name\":\"NHI003\",\"ruleset\":\"RemMap\",\"category\":\"ai-security\"},\"vulnerability\":{\"severity\":\"medium\",\"description\":\"Non-Expiring or Long-Lived Agent Token: The agent application issues a token with expiration disabled or a lifetime longer than 90 days.\",\"scanner\":{\"vendor\":\"RemMap\"}},\"file\":{\"path\":\"identity_audit/application.py\"},\"remmap\":{\"sarif\":{\"line\":11,\"tool_version\":\"0.28.4\"}}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_NHI003_LongLivedToken",
+    "expected": true,
+    "body": "{}",
+    "response": "{\"rule_id\":\"NHI003\",\"scanner\":\"identity_audit\",\"title\":\"Non-Expiring or Long-Lived Agent Token\",\"message\":\"The agent application issues a token with expiration disabled or a lifetime longer than 90 days.\",\"severity\":\"medium\",\"target\":\"identity_audit/application.py\",\"line\":11,\"evidence\":\"\",\"remediation\":\"Issue short-lived credentials with a finite expiration, preferably minutes or hours, and renew them through the identity provider.\",\"cwe\":[\"CWE-613\",\"CWE-324\"],\"owasp_agentic\":[\"ASI03\"],\"owasp_mcp\":[],\"mitre_atlas\":[],\"eu_ai_act\":[],\"help_uri\":\"https://remmap.com/tools#rule-nhi003\",\"metadata\":{}}"
+  },
+  {
+    "notice": "Agent_NHI003_LongLivedToken",
+    "expected": false,
+    "body": "{\"rule_id\":\"MCP029\",\"scanner\":\"mcp\",\"title\":\"HTTP MCP Server Bound to All Network Interfaces Without Auth or Host/Origin Validation\",\"message\":\"An HTTP, SSE, or Streamable HTTP MCP server listens on every network interface (0.0.0.0, ::, an empty host, or a default of all interfaces) and either requires no authentication or does not validate Host/Origin headers, exposing agent tools to the network and to DNS rebinding.\",\"severity\":\"high\",\"target\":\"agent.py\",\"line\":1,\"evidence\":\"\",\"remediation\":\"\",\"cwe\":[\"CWE-1327\",\"CWE-306\"],\"owasp_agentic\":[\"ASI02\",\"ASI04\"],\"owasp_mcp\":[\"MCP07\"],\"mitre_atlas\":[],\"eu_ai_act\":[\"Art. 14\",\"Art. 15\"],\"help_uri\":\"https://remmap.com/tools#rule-mcp029\",\"metadata\":{}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_NHI003_LongLivedToken",
+    "expected": false,
+    "body": "{\"rule_id\":\"NHI003\",\"scanner\":\"identity_audit\",\"title\":\"Non-Expiring or Long-Lived Agent Token\",\"message\":\"The agent application issues a token with expiration disabled or a lifetime longer than 90 days.\",\"severity\":\"medium\",\"target\":\"identity_audit/application.py\",\"line\":11,\"evidence\":\"\",\"remediation\":\"Issue short-lived credentials with a finite expiration, preferably minutes or hours, and renew them through the identity provider.\",\"cwe\":[\"CWE-613\",\"CWE-324\"],\"owasp_agentic\":[\"ASI03\"],\"owasp_mcp\":[],\"mitre_atlas\":[],\"eu_ai_act\":[],\"help_uri\":\"https://remmap.com/tools#rule-nhi003\",\"metadata\":{\"baselined\":true}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_NHI003_LongLivedToken",
+    "expected": false,
+    "body": "{\"rule\":{\"id\":\"NHI003\"},\"event\":{\"module\":\"other\"}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_NHI004_IdentityWithoutSignature",
+    "expected": true,
+    "body": "{\"rule_id\":\"NHI004\",\"scanner\":\"identity_audit\",\"title\":\"Claimed Agent Identity Has No Verifiable Signature\",\"message\":\"The agent or MCP server claims a signed or verified identity but provides no usable identity signature or verification control.\",\"severity\":\"high\",\"target\":\"identity_audit/agents.json\",\"line\":27,\"evidence\":\"\",\"remediation\":\"Provide a cryptographic signature and verify it against a trusted key before trusting the declared agent or server identity.\",\"cwe\":[\"CWE-347\",\"CWE-290\"],\"owasp_agentic\":[\"ASI03\"],\"owasp_mcp\":[],\"mitre_atlas\":[],\"eu_ai_act\":[],\"help_uri\":\"https://remmap.com/tools#rule-nhi004\",\"metadata\":{}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_NHI004_IdentityWithoutSignature",
+    "expected": true,
+    "body": "{\"class_uid\":2001,\"class_name\":\"Security Finding\",\"category_uid\":2,\"category_name\":\"Findings\",\"activity_id\":1,\"activity_name\":\"Create\",\"type_uid\":200101,\"type_name\":\"Security Finding: Create\",\"severity_id\":4,\"severity\":\"High\",\"status_id\":1,\"status\":\"New\",\"time\":1798834720712,\"time_dt\":\"2027-01-01T20:18:40.712Z\",\"metadata\":{\"version\":\"1.3.0\",\"uid\":\"386dc75cde80c2ee613e2bcb0aa690e2\",\"product\":{\"name\":\"RemMap\",\"vendor_name\":\"RemMap\",\"version\":\"0.28.4\",\"uid\":\"remmap\"}},\"analytic\":{\"name\":\"NHI004\",\"uid\":\"NHI004\",\"type_id\":1,\"type\":\"Rule\",\"category\":\"identity_audit\"},\"finding\":{\"uid\":\"386dc75cde80c2ee613e2bcb0aa690e2\",\"title\":\"Claimed Agent Identity Has No Verifiable Signature\",\"desc\":\"The agent or MCP server claims a signed or verified identity but provides no usable identity signature or verification control.\",\"src_url\":\"https://remmap.com/tools#rule-nhi004\",\"types\":[\"OWASP Agentic Top 10: ASI03\",\"CWE-347\",\"CWE-290\"]},\"resources\":[{\"name\":\"identity_audit/agents.json\",\"uid\":\"identity_audit/agents.json:27\",\"type\":\"identity_audit\"}],\"remediation\":{\"desc\":\"Provide a cryptographic signature and verify it against a trusted key before trusting the declared agent or server identity.\"},\"unmapped\":{\"scanner\":\"identity_audit\",\"line\":27,\"evidence\":\"\",\"cwe\":[\"CWE-347\",\"CWE-290\"],\"owasp_agentic\":[\"ASI03\"],\"owasp_mcp\":[]}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_NHI004_IdentityWithoutSignature",
+    "expected": true,
+    "body": "{\"@timestamp\":\"2027-01-01T20:18:41.321386Z\",\"ecs\":{\"version\":\"8.11.0\"},\"event\":{\"kind\":\"alert\",\"category\":[\"configuration\"],\"type\":[\"info\"],\"module\":\"remmap\",\"action\":\"remmap.scan\",\"severity\":4},\"rule\":{\"id\":\"NHI004\",\"name\":\"Claimed Agent Identity Has No Verifiable Signature\",\"category\":\"identity_audit\",\"reference\":\"https://remmap.com/tools#rule-nhi004\"},\"file\":{\"path\":\"identity_audit/agents.json\",\"line\":27},\"message\":\"The agent or MCP server claims a signed or verified identity but provides no usable identity signature or verification control.\",\"labels\":{\"remmap_scanner\":\"identity_audit\"},\"remmap\":{\"version\":\"0.28.4\",\"scanner\":\"identity_audit\",\"severity\":\"high\",\"evidence\":\"\",\"remediation\":\"Provide a cryptographic signature and verify it against a trusted key before trusting the declared agent or server identity.\",\"fingerprint\":\"3d80deb211bb5f10\",\"cwe\":[\"CWE-347\",\"CWE-290\"],\"owasp_agentic\":[\"ASI03\"],\"owasp_mcp\":[],\"mitre_atlas\":[]}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_NHI004_IdentityWithoutSignature",
+    "expected": true,
+    "body": "{\"timestamp\":\"2027-01-01T20:20:21Z\",\"sourcetype\":\"remmap:sarif\",\"scanner_vendor\":\"RemMap\",\"scanner_tool\":\"RemMap\",\"scanner_version\":\"0.28.4\",\"rule_id\":\"NHI004\",\"rule_name\":\"NHI004\",\"severity\":\"high\",\"sarif_level\":\"error\",\"file_path\":\"identity_audit/agents.json\",\"line\":27,\"message\":\"Claimed Agent Identity Has No Verifiable Signature: The agent or MCP server claims a signed or verified identity but provides no usable identity signature or verification control.\"}",
+    "response": null
+  },
+  {
+    "notice": "Agent_NHI004_IdentityWithoutSignature",
+    "expected": true,
+    "body": "{\"@timestamp\":\"2027-01-01T20:20:21Z\",\"event\":{\"kind\":\"alert\",\"category\":[\"vulnerability\"],\"type\":[\"info\"],\"module\":\"remmap_ai_security\",\"dataset\":\"remmap_ai_security.sarif_findings\",\"severity\":80},\"rule\":{\"id\":\"NHI004\",\"name\":\"NHI004\",\"ruleset\":\"RemMap\",\"category\":\"ai-security\"},\"vulnerability\":{\"severity\":\"high\",\"description\":\"Claimed Agent Identity Has No Verifiable Signature: The agent or MCP server claims a signed or verified identity but provides no usable identity signature or verification control.\",\"scanner\":{\"vendor\":\"RemMap\"}},\"file\":{\"path\":\"identity_audit/agents.json\"},\"remmap\":{\"sarif\":{\"line\":27,\"tool_version\":\"0.28.4\"}}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_NHI004_IdentityWithoutSignature",
+    "expected": true,
+    "body": "{}",
+    "response": "{\"rule_id\":\"NHI004\",\"scanner\":\"identity_audit\",\"title\":\"Claimed Agent Identity Has No Verifiable Signature\",\"message\":\"The agent or MCP server claims a signed or verified identity but provides no usable identity signature or verification control.\",\"severity\":\"high\",\"target\":\"identity_audit/agents.json\",\"line\":27,\"evidence\":\"\",\"remediation\":\"Provide a cryptographic signature and verify it against a trusted key before trusting the declared agent or server identity.\",\"cwe\":[\"CWE-347\",\"CWE-290\"],\"owasp_agentic\":[\"ASI03\"],\"owasp_mcp\":[],\"mitre_atlas\":[],\"eu_ai_act\":[],\"help_uri\":\"https://remmap.com/tools#rule-nhi004\",\"metadata\":{}}"
+  },
+  {
+    "notice": "Agent_NHI004_IdentityWithoutSignature",
+    "expected": false,
+    "body": "{\"rule_id\":\"MCP029\",\"scanner\":\"mcp\",\"title\":\"HTTP MCP Server Bound to All Network Interfaces Without Auth or Host/Origin Validation\",\"message\":\"An HTTP, SSE, or Streamable HTTP MCP server listens on every network interface (0.0.0.0, ::, an empty host, or a default of all interfaces) and either requires no authentication or does not validate Host/Origin headers, exposing agent tools to the network and to DNS rebinding.\",\"severity\":\"high\",\"target\":\"agent.py\",\"line\":1,\"evidence\":\"\",\"remediation\":\"\",\"cwe\":[\"CWE-1327\",\"CWE-306\"],\"owasp_agentic\":[\"ASI02\",\"ASI04\"],\"owasp_mcp\":[\"MCP07\"],\"mitre_atlas\":[],\"eu_ai_act\":[\"Art. 14\",\"Art. 15\"],\"help_uri\":\"https://remmap.com/tools#rule-mcp029\",\"metadata\":{}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_NHI004_IdentityWithoutSignature",
+    "expected": false,
+    "body": "{\"rule_id\":\"NHI004\",\"scanner\":\"identity_audit\",\"title\":\"Claimed Agent Identity Has No Verifiable Signature\",\"message\":\"The agent or MCP server claims a signed or verified identity but provides no usable identity signature or verification control.\",\"severity\":\"high\",\"target\":\"identity_audit/agents.json\",\"line\":27,\"evidence\":\"\",\"remediation\":\"Provide a cryptographic signature and verify it against a trusted key before trusting the declared agent or server identity.\",\"cwe\":[\"CWE-347\",\"CWE-290\"],\"owasp_agentic\":[\"ASI03\"],\"owasp_mcp\":[],\"mitre_atlas\":[],\"eu_ai_act\":[],\"help_uri\":\"https://remmap.com/tools#rule-nhi004\",\"metadata\":{\"baselined\":true}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_NHI004_IdentityWithoutSignature",
+    "expected": false,
+    "body": "{\"rule\":{\"id\":\"NHI004\"},\"event\":{\"module\":\"other\"}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_NHI005_SubagentInheritsParentCredentials",
+    "expected": true,
+    "body": "{\"rule_id\":\"NHI005\",\"scanner\":\"identity_audit\",\"title\":\"Subagent Inherits Full Parent Credentials\",\"message\":\"A subagent is configured to inherit the parent's complete credential set without a credential allowlist.\",\"severity\":\"high\",\"target\":\"identity_audit/agents.json\",\"line\":18,\"evidence\":\"\",\"remediation\":\"Give the subagent its own scoped credentials, or pass only an explicit allowlist of the credentials it requires.\",\"cwe\":[\"CWE-250\",\"CWE-269\"],\"owasp_agentic\":[\"ASI03\"],\"owasp_mcp\":[],\"mitre_atlas\":[],\"eu_ai_act\":[],\"help_uri\":\"https://remmap.com/tools#rule-nhi005\",\"metadata\":{}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_NHI005_SubagentInheritsParentCredentials",
+    "expected": true,
+    "body": "{\"class_uid\":2001,\"class_name\":\"Security Finding\",\"category_uid\":2,\"category_name\":\"Findings\",\"activity_id\":1,\"activity_name\":\"Create\",\"type_uid\":200101,\"type_name\":\"Security Finding: Create\",\"severity_id\":4,\"severity\":\"High\",\"status_id\":1,\"status\":\"New\",\"time\":1798834720712,\"time_dt\":\"2027-01-01T20:18:40.712Z\",\"metadata\":{\"version\":\"1.3.0\",\"uid\":\"0dd895c231e845835fd2d9a7fe4db084\",\"product\":{\"name\":\"RemMap\",\"vendor_name\":\"RemMap\",\"version\":\"0.28.4\",\"uid\":\"remmap\"}},\"analytic\":{\"name\":\"NHI005\",\"uid\":\"NHI005\",\"type_id\":1,\"type\":\"Rule\",\"category\":\"identity_audit\"},\"finding\":{\"uid\":\"0dd895c231e845835fd2d9a7fe4db084\",\"title\":\"Subagent Inherits Full Parent Credentials\",\"desc\":\"A subagent is configured to inherit the parent's complete credential set without a credential allowlist.\",\"src_url\":\"https://remmap.com/tools#rule-nhi005\",\"types\":[\"OWASP Agentic Top 10: ASI03\",\"CWE-250\",\"CWE-269\"]},\"resources\":[{\"name\":\"identity_audit/agents.json\",\"uid\":\"identity_audit/agents.json:18\",\"type\":\"identity_audit\"}],\"remediation\":{\"desc\":\"Give the subagent its own scoped credentials, or pass only an explicit allowlist of the credentials it requires.\"},\"unmapped\":{\"scanner\":\"identity_audit\",\"line\":18,\"evidence\":\"\",\"cwe\":[\"CWE-250\",\"CWE-269\"],\"owasp_agentic\":[\"ASI03\"],\"owasp_mcp\":[]}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_NHI005_SubagentInheritsParentCredentials",
+    "expected": true,
+    "body": "{\"@timestamp\":\"2027-01-01T20:18:41.321386Z\",\"ecs\":{\"version\":\"8.11.0\"},\"event\":{\"kind\":\"alert\",\"category\":[\"configuration\"],\"type\":[\"info\"],\"module\":\"remmap\",\"action\":\"remmap.scan\",\"severity\":4},\"rule\":{\"id\":\"NHI005\",\"name\":\"Subagent Inherits Full Parent Credentials\",\"category\":\"identity_audit\",\"reference\":\"https://remmap.com/tools#rule-nhi005\"},\"file\":{\"path\":\"identity_audit/agents.json\",\"line\":18},\"message\":\"A subagent is configured to inherit the parent's complete credential set without a credential allowlist.\",\"labels\":{\"remmap_scanner\":\"identity_audit\"},\"remmap\":{\"version\":\"0.28.4\",\"scanner\":\"identity_audit\",\"severity\":\"high\",\"evidence\":\"\",\"remediation\":\"Give the subagent its own scoped credentials, or pass only an explicit allowlist of the credentials it requires.\",\"fingerprint\":\"a2de3a56d8f6a219\",\"cwe\":[\"CWE-250\",\"CWE-269\"],\"owasp_agentic\":[\"ASI03\"],\"owasp_mcp\":[],\"mitre_atlas\":[]}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_NHI005_SubagentInheritsParentCredentials",
+    "expected": true,
+    "body": "{\"timestamp\":\"2027-01-01T20:20:21Z\",\"sourcetype\":\"remmap:sarif\",\"scanner_vendor\":\"RemMap\",\"scanner_tool\":\"RemMap\",\"scanner_version\":\"0.28.4\",\"rule_id\":\"NHI005\",\"rule_name\":\"NHI005\",\"severity\":\"high\",\"sarif_level\":\"error\",\"file_path\":\"identity_audit/agents.json\",\"line\":18,\"message\":\"Subagent Inherits Full Parent Credentials: A subagent is configured to inherit the parent's complete credential set without a credential allowlist.\"}",
+    "response": null
+  },
+  {
+    "notice": "Agent_NHI005_SubagentInheritsParentCredentials",
+    "expected": true,
+    "body": "{\"@timestamp\":\"2027-01-01T20:20:21Z\",\"event\":{\"kind\":\"alert\",\"category\":[\"vulnerability\"],\"type\":[\"info\"],\"module\":\"remmap_ai_security\",\"dataset\":\"remmap_ai_security.sarif_findings\",\"severity\":80},\"rule\":{\"id\":\"NHI005\",\"name\":\"NHI005\",\"ruleset\":\"RemMap\",\"category\":\"ai-security\"},\"vulnerability\":{\"severity\":\"high\",\"description\":\"Subagent Inherits Full Parent Credentials: A subagent is configured to inherit the parent's complete credential set without a credential allowlist.\",\"scanner\":{\"vendor\":\"RemMap\"}},\"file\":{\"path\":\"identity_audit/agents.json\"},\"remmap\":{\"sarif\":{\"line\":18,\"tool_version\":\"0.28.4\"}}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_NHI005_SubagentInheritsParentCredentials",
+    "expected": true,
+    "body": "{}",
+    "response": "{\"rule_id\":\"NHI005\",\"scanner\":\"identity_audit\",\"title\":\"Subagent Inherits Full Parent Credentials\",\"message\":\"A subagent is configured to inherit the parent's complete credential set without a credential allowlist.\",\"severity\":\"high\",\"target\":\"identity_audit/agents.json\",\"line\":18,\"evidence\":\"\",\"remediation\":\"Give the subagent its own scoped credentials, or pass only an explicit allowlist of the credentials it requires.\",\"cwe\":[\"CWE-250\",\"CWE-269\"],\"owasp_agentic\":[\"ASI03\"],\"owasp_mcp\":[],\"mitre_atlas\":[],\"eu_ai_act\":[],\"help_uri\":\"https://remmap.com/tools#rule-nhi005\",\"metadata\":{}}"
+  },
+  {
+    "notice": "Agent_NHI005_SubagentInheritsParentCredentials",
+    "expected": false,
+    "body": "{\"rule_id\":\"MCP029\",\"scanner\":\"mcp\",\"title\":\"HTTP MCP Server Bound to All Network Interfaces Without Auth or Host/Origin Validation\",\"message\":\"An HTTP, SSE, or Streamable HTTP MCP server listens on every network interface (0.0.0.0, ::, an empty host, or a default of all interfaces) and either requires no authentication or does not validate Host/Origin headers, exposing agent tools to the network and to DNS rebinding.\",\"severity\":\"high\",\"target\":\"agent.py\",\"line\":1,\"evidence\":\"\",\"remediation\":\"\",\"cwe\":[\"CWE-1327\",\"CWE-306\"],\"owasp_agentic\":[\"ASI02\",\"ASI04\"],\"owasp_mcp\":[\"MCP07\"],\"mitre_atlas\":[],\"eu_ai_act\":[\"Art. 14\",\"Art. 15\"],\"help_uri\":\"https://remmap.com/tools#rule-mcp029\",\"metadata\":{}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_NHI005_SubagentInheritsParentCredentials",
+    "expected": false,
+    "body": "{\"rule_id\":\"NHI005\",\"scanner\":\"identity_audit\",\"title\":\"Subagent Inherits Full Parent Credentials\",\"message\":\"A subagent is configured to inherit the parent's complete credential set without a credential allowlist.\",\"severity\":\"high\",\"target\":\"identity_audit/agents.json\",\"line\":18,\"evidence\":\"\",\"remediation\":\"Give the subagent its own scoped credentials, or pass only an explicit allowlist of the credentials it requires.\",\"cwe\":[\"CWE-250\",\"CWE-269\"],\"owasp_agentic\":[\"ASI03\"],\"owasp_mcp\":[],\"mitre_atlas\":[],\"eu_ai_act\":[],\"help_uri\":\"https://remmap.com/tools#rule-nhi005\",\"metadata\":{\"baselined\":true}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_NHI005_SubagentInheritsParentCredentials",
+    "expected": false,
+    "body": "{\"rule\":{\"id\":\"NHI005\"},\"event\":{\"module\":\"other\"}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_PAY001_PaymentNoSpendingLimit",
+    "expected": true,
+    "body": "{\"rule_id\":\"PAY001\",\"scanner\":\"agent_payments\",\"title\":\"Agent Payment Flow Has No Spending Limit\",\"message\":\"Agent payment flow has no effective spending limit or per-call maximum.\",\"severity\":\"medium\",\"target\":\"agent_payments/.mcp.json\",\"line\":3,\"evidence\":\"\",\"remediation\":\"Set a finite per-call maximum and a cumulative spending budget before enabling paid tool calls.\",\"cwe\":[\"CWE-770\"],\"owasp_agentic\":[\"ASI02\",\"ASI03\"],\"owasp_mcp\":[],\"mitre_atlas\":[],\"eu_ai_act\":[],\"help_uri\":\"https://remmap.com/tools#rule-pay001\",\"metadata\":{}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_PAY001_PaymentNoSpendingLimit",
+    "expected": true,
+    "body": "{\"class_uid\":2001,\"class_name\":\"Security Finding\",\"category_uid\":2,\"category_name\":\"Findings\",\"activity_id\":1,\"activity_name\":\"Create\",\"type_uid\":200101,\"type_name\":\"Security Finding: Create\",\"severity_id\":3,\"severity\":\"Medium\",\"status_id\":1,\"status\":\"New\",\"time\":1798834720712,\"time_dt\":\"2027-01-01T20:18:40.712Z\",\"metadata\":{\"version\":\"1.3.0\",\"uid\":\"01e5f6f738b990ae971db730e4366a74\",\"product\":{\"name\":\"RemMap\",\"vendor_name\":\"RemMap\",\"version\":\"0.28.4\",\"uid\":\"remmap\"}},\"analytic\":{\"name\":\"PAY001\",\"uid\":\"PAY001\",\"type_id\":1,\"type\":\"Rule\",\"category\":\"agent_payments\"},\"finding\":{\"uid\":\"01e5f6f738b990ae971db730e4366a74\",\"title\":\"Agent Payment Flow Has No Spending Limit\",\"desc\":\"Agent payment flow has no effective spending limit or per-call maximum.\",\"src_url\":\"https://remmap.com/tools#rule-pay001\",\"types\":[\"OWASP Agentic Top 10: ASI02\",\"OWASP Agentic Top 10: ASI03\",\"CWE-770\"]},\"resources\":[{\"name\":\"agent_payments/.mcp.json\",\"uid\":\"agent_payments/.mcp.json:3\",\"type\":\"agent_payments\"}],\"remediation\":{\"desc\":\"Set a finite per-call maximum and a cumulative spending budget before enabling paid tool calls.\"},\"unmapped\":{\"scanner\":\"agent_payments\",\"line\":3,\"evidence\":\"\",\"cwe\":[\"CWE-770\"],\"owasp_agentic\":[\"ASI02\",\"ASI03\"],\"owasp_mcp\":[]}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_PAY001_PaymentNoSpendingLimit",
+    "expected": true,
+    "body": "{\"@timestamp\":\"2027-01-01T20:18:41.321386Z\",\"ecs\":{\"version\":\"8.11.0\"},\"event\":{\"kind\":\"alert\",\"category\":[\"configuration\"],\"type\":[\"info\"],\"module\":\"remmap\",\"action\":\"remmap.scan\",\"severity\":3},\"rule\":{\"id\":\"PAY001\",\"name\":\"Agent Payment Flow Has No Spending Limit\",\"category\":\"agent_payments\",\"reference\":\"https://remmap.com/tools#rule-pay001\"},\"file\":{\"path\":\"agent_payments/.mcp.json\",\"line\":3},\"message\":\"Agent payment flow has no effective spending limit or per-call maximum.\",\"labels\":{\"remmap_scanner\":\"agent_payments\"},\"remmap\":{\"version\":\"0.28.4\",\"scanner\":\"agent_payments\",\"severity\":\"medium\",\"evidence\":\"\",\"remediation\":\"Set a finite per-call maximum and a cumulative spending budget before enabling paid tool calls.\",\"fingerprint\":\"6ccc02f6fe51071d\",\"cwe\":[\"CWE-770\"],\"owasp_agentic\":[\"ASI02\",\"ASI03\"],\"owasp_mcp\":[],\"mitre_atlas\":[]}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_PAY001_PaymentNoSpendingLimit",
+    "expected": true,
+    "body": "{\"timestamp\":\"2027-01-01T20:20:21Z\",\"sourcetype\":\"remmap:sarif\",\"scanner_vendor\":\"RemMap\",\"scanner_tool\":\"RemMap\",\"scanner_version\":\"0.28.4\",\"rule_id\":\"PAY001\",\"rule_name\":\"PAY001\",\"severity\":\"medium\",\"sarif_level\":\"warning\",\"file_path\":\"agent_payments/.mcp.json\",\"line\":3,\"message\":\"Agent Payment Flow Has No Spending Limit: Agent payment flow has no effective spending limit or per-call maximum.\"}",
+    "response": null
+  },
+  {
+    "notice": "Agent_PAY001_PaymentNoSpendingLimit",
+    "expected": true,
+    "body": "{\"@timestamp\":\"2027-01-01T20:20:21Z\",\"event\":{\"kind\":\"alert\",\"category\":[\"vulnerability\"],\"type\":[\"info\"],\"module\":\"remmap_ai_security\",\"dataset\":\"remmap_ai_security.sarif_findings\",\"severity\":50},\"rule\":{\"id\":\"PAY001\",\"name\":\"PAY001\",\"ruleset\":\"RemMap\",\"category\":\"ai-security\"},\"vulnerability\":{\"severity\":\"medium\",\"description\":\"Agent Payment Flow Has No Spending Limit: Agent payment flow has no effective spending limit or per-call maximum.\",\"scanner\":{\"vendor\":\"RemMap\"}},\"file\":{\"path\":\"agent_payments/.mcp.json\"},\"remmap\":{\"sarif\":{\"line\":3,\"tool_version\":\"0.28.4\"}}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_PAY001_PaymentNoSpendingLimit",
+    "expected": true,
+    "body": "{}",
+    "response": "{\"rule_id\":\"PAY001\",\"scanner\":\"agent_payments\",\"title\":\"Agent Payment Flow Has No Spending Limit\",\"message\":\"Agent payment flow has no effective spending limit or per-call maximum.\",\"severity\":\"medium\",\"target\":\"agent_payments/.mcp.json\",\"line\":3,\"evidence\":\"\",\"remediation\":\"Set a finite per-call maximum and a cumulative spending budget before enabling paid tool calls.\",\"cwe\":[\"CWE-770\"],\"owasp_agentic\":[\"ASI02\",\"ASI03\"],\"owasp_mcp\":[],\"mitre_atlas\":[],\"eu_ai_act\":[],\"help_uri\":\"https://remmap.com/tools#rule-pay001\",\"metadata\":{}}"
+  },
+  {
+    "notice": "Agent_PAY001_PaymentNoSpendingLimit",
+    "expected": false,
+    "body": "{\"rule_id\":\"MCP029\",\"scanner\":\"mcp\",\"title\":\"HTTP MCP Server Bound to All Network Interfaces Without Auth or Host/Origin Validation\",\"message\":\"An HTTP, SSE, or Streamable HTTP MCP server listens on every network interface (0.0.0.0, ::, an empty host, or a default of all interfaces) and either requires no authentication or does not validate Host/Origin headers, exposing agent tools to the network and to DNS rebinding.\",\"severity\":\"high\",\"target\":\"agent.py\",\"line\":1,\"evidence\":\"\",\"remediation\":\"\",\"cwe\":[\"CWE-1327\",\"CWE-306\"],\"owasp_agentic\":[\"ASI02\",\"ASI04\"],\"owasp_mcp\":[\"MCP07\"],\"mitre_atlas\":[],\"eu_ai_act\":[\"Art. 14\",\"Art. 15\"],\"help_uri\":\"https://remmap.com/tools#rule-mcp029\",\"metadata\":{}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_PAY001_PaymentNoSpendingLimit",
+    "expected": false,
+    "body": "{\"rule_id\":\"PAY001\",\"scanner\":\"agent_payments\",\"title\":\"Agent Payment Flow Has No Spending Limit\",\"message\":\"Agent payment flow has no effective spending limit or per-call maximum.\",\"severity\":\"medium\",\"target\":\"agent_payments/.mcp.json\",\"line\":3,\"evidence\":\"\",\"remediation\":\"Set a finite per-call maximum and a cumulative spending budget before enabling paid tool calls.\",\"cwe\":[\"CWE-770\"],\"owasp_agentic\":[\"ASI02\",\"ASI03\"],\"owasp_mcp\":[],\"mitre_atlas\":[],\"eu_ai_act\":[],\"help_uri\":\"https://remmap.com/tools#rule-pay001\",\"metadata\":{\"baselined\":true}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_PAY001_PaymentNoSpendingLimit",
+    "expected": false,
+    "body": "{\"rule\":{\"id\":\"PAY001\"},\"event\":{\"module\":\"other\"}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_PAY002_PaymentApprovalBypass",
+    "expected": true,
+    "body": "{\"rule_id\":\"PAY002\",\"scanner\":\"agent_payments\",\"title\":\"Agent Payments Bypass Human Approval\",\"message\":\"Agent payments are configured to bypass human approval.\",\"severity\":\"high\",\"target\":\"agent_payments/.mcp.json\",\"line\":9,\"evidence\":\"\",\"remediation\":\"Require explicit human approval before making payments, or enforce a reviewed approval policy outside the model context.\",\"cwe\":[\"CWE-863\"],\"owasp_agentic\":[\"ASI02\",\"ASI03\"],\"owasp_mcp\":[],\"mitre_atlas\":[],\"eu_ai_act\":[],\"help_uri\":\"https://remmap.com/tools#rule-pay002\",\"metadata\":{}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_PAY002_PaymentApprovalBypass",
+    "expected": true,
+    "body": "{\"class_uid\":2001,\"class_name\":\"Security Finding\",\"category_uid\":2,\"category_name\":\"Findings\",\"activity_id\":1,\"activity_name\":\"Create\",\"type_uid\":200101,\"type_name\":\"Security Finding: Create\",\"severity_id\":4,\"severity\":\"High\",\"status_id\":1,\"status\":\"New\",\"time\":1798834720712,\"time_dt\":\"2027-01-01T20:18:40.712Z\",\"metadata\":{\"version\":\"1.3.0\",\"uid\":\"6c7dd650a263d727abef7aa676daabe6\",\"product\":{\"name\":\"RemMap\",\"vendor_name\":\"RemMap\",\"version\":\"0.28.4\",\"uid\":\"remmap\"}},\"analytic\":{\"name\":\"PAY002\",\"uid\":\"PAY002\",\"type_id\":1,\"type\":\"Rule\",\"category\":\"agent_payments\"},\"finding\":{\"uid\":\"6c7dd650a263d727abef7aa676daabe6\",\"title\":\"Agent Payments Bypass Human Approval\",\"desc\":\"Agent payments are configured to bypass human approval.\",\"src_url\":\"https://remmap.com/tools#rule-pay002\",\"types\":[\"OWASP Agentic Top 10: ASI02\",\"OWASP Agentic Top 10: ASI03\",\"CWE-863\"]},\"resources\":[{\"name\":\"agent_payments/.mcp.json\",\"uid\":\"agent_payments/.mcp.json:9\",\"type\":\"agent_payments\"}],\"remediation\":{\"desc\":\"Require explicit human approval before making payments, or enforce a reviewed approval policy outside the model context.\"},\"unmapped\":{\"scanner\":\"agent_payments\",\"line\":9,\"evidence\":\"\",\"cwe\":[\"CWE-863\"],\"owasp_agentic\":[\"ASI02\",\"ASI03\"],\"owasp_mcp\":[]}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_PAY002_PaymentApprovalBypass",
+    "expected": true,
+    "body": "{\"@timestamp\":\"2027-01-01T20:18:41.321386Z\",\"ecs\":{\"version\":\"8.11.0\"},\"event\":{\"kind\":\"alert\",\"category\":[\"configuration\"],\"type\":[\"info\"],\"module\":\"remmap\",\"action\":\"remmap.scan\",\"severity\":4},\"rule\":{\"id\":\"PAY002\",\"name\":\"Agent Payments Bypass Human Approval\",\"category\":\"agent_payments\",\"reference\":\"https://remmap.com/tools#rule-pay002\"},\"file\":{\"path\":\"agent_payments/.mcp.json\",\"line\":9},\"message\":\"Agent payments are configured to bypass human approval.\",\"labels\":{\"remmap_scanner\":\"agent_payments\"},\"remmap\":{\"version\":\"0.28.4\",\"scanner\":\"agent_payments\",\"severity\":\"high\",\"evidence\":\"\",\"remediation\":\"Require explicit human approval before making payments, or enforce a reviewed approval policy outside the model context.\",\"fingerprint\":\"afa0afe03ba64d0e\",\"cwe\":[\"CWE-863\"],\"owasp_agentic\":[\"ASI02\",\"ASI03\"],\"owasp_mcp\":[],\"mitre_atlas\":[]}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_PAY002_PaymentApprovalBypass",
+    "expected": true,
+    "body": "{\"timestamp\":\"2027-01-01T20:20:21Z\",\"sourcetype\":\"remmap:sarif\",\"scanner_vendor\":\"RemMap\",\"scanner_tool\":\"RemMap\",\"scanner_version\":\"0.28.4\",\"rule_id\":\"PAY002\",\"rule_name\":\"PAY002\",\"severity\":\"high\",\"sarif_level\":\"error\",\"file_path\":\"agent_payments/.mcp.json\",\"line\":9,\"message\":\"Agent Payments Bypass Human Approval: Agent payments are configured to bypass human approval.\"}",
+    "response": null
+  },
+  {
+    "notice": "Agent_PAY002_PaymentApprovalBypass",
+    "expected": true,
+    "body": "{\"@timestamp\":\"2027-01-01T20:20:21Z\",\"event\":{\"kind\":\"alert\",\"category\":[\"vulnerability\"],\"type\":[\"info\"],\"module\":\"remmap_ai_security\",\"dataset\":\"remmap_ai_security.sarif_findings\",\"severity\":80},\"rule\":{\"id\":\"PAY002\",\"name\":\"PAY002\",\"ruleset\":\"RemMap\",\"category\":\"ai-security\"},\"vulnerability\":{\"severity\":\"high\",\"description\":\"Agent Payments Bypass Human Approval: Agent payments are configured to bypass human approval.\",\"scanner\":{\"vendor\":\"RemMap\"}},\"file\":{\"path\":\"agent_payments/.mcp.json\"},\"remmap\":{\"sarif\":{\"line\":9,\"tool_version\":\"0.28.4\"}}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_PAY002_PaymentApprovalBypass",
+    "expected": true,
+    "body": "{}",
+    "response": "{\"rule_id\":\"PAY002\",\"scanner\":\"agent_payments\",\"title\":\"Agent Payments Bypass Human Approval\",\"message\":\"Agent payments are configured to bypass human approval.\",\"severity\":\"high\",\"target\":\"agent_payments/.mcp.json\",\"line\":9,\"evidence\":\"\",\"remediation\":\"Require explicit human approval before making payments, or enforce a reviewed approval policy outside the model context.\",\"cwe\":[\"CWE-863\"],\"owasp_agentic\":[\"ASI02\",\"ASI03\"],\"owasp_mcp\":[],\"mitre_atlas\":[],\"eu_ai_act\":[],\"help_uri\":\"https://remmap.com/tools#rule-pay002\",\"metadata\":{}}"
+  },
+  {
+    "notice": "Agent_PAY002_PaymentApprovalBypass",
+    "expected": false,
+    "body": "{\"rule_id\":\"MCP029\",\"scanner\":\"mcp\",\"title\":\"HTTP MCP Server Bound to All Network Interfaces Without Auth or Host/Origin Validation\",\"message\":\"An HTTP, SSE, or Streamable HTTP MCP server listens on every network interface (0.0.0.0, ::, an empty host, or a default of all interfaces) and either requires no authentication or does not validate Host/Origin headers, exposing agent tools to the network and to DNS rebinding.\",\"severity\":\"high\",\"target\":\"agent.py\",\"line\":1,\"evidence\":\"\",\"remediation\":\"\",\"cwe\":[\"CWE-1327\",\"CWE-306\"],\"owasp_agentic\":[\"ASI02\",\"ASI04\"],\"owasp_mcp\":[\"MCP07\"],\"mitre_atlas\":[],\"eu_ai_act\":[\"Art. 14\",\"Art. 15\"],\"help_uri\":\"https://remmap.com/tools#rule-mcp029\",\"metadata\":{}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_PAY002_PaymentApprovalBypass",
+    "expected": false,
+    "body": "{\"rule_id\":\"PAY002\",\"scanner\":\"agent_payments\",\"title\":\"Agent Payments Bypass Human Approval\",\"message\":\"Agent payments are configured to bypass human approval.\",\"severity\":\"high\",\"target\":\"agent_payments/.mcp.json\",\"line\":9,\"evidence\":\"\",\"remediation\":\"Require explicit human approval before making payments, or enforce a reviewed approval policy outside the model context.\",\"cwe\":[\"CWE-863\"],\"owasp_agentic\":[\"ASI02\",\"ASI03\"],\"owasp_mcp\":[],\"mitre_atlas\":[],\"eu_ai_act\":[],\"help_uri\":\"https://remmap.com/tools#rule-pay002\",\"metadata\":{\"baselined\":true}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_PAY002_PaymentApprovalBypass",
+    "expected": false,
+    "body": "{\"rule\":{\"id\":\"PAY002\"},\"event\":{\"module\":\"other\"}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_PAY003_PaymentSigningSecretExposure",
+    "expected": true,
+    "body": "{\"rule_id\":\"PAY003\",\"scanner\":\"agent_payments\",\"title\":\"Payment Signing Secret Exposed to Agent Context\",\"message\":\"A payment or wallet signing secret is exposed to the agent or tool context.\",\"severity\":\"high\",\"target\":\"agent_payments/client.py\",\"line\":6,\"evidence\":\"\",\"remediation\":\"Move signing to an isolated service that returns only approved signatures, remove the secret from agent context, and rotate any exposed key.\",\"cwe\":[\"CWE-522\"],\"owasp_agentic\":[\"ASI03\"],\"owasp_mcp\":[],\"mitre_atlas\":[],\"eu_ai_act\":[],\"help_uri\":\"https://remmap.com/tools#rule-pay003\",\"metadata\":{}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_PAY003_PaymentSigningSecretExposure",
+    "expected": true,
+    "body": "{\"class_uid\":2001,\"class_name\":\"Security Finding\",\"category_uid\":2,\"category_name\":\"Findings\",\"activity_id\":1,\"activity_name\":\"Create\",\"type_uid\":200101,\"type_name\":\"Security Finding: Create\",\"severity_id\":4,\"severity\":\"High\",\"status_id\":1,\"status\":\"New\",\"time\":1798834720712,\"time_dt\":\"2027-01-01T20:18:40.712Z\",\"metadata\":{\"version\":\"1.3.0\",\"uid\":\"9145313197887c5d151a23b457895ede\",\"product\":{\"name\":\"RemMap\",\"vendor_name\":\"RemMap\",\"version\":\"0.28.4\",\"uid\":\"remmap\"}},\"analytic\":{\"name\":\"PAY003\",\"uid\":\"PAY003\",\"type_id\":1,\"type\":\"Rule\",\"category\":\"agent_payments\"},\"finding\":{\"uid\":\"9145313197887c5d151a23b457895ede\",\"title\":\"Payment Signing Secret Exposed to Agent Context\",\"desc\":\"A payment or wallet signing secret is exposed to the agent or tool context.\",\"src_url\":\"https://remmap.com/tools#rule-pay003\",\"types\":[\"OWASP Agentic Top 10: ASI03\",\"CWE-522\"]},\"resources\":[{\"name\":\"agent_payments/client.py\",\"uid\":\"agent_payments/client.py:6\",\"type\":\"agent_payments\"}],\"remediation\":{\"desc\":\"Move signing to an isolated service that returns only approved signatures, remove the secret from agent context, and rotate any exposed key.\"},\"unmapped\":{\"scanner\":\"agent_payments\",\"line\":6,\"evidence\":\"\",\"cwe\":[\"CWE-522\"],\"owasp_agentic\":[\"ASI03\"],\"owasp_mcp\":[]}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_PAY003_PaymentSigningSecretExposure",
+    "expected": true,
+    "body": "{\"@timestamp\":\"2027-01-01T20:18:41.321386Z\",\"ecs\":{\"version\":\"8.11.0\"},\"event\":{\"kind\":\"alert\",\"category\":[\"configuration\"],\"type\":[\"info\"],\"module\":\"remmap\",\"action\":\"remmap.scan\",\"severity\":4},\"rule\":{\"id\":\"PAY003\",\"name\":\"Payment Signing Secret Exposed to Agent Context\",\"category\":\"agent_payments\",\"reference\":\"https://remmap.com/tools#rule-pay003\"},\"file\":{\"path\":\"agent_payments/client.py\",\"line\":6},\"message\":\"A payment or wallet signing secret is exposed to the agent or tool context.\",\"labels\":{\"remmap_scanner\":\"agent_payments\"},\"remmap\":{\"version\":\"0.28.4\",\"scanner\":\"agent_payments\",\"severity\":\"high\",\"evidence\":\"\",\"remediation\":\"Move signing to an isolated service that returns only approved signatures, remove the secret from agent context, and rotate any exposed key.\",\"fingerprint\":\"8af7bb7347027feb\",\"cwe\":[\"CWE-522\"],\"owasp_agentic\":[\"ASI03\"],\"owasp_mcp\":[],\"mitre_atlas\":[]}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_PAY003_PaymentSigningSecretExposure",
+    "expected": true,
+    "body": "{\"timestamp\":\"2027-01-01T20:20:21Z\",\"sourcetype\":\"remmap:sarif\",\"scanner_vendor\":\"RemMap\",\"scanner_tool\":\"RemMap\",\"scanner_version\":\"0.28.4\",\"rule_id\":\"PAY003\",\"rule_name\":\"PAY003\",\"severity\":\"high\",\"sarif_level\":\"error\",\"file_path\":\"agent_payments/client.py\",\"line\":6,\"message\":\"Payment Signing Secret Exposed to Agent Context: A payment or wallet signing secret is exposed to the agent or tool context.\"}",
+    "response": null
+  },
+  {
+    "notice": "Agent_PAY003_PaymentSigningSecretExposure",
+    "expected": true,
+    "body": "{\"@timestamp\":\"2027-01-01T20:20:21Z\",\"event\":{\"kind\":\"alert\",\"category\":[\"vulnerability\"],\"type\":[\"info\"],\"module\":\"remmap_ai_security\",\"dataset\":\"remmap_ai_security.sarif_findings\",\"severity\":80},\"rule\":{\"id\":\"PAY003\",\"name\":\"PAY003\",\"ruleset\":\"RemMap\",\"category\":\"ai-security\"},\"vulnerability\":{\"severity\":\"high\",\"description\":\"Payment Signing Secret Exposed to Agent Context: A payment or wallet signing secret is exposed to the agent or tool context.\",\"scanner\":{\"vendor\":\"RemMap\"}},\"file\":{\"path\":\"agent_payments/client.py\"},\"remmap\":{\"sarif\":{\"line\":6,\"tool_version\":\"0.28.4\"}}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_PAY003_PaymentSigningSecretExposure",
+    "expected": true,
+    "body": "{}",
+    "response": "{\"rule_id\":\"PAY003\",\"scanner\":\"agent_payments\",\"title\":\"Payment Signing Secret Exposed to Agent Context\",\"message\":\"A payment or wallet signing secret is exposed to the agent or tool context.\",\"severity\":\"high\",\"target\":\"agent_payments/client.py\",\"line\":6,\"evidence\":\"\",\"remediation\":\"Move signing to an isolated service that returns only approved signatures, remove the secret from agent context, and rotate any exposed key.\",\"cwe\":[\"CWE-522\"],\"owasp_agentic\":[\"ASI03\"],\"owasp_mcp\":[],\"mitre_atlas\":[],\"eu_ai_act\":[],\"help_uri\":\"https://remmap.com/tools#rule-pay003\",\"metadata\":{}}"
+  },
+  {
+    "notice": "Agent_PAY003_PaymentSigningSecretExposure",
+    "expected": false,
+    "body": "{\"rule_id\":\"MCP029\",\"scanner\":\"mcp\",\"title\":\"HTTP MCP Server Bound to All Network Interfaces Without Auth or Host/Origin Validation\",\"message\":\"An HTTP, SSE, or Streamable HTTP MCP server listens on every network interface (0.0.0.0, ::, an empty host, or a default of all interfaces) and either requires no authentication or does not validate Host/Origin headers, exposing agent tools to the network and to DNS rebinding.\",\"severity\":\"high\",\"target\":\"agent.py\",\"line\":1,\"evidence\":\"\",\"remediation\":\"\",\"cwe\":[\"CWE-1327\",\"CWE-306\"],\"owasp_agentic\":[\"ASI02\",\"ASI04\"],\"owasp_mcp\":[\"MCP07\"],\"mitre_atlas\":[],\"eu_ai_act\":[\"Art. 14\",\"Art. 15\"],\"help_uri\":\"https://remmap.com/tools#rule-mcp029\",\"metadata\":{}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_PAY003_PaymentSigningSecretExposure",
+    "expected": false,
+    "body": "{\"rule_id\":\"PAY003\",\"scanner\":\"agent_payments\",\"title\":\"Payment Signing Secret Exposed to Agent Context\",\"message\":\"A payment or wallet signing secret is exposed to the agent or tool context.\",\"severity\":\"high\",\"target\":\"agent_payments/client.py\",\"line\":6,\"evidence\":\"\",\"remediation\":\"Move signing to an isolated service that returns only approved signatures, remove the secret from agent context, and rotate any exposed key.\",\"cwe\":[\"CWE-522\"],\"owasp_agentic\":[\"ASI03\"],\"owasp_mcp\":[],\"mitre_atlas\":[],\"eu_ai_act\":[],\"help_uri\":\"https://remmap.com/tools#rule-pay003\",\"metadata\":{\"baselined\":true}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_PAY003_PaymentSigningSecretExposure",
+    "expected": false,
+    "body": "{\"rule\":{\"id\":\"PAY003\"},\"event\":{\"module\":\"other\"}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_PAY004_PaymentUnpinnedRecipient",
+    "expected": true,
+    "body": "{\"rule_id\":\"PAY004\",\"scanner\":\"agent_payments\",\"title\":\"Payment Recipient Is Not Pinned\",\"message\":\"Payment recipient comes from untrusted or unrestricted content without a recipient allowlist.\",\"severity\":\"high\",\"target\":\"agent_payments/client.py\",\"line\":6,\"evidence\":\"\",\"remediation\":\"Use a configured recipient or verify the recipient against a trusted allowlist before authorizing payment.\",\"cwe\":[\"CWE-20\"],\"owasp_agentic\":[\"ASI01\",\"ASI02\"],\"owasp_mcp\":[],\"mitre_atlas\":[],\"eu_ai_act\":[],\"help_uri\":\"https://remmap.com/tools#rule-pay004\",\"metadata\":{}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_PAY004_PaymentUnpinnedRecipient",
+    "expected": true,
+    "body": "{\"class_uid\":2001,\"class_name\":\"Security Finding\",\"category_uid\":2,\"category_name\":\"Findings\",\"activity_id\":1,\"activity_name\":\"Create\",\"type_uid\":200101,\"type_name\":\"Security Finding: Create\",\"severity_id\":4,\"severity\":\"High\",\"status_id\":1,\"status\":\"New\",\"time\":1798834720712,\"time_dt\":\"2027-01-01T20:18:40.712Z\",\"metadata\":{\"version\":\"1.3.0\",\"uid\":\"5fac91dbf0d5dff884360d94d827dacc\",\"product\":{\"name\":\"RemMap\",\"vendor_name\":\"RemMap\",\"version\":\"0.28.4\",\"uid\":\"remmap\"}},\"analytic\":{\"name\":\"PAY004\",\"uid\":\"PAY004\",\"type_id\":1,\"type\":\"Rule\",\"category\":\"agent_payments\"},\"finding\":{\"uid\":\"5fac91dbf0d5dff884360d94d827dacc\",\"title\":\"Payment Recipient Is Not Pinned\",\"desc\":\"Payment recipient comes from untrusted or unrestricted content without a recipient allowlist.\",\"src_url\":\"https://remmap.com/tools#rule-pay004\",\"types\":[\"OWASP Agentic Top 10: ASI01\",\"OWASP Agentic Top 10: ASI02\",\"CWE-20\"]},\"resources\":[{\"name\":\"agent_payments/client.py\",\"uid\":\"agent_payments/client.py:6\",\"type\":\"agent_payments\"}],\"remediation\":{\"desc\":\"Use a configured recipient or verify the recipient against a trusted allowlist before authorizing payment.\"},\"unmapped\":{\"scanner\":\"agent_payments\",\"line\":6,\"evidence\":\"\",\"cwe\":[\"CWE-20\"],\"owasp_agentic\":[\"ASI01\",\"ASI02\"],\"owasp_mcp\":[]}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_PAY004_PaymentUnpinnedRecipient",
+    "expected": true,
+    "body": "{\"@timestamp\":\"2027-01-01T20:18:41.321386Z\",\"ecs\":{\"version\":\"8.11.0\"},\"event\":{\"kind\":\"alert\",\"category\":[\"configuration\"],\"type\":[\"info\"],\"module\":\"remmap\",\"action\":\"remmap.scan\",\"severity\":4},\"rule\":{\"id\":\"PAY004\",\"name\":\"Payment Recipient Is Not Pinned\",\"category\":\"agent_payments\",\"reference\":\"https://remmap.com/tools#rule-pay004\"},\"file\":{\"path\":\"agent_payments/client.py\",\"line\":6},\"message\":\"Payment recipient comes from untrusted or unrestricted content without a recipient allowlist.\",\"labels\":{\"remmap_scanner\":\"agent_payments\"},\"remmap\":{\"version\":\"0.28.4\",\"scanner\":\"agent_payments\",\"severity\":\"high\",\"evidence\":\"\",\"remediation\":\"Use a configured recipient or verify the recipient against a trusted allowlist before authorizing payment.\",\"fingerprint\":\"457cd416539f0c29\",\"cwe\":[\"CWE-20\"],\"owasp_agentic\":[\"ASI01\",\"ASI02\"],\"owasp_mcp\":[],\"mitre_atlas\":[]}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_PAY004_PaymentUnpinnedRecipient",
+    "expected": true,
+    "body": "{\"timestamp\":\"2027-01-01T20:20:21Z\",\"sourcetype\":\"remmap:sarif\",\"scanner_vendor\":\"RemMap\",\"scanner_tool\":\"RemMap\",\"scanner_version\":\"0.28.4\",\"rule_id\":\"PAY004\",\"rule_name\":\"PAY004\",\"severity\":\"high\",\"sarif_level\":\"error\",\"file_path\":\"agent_payments/client.py\",\"line\":6,\"message\":\"Payment Recipient Is Not Pinned: Payment recipient comes from untrusted or unrestricted content without a recipient allowlist.\"}",
+    "response": null
+  },
+  {
+    "notice": "Agent_PAY004_PaymentUnpinnedRecipient",
+    "expected": true,
+    "body": "{\"@timestamp\":\"2027-01-01T20:20:21Z\",\"event\":{\"kind\":\"alert\",\"category\":[\"vulnerability\"],\"type\":[\"info\"],\"module\":\"remmap_ai_security\",\"dataset\":\"remmap_ai_security.sarif_findings\",\"severity\":80},\"rule\":{\"id\":\"PAY004\",\"name\":\"PAY004\",\"ruleset\":\"RemMap\",\"category\":\"ai-security\"},\"vulnerability\":{\"severity\":\"high\",\"description\":\"Payment Recipient Is Not Pinned: Payment recipient comes from untrusted or unrestricted content without a recipient allowlist.\",\"scanner\":{\"vendor\":\"RemMap\"}},\"file\":{\"path\":\"agent_payments/client.py\"},\"remmap\":{\"sarif\":{\"line\":6,\"tool_version\":\"0.28.4\"}}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_PAY004_PaymentUnpinnedRecipient",
+    "expected": true,
+    "body": "{}",
+    "response": "{\"rule_id\":\"PAY004\",\"scanner\":\"agent_payments\",\"title\":\"Payment Recipient Is Not Pinned\",\"message\":\"Payment recipient comes from untrusted or unrestricted content without a recipient allowlist.\",\"severity\":\"high\",\"target\":\"agent_payments/client.py\",\"line\":6,\"evidence\":\"\",\"remediation\":\"Use a configured recipient or verify the recipient against a trusted allowlist before authorizing payment.\",\"cwe\":[\"CWE-20\"],\"owasp_agentic\":[\"ASI01\",\"ASI02\"],\"owasp_mcp\":[],\"mitre_atlas\":[],\"eu_ai_act\":[],\"help_uri\":\"https://remmap.com/tools#rule-pay004\",\"metadata\":{}}"
+  },
+  {
+    "notice": "Agent_PAY004_PaymentUnpinnedRecipient",
+    "expected": false,
+    "body": "{\"rule_id\":\"MCP029\",\"scanner\":\"mcp\",\"title\":\"HTTP MCP Server Bound to All Network Interfaces Without Auth or Host/Origin Validation\",\"message\":\"An HTTP, SSE, or Streamable HTTP MCP server listens on every network interface (0.0.0.0, ::, an empty host, or a default of all interfaces) and either requires no authentication or does not validate Host/Origin headers, exposing agent tools to the network and to DNS rebinding.\",\"severity\":\"high\",\"target\":\"agent.py\",\"line\":1,\"evidence\":\"\",\"remediation\":\"\",\"cwe\":[\"CWE-1327\",\"CWE-306\"],\"owasp_agentic\":[\"ASI02\",\"ASI04\"],\"owasp_mcp\":[\"MCP07\"],\"mitre_atlas\":[],\"eu_ai_act\":[\"Art. 14\",\"Art. 15\"],\"help_uri\":\"https://remmap.com/tools#rule-mcp029\",\"metadata\":{}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_PAY004_PaymentUnpinnedRecipient",
+    "expected": false,
+    "body": "{\"rule_id\":\"PAY004\",\"scanner\":\"agent_payments\",\"title\":\"Payment Recipient Is Not Pinned\",\"message\":\"Payment recipient comes from untrusted or unrestricted content without a recipient allowlist.\",\"severity\":\"high\",\"target\":\"agent_payments/client.py\",\"line\":6,\"evidence\":\"\",\"remediation\":\"Use a configured recipient or verify the recipient against a trusted allowlist before authorizing payment.\",\"cwe\":[\"CWE-20\"],\"owasp_agentic\":[\"ASI01\",\"ASI02\"],\"owasp_mcp\":[],\"mitre_atlas\":[],\"eu_ai_act\":[],\"help_uri\":\"https://remmap.com/tools#rule-pay004\",\"metadata\":{\"baselined\":true}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_PAY004_PaymentUnpinnedRecipient",
+    "expected": false,
+    "body": "{\"rule\":{\"id\":\"PAY004\"},\"event\":{\"module\":\"other\"}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_PAY005_PaymentUnrestrictedNetworkAsset",
+    "expected": true,
+    "body": "{\"rule_id\":\"PAY005\",\"scanner\":\"agent_payments\",\"title\":\"Agent Payments Lack Network or Asset Restrictions\",\"message\":\"Agent payment flow has no effective network allowlist or asset allowlist.\",\"severity\":\"medium\",\"target\":\"agent_payments/.mcp.json\",\"line\":3,\"evidence\":\"\",\"remediation\":\"Declare explicit allowed networks and allowed assets, and reject payments outside those lists.\",\"cwe\":[\"CWE-863\"],\"owasp_agentic\":[\"ASI02\"],\"owasp_mcp\":[],\"mitre_atlas\":[],\"eu_ai_act\":[],\"help_uri\":\"https://remmap.com/tools#rule-pay005\",\"metadata\":{}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_PAY005_PaymentUnrestrictedNetworkAsset",
+    "expected": true,
+    "body": "{\"class_uid\":2001,\"class_name\":\"Security Finding\",\"category_uid\":2,\"category_name\":\"Findings\",\"activity_id\":1,\"activity_name\":\"Create\",\"type_uid\":200101,\"type_name\":\"Security Finding: Create\",\"severity_id\":3,\"severity\":\"Medium\",\"status_id\":1,\"status\":\"New\",\"time\":1798834720712,\"time_dt\":\"2027-01-01T20:18:40.712Z\",\"metadata\":{\"version\":\"1.3.0\",\"uid\":\"17aa9bd1efa3374511a98cb58c5b5e7e\",\"product\":{\"name\":\"RemMap\",\"vendor_name\":\"RemMap\",\"version\":\"0.28.4\",\"uid\":\"remmap\"}},\"analytic\":{\"name\":\"PAY005\",\"uid\":\"PAY005\",\"type_id\":1,\"type\":\"Rule\",\"category\":\"agent_payments\"},\"finding\":{\"uid\":\"17aa9bd1efa3374511a98cb58c5b5e7e\",\"title\":\"Agent Payments Lack Network or Asset Restrictions\",\"desc\":\"Agent payment flow has no effective network allowlist or asset allowlist.\",\"src_url\":\"https://remmap.com/tools#rule-pay005\",\"types\":[\"OWASP Agentic Top 10: ASI02\",\"CWE-863\"]},\"resources\":[{\"name\":\"agent_payments/.mcp.json\",\"uid\":\"agent_payments/.mcp.json:3\",\"type\":\"agent_payments\"}],\"remediation\":{\"desc\":\"Declare explicit allowed networks and allowed assets, and reject payments outside those lists.\"},\"unmapped\":{\"scanner\":\"agent_payments\",\"line\":3,\"evidence\":\"\",\"cwe\":[\"CWE-863\"],\"owasp_agentic\":[\"ASI02\"],\"owasp_mcp\":[]}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_PAY005_PaymentUnrestrictedNetworkAsset",
+    "expected": true,
+    "body": "{\"@timestamp\":\"2027-01-01T20:18:41.321386Z\",\"ecs\":{\"version\":\"8.11.0\"},\"event\":{\"kind\":\"alert\",\"category\":[\"configuration\"],\"type\":[\"info\"],\"module\":\"remmap\",\"action\":\"remmap.scan\",\"severity\":3},\"rule\":{\"id\":\"PAY005\",\"name\":\"Agent Payments Lack Network or Asset Restrictions\",\"category\":\"agent_payments\",\"reference\":\"https://remmap.com/tools#rule-pay005\"},\"file\":{\"path\":\"agent_payments/.mcp.json\",\"line\":3},\"message\":\"Agent payment flow has no effective network allowlist or asset allowlist.\",\"labels\":{\"remmap_scanner\":\"agent_payments\"},\"remmap\":{\"version\":\"0.28.4\",\"scanner\":\"agent_payments\",\"severity\":\"medium\",\"evidence\":\"\",\"remediation\":\"Declare explicit allowed networks and allowed assets, and reject payments outside those lists.\",\"fingerprint\":\"39e1b0ad4229b244\",\"cwe\":[\"CWE-863\"],\"owasp_agentic\":[\"ASI02\"],\"owasp_mcp\":[],\"mitre_atlas\":[]}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_PAY005_PaymentUnrestrictedNetworkAsset",
+    "expected": true,
+    "body": "{\"timestamp\":\"2027-01-01T20:20:21Z\",\"sourcetype\":\"remmap:sarif\",\"scanner_vendor\":\"RemMap\",\"scanner_tool\":\"RemMap\",\"scanner_version\":\"0.28.4\",\"rule_id\":\"PAY005\",\"rule_name\":\"PAY005\",\"severity\":\"medium\",\"sarif_level\":\"warning\",\"file_path\":\"agent_payments/.mcp.json\",\"line\":3,\"message\":\"Agent Payments Lack Network or Asset Restrictions: Agent payment flow has no effective network allowlist or asset allowlist.\"}",
+    "response": null
+  },
+  {
+    "notice": "Agent_PAY005_PaymentUnrestrictedNetworkAsset",
+    "expected": true,
+    "body": "{\"@timestamp\":\"2027-01-01T20:20:21Z\",\"event\":{\"kind\":\"alert\",\"category\":[\"vulnerability\"],\"type\":[\"info\"],\"module\":\"remmap_ai_security\",\"dataset\":\"remmap_ai_security.sarif_findings\",\"severity\":50},\"rule\":{\"id\":\"PAY005\",\"name\":\"PAY005\",\"ruleset\":\"RemMap\",\"category\":\"ai-security\"},\"vulnerability\":{\"severity\":\"medium\",\"description\":\"Agent Payments Lack Network or Asset Restrictions: Agent payment flow has no effective network allowlist or asset allowlist.\",\"scanner\":{\"vendor\":\"RemMap\"}},\"file\":{\"path\":\"agent_payments/.mcp.json\"},\"remmap\":{\"sarif\":{\"line\":3,\"tool_version\":\"0.28.4\"}}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_PAY005_PaymentUnrestrictedNetworkAsset",
+    "expected": true,
+    "body": "{}",
+    "response": "{\"rule_id\":\"PAY005\",\"scanner\":\"agent_payments\",\"title\":\"Agent Payments Lack Network or Asset Restrictions\",\"message\":\"Agent payment flow has no effective network allowlist or asset allowlist.\",\"severity\":\"medium\",\"target\":\"agent_payments/.mcp.json\",\"line\":3,\"evidence\":\"\",\"remediation\":\"Declare explicit allowed networks and allowed assets, and reject payments outside those lists.\",\"cwe\":[\"CWE-863\"],\"owasp_agentic\":[\"ASI02\"],\"owasp_mcp\":[],\"mitre_atlas\":[],\"eu_ai_act\":[],\"help_uri\":\"https://remmap.com/tools#rule-pay005\",\"metadata\":{}}"
+  },
+  {
+    "notice": "Agent_PAY005_PaymentUnrestrictedNetworkAsset",
+    "expected": false,
+    "body": "{\"rule_id\":\"MCP029\",\"scanner\":\"mcp\",\"title\":\"HTTP MCP Server Bound to All Network Interfaces Without Auth or Host/Origin Validation\",\"message\":\"An HTTP, SSE, or Streamable HTTP MCP server listens on every network interface (0.0.0.0, ::, an empty host, or a default of all interfaces) and either requires no authentication or does not validate Host/Origin headers, exposing agent tools to the network and to DNS rebinding.\",\"severity\":\"high\",\"target\":\"agent.py\",\"line\":1,\"evidence\":\"\",\"remediation\":\"\",\"cwe\":[\"CWE-1327\",\"CWE-306\"],\"owasp_agentic\":[\"ASI02\",\"ASI04\"],\"owasp_mcp\":[\"MCP07\"],\"mitre_atlas\":[],\"eu_ai_act\":[\"Art. 14\",\"Art. 15\"],\"help_uri\":\"https://remmap.com/tools#rule-mcp029\",\"metadata\":{}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_PAY005_PaymentUnrestrictedNetworkAsset",
+    "expected": false,
+    "body": "{\"rule_id\":\"PAY005\",\"scanner\":\"agent_payments\",\"title\":\"Agent Payments Lack Network or Asset Restrictions\",\"message\":\"Agent payment flow has no effective network allowlist or asset allowlist.\",\"severity\":\"medium\",\"target\":\"agent_payments/.mcp.json\",\"line\":3,\"evidence\":\"\",\"remediation\":\"Declare explicit allowed networks and allowed assets, and reject payments outside those lists.\",\"cwe\":[\"CWE-863\"],\"owasp_agentic\":[\"ASI02\"],\"owasp_mcp\":[],\"mitre_atlas\":[],\"eu_ai_act\":[],\"help_uri\":\"https://remmap.com/tools#rule-pay005\",\"metadata\":{\"baselined\":true}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_PAY005_PaymentUnrestrictedNetworkAsset",
+    "expected": false,
+    "body": "{\"rule\":{\"id\":\"PAY005\"},\"event\":{\"module\":\"other\"}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_PAY006_PaymentRepeatedPaidCalls",
+    "expected": true,
+    "body": "{\"rule_id\":\"PAY006\",\"scanner\":\"agent_payments\",\"title\":\"Repeated Identical Paid Tool Calls\",\"message\":\"Recorded agent trace contains 2 identical paid tool calls in the same session.\",\"severity\":\"low\",\"target\":\"agent_payments/agent_trace.jsonl\",\"line\":2,\"evidence\":\"\",\"remediation\":\"Reuse previous results where appropriate, cache paid responses, or use idempotency controls to avoid duplicate charges.\",\"cwe\":[],\"owasp_agentic\":[\"ASI02\"],\"owasp_mcp\":[],\"mitre_atlas\":[],\"eu_ai_act\":[],\"help_uri\":\"https://remmap.com/tools#rule-pay006\",\"metadata\":{}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_PAY006_PaymentRepeatedPaidCalls",
+    "expected": true,
+    "body": "{\"class_uid\":2001,\"class_name\":\"Security Finding\",\"category_uid\":2,\"category_name\":\"Findings\",\"activity_id\":1,\"activity_name\":\"Create\",\"type_uid\":200101,\"type_name\":\"Security Finding: Create\",\"severity_id\":2,\"severity\":\"Low\",\"status_id\":1,\"status\":\"New\",\"time\":1798834720712,\"time_dt\":\"2027-01-01T20:18:40.712Z\",\"metadata\":{\"version\":\"1.3.0\",\"uid\":\"cc78b91e936ba47b9ba1085fb5b6b18a\",\"product\":{\"name\":\"RemMap\",\"vendor_name\":\"RemMap\",\"version\":\"0.28.4\",\"uid\":\"remmap\"}},\"analytic\":{\"name\":\"PAY006\",\"uid\":\"PAY006\",\"type_id\":1,\"type\":\"Rule\",\"category\":\"agent_payments\"},\"finding\":{\"uid\":\"cc78b91e936ba47b9ba1085fb5b6b18a\",\"title\":\"Repeated Identical Paid Tool Calls\",\"desc\":\"Recorded agent trace contains 2 identical paid tool calls in the same session.\",\"src_url\":\"https://remmap.com/tools#rule-pay006\",\"types\":[\"OWASP Agentic Top 10: ASI02\"]},\"resources\":[{\"name\":\"agent_payments/agent_trace.jsonl\",\"uid\":\"agent_payments/agent_trace.jsonl:2\",\"type\":\"agent_payments\"}],\"remediation\":{\"desc\":\"Reuse previous results where appropriate, cache paid responses, or use idempotency controls to avoid duplicate charges.\"},\"unmapped\":{\"scanner\":\"agent_payments\",\"line\":2,\"evidence\":\"\",\"cwe\":[],\"owasp_agentic\":[\"ASI02\"],\"owasp_mcp\":[]}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_PAY006_PaymentRepeatedPaidCalls",
+    "expected": true,
+    "body": "{\"@timestamp\":\"2027-01-01T20:18:41.321386Z\",\"ecs\":{\"version\":\"8.11.0\"},\"event\":{\"kind\":\"alert\",\"category\":[\"configuration\"],\"type\":[\"info\"],\"module\":\"remmap\",\"action\":\"remmap.scan\",\"severity\":2},\"rule\":{\"id\":\"PAY006\",\"name\":\"Repeated Identical Paid Tool Calls\",\"category\":\"agent_payments\",\"reference\":\"https://remmap.com/tools#rule-pay006\"},\"file\":{\"path\":\"agent_payments/agent_trace.jsonl\",\"line\":2},\"message\":\"Recorded agent trace contains 2 identical paid tool calls in the same session.\",\"labels\":{\"remmap_scanner\":\"agent_payments\"},\"remmap\":{\"version\":\"0.28.4\",\"scanner\":\"agent_payments\",\"severity\":\"low\",\"evidence\":\"\",\"remediation\":\"Reuse previous results where appropriate, cache paid responses, or use idempotency controls to avoid duplicate charges.\",\"fingerprint\":\"13b5c195c886c934\",\"cwe\":[],\"owasp_agentic\":[\"ASI02\"],\"owasp_mcp\":[],\"mitre_atlas\":[]}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_PAY006_PaymentRepeatedPaidCalls",
+    "expected": true,
+    "body": "{\"timestamp\":\"2027-01-01T20:20:21Z\",\"sourcetype\":\"remmap:sarif\",\"scanner_vendor\":\"RemMap\",\"scanner_tool\":\"RemMap\",\"scanner_version\":\"0.28.4\",\"rule_id\":\"PAY006\",\"rule_name\":\"PAY006\",\"severity\":\"low\",\"sarif_level\":\"note\",\"file_path\":\"agent_payments/agent_trace.jsonl\",\"line\":2,\"message\":\"Repeated Identical Paid Tool Calls: Recorded agent trace contains 2 identical paid tool calls in the same session.\"}",
+    "response": null
+  },
+  {
+    "notice": "Agent_PAY006_PaymentRepeatedPaidCalls",
+    "expected": true,
+    "body": "{\"@timestamp\":\"2027-01-01T20:20:21Z\",\"event\":{\"kind\":\"alert\",\"category\":[\"vulnerability\"],\"type\":[\"info\"],\"module\":\"remmap_ai_security\",\"dataset\":\"remmap_ai_security.sarif_findings\",\"severity\":20},\"rule\":{\"id\":\"PAY006\",\"name\":\"PAY006\",\"ruleset\":\"RemMap\",\"category\":\"ai-security\"},\"vulnerability\":{\"severity\":\"low\",\"description\":\"Repeated Identical Paid Tool Calls: Recorded agent trace contains 2 identical paid tool calls in the same session.\",\"scanner\":{\"vendor\":\"RemMap\"}},\"file\":{\"path\":\"agent_payments/agent_trace.jsonl\"},\"remmap\":{\"sarif\":{\"line\":2,\"tool_version\":\"0.28.4\"}}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_PAY006_PaymentRepeatedPaidCalls",
+    "expected": true,
+    "body": "{}",
+    "response": "{\"rule_id\":\"PAY006\",\"scanner\":\"agent_payments\",\"title\":\"Repeated Identical Paid Tool Calls\",\"message\":\"Recorded agent trace contains 2 identical paid tool calls in the same session.\",\"severity\":\"low\",\"target\":\"agent_payments/agent_trace.jsonl\",\"line\":2,\"evidence\":\"\",\"remediation\":\"Reuse previous results where appropriate, cache paid responses, or use idempotency controls to avoid duplicate charges.\",\"cwe\":[],\"owasp_agentic\":[\"ASI02\"],\"owasp_mcp\":[],\"mitre_atlas\":[],\"eu_ai_act\":[],\"help_uri\":\"https://remmap.com/tools#rule-pay006\",\"metadata\":{}}"
+  },
+  {
+    "notice": "Agent_PAY006_PaymentRepeatedPaidCalls",
+    "expected": false,
+    "body": "{\"rule_id\":\"MCP029\",\"scanner\":\"mcp\",\"title\":\"HTTP MCP Server Bound to All Network Interfaces Without Auth or Host/Origin Validation\",\"message\":\"An HTTP, SSE, or Streamable HTTP MCP server listens on every network interface (0.0.0.0, ::, an empty host, or a default of all interfaces) and either requires no authentication or does not validate Host/Origin headers, exposing agent tools to the network and to DNS rebinding.\",\"severity\":\"high\",\"target\":\"agent.py\",\"line\":1,\"evidence\":\"\",\"remediation\":\"\",\"cwe\":[\"CWE-1327\",\"CWE-306\"],\"owasp_agentic\":[\"ASI02\",\"ASI04\"],\"owasp_mcp\":[\"MCP07\"],\"mitre_atlas\":[],\"eu_ai_act\":[\"Art. 14\",\"Art. 15\"],\"help_uri\":\"https://remmap.com/tools#rule-mcp029\",\"metadata\":{}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_PAY006_PaymentRepeatedPaidCalls",
+    "expected": false,
+    "body": "{\"rule_id\":\"PAY006\",\"scanner\":\"agent_payments\",\"title\":\"Repeated Identical Paid Tool Calls\",\"message\":\"Recorded agent trace contains 2 identical paid tool calls in the same session.\",\"severity\":\"low\",\"target\":\"agent_payments/agent_trace.jsonl\",\"line\":2,\"evidence\":\"\",\"remediation\":\"Reuse previous results where appropriate, cache paid responses, or use idempotency controls to avoid duplicate charges.\",\"cwe\":[],\"owasp_agentic\":[\"ASI02\"],\"owasp_mcp\":[],\"mitre_atlas\":[],\"eu_ai_act\":[],\"help_uri\":\"https://remmap.com/tools#rule-pay006\",\"metadata\":{\"baselined\":true}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_PAY006_PaymentRepeatedPaidCalls",
+    "expected": false,
+    "body": "{\"rule\":{\"id\":\"PAY006\"},\"event\":{\"module\":\"other\"}}",
+    "response": null
+  }
+]
