@@ -329,9 +329,25 @@ The detections also match the corresponding Splunk and Elastic SARIF ingestion e
 
 The `scripts/package-behavior-findings.zeek` module reads forwarded audit events from unencrypted HTTP. Disable it with `redef RemMap::enable_package_behavior_findings_detection = F;` or exempt sources with `RemMap::package_behavior_findings_exempt_subnets`.
 
+## AI Cost Anomaly Findings
+
+| Detection | Source | Zeek notice |
+| --- | --- | --- |
+| AI Spending Spike Above Session Baseline | [TRC032](https://github.com/remmapai/remmap/blob/main/docs/COST-ANOMALIES.md) | `RemMap::Agent_TRC032_CostSpendingSpike` |
+| Expensive AI Calls Repeat Without Progress | [TRC033](https://github.com/remmapai/remmap/blob/main/docs/COST-ANOMALIES.md) | `RemMap::Agent_TRC033_CostRepeatedCallsNoProgress` |
+| Unbounded AI Model or Tool Fan-Out | [TRC034](https://github.com/remmapai/remmap/blob/main/docs/COST-ANOMALIES.md) | `RemMap::Agent_TRC034_CostUnboundedFanout` |
+| Untrusted Input Controls AI Spending | [TRC035](https://github.com/remmapai/remmap/blob/main/docs/COST-ANOMALIES.md) | `RemMap::Agent_TRC035_CostUntrustedSpendingControl` |
+| AI Token Amplification Across Linked Calls | [TRC037](https://github.com/remmapai/remmap/blob/main/docs/COST-ANOMALIES.md) | `RemMap::Agent_TRC037_CostTokenAmplification` |
+
+Forward individual findings as JSONL, OCSF, or ECS, one event per line, from `remmap scan . --modules cost-anomalies --format jsonl`.
+
+The detections also match the corresponding Splunk and Elastic SARIF ingestion events and RemMap Zeek notices. Baselined findings are excluded.
+
+The `scripts/cost-anomaly-findings.zeek` module reads forwarded audit events from unencrypted HTTP. Disable it with `redef RemMap::enable_cost_anomaly_findings_detection = F;` or exempt sources with `RemMap::cost_anomaly_findings_exempt_subnets`.
+
 ## MITRE ATLAS and ATT&CK
 
-99 AI security detections are mapped to specific techniques in MITRE ATLAS 2026.12 and MITRE ATT&CK Enterprise 20.2. See the [searchable mapping table](mappings/README.md) or the [JSON catalog](mappings/mitre-mappings.json).
+104 AI security detections are mapped to specific techniques in MITRE ATLAS 2026.12 and MITRE ATT&CK Enterprise 20.2. See the [searchable mapping table](mappings/README.md) or the [JSON catalog](mappings/mitre-mappings.json).
 
 Notice type declarations document the corresponding MITRE ATLAS and ATT&CK identifiers.
 

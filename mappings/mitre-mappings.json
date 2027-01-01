@@ -2299,6 +2299,111 @@
           "url": "https://attack.mitre.org/techniques/T1105/"
         }
       ]
+    },
+    {
+      "detection": "Agent_TRC032_CostSpendingSpike",
+      "title": "RemMap::Agent_TRC032_CostSpendingSpike",
+      "mitre_atlas": [
+        {
+          "id": "AML.T0034",
+          "name": "Cost Harvesting",
+          "url": "https://atlas.mitre.org/techniques/AML.T0034"
+        },
+        {
+          "id": "AML.T0034.002",
+          "name": "Agentic Resource Consumption",
+          "url": "https://atlas.mitre.org/techniques/AML.T0034.002"
+        }
+      ],
+      "mitre_attack": [
+        {
+          "id": "T1499",
+          "name": "Endpoint Denial of Service",
+          "url": "https://attack.mitre.org/techniques/T1499/"
+        }
+      ]
+    },
+    {
+      "detection": "Agent_TRC033_CostRepeatedCallsNoProgress",
+      "title": "RemMap::Agent_TRC033_CostRepeatedCallsNoProgress",
+      "mitre_atlas": [
+        {
+          "id": "AML.T0034.002",
+          "name": "Agentic Resource Consumption",
+          "url": "https://atlas.mitre.org/techniques/AML.T0034.002"
+        }
+      ],
+      "mitre_attack": [
+        {
+          "id": "T1499",
+          "name": "Endpoint Denial of Service",
+          "url": "https://attack.mitre.org/techniques/T1499/"
+        }
+      ]
+    },
+    {
+      "detection": "Agent_TRC034_CostUnboundedFanout",
+      "title": "RemMap::Agent_TRC034_CostUnboundedFanout",
+      "mitre_atlas": [
+        {
+          "id": "AML.T0034.002",
+          "name": "Agentic Resource Consumption",
+          "url": "https://atlas.mitre.org/techniques/AML.T0034.002"
+        },
+        {
+          "id": "AML.T0029",
+          "name": "Denial of AI Service",
+          "url": "https://atlas.mitre.org/techniques/AML.T0029"
+        }
+      ],
+      "mitre_attack": [
+        {
+          "id": "T1499",
+          "name": "Endpoint Denial of Service",
+          "url": "https://attack.mitre.org/techniques/T1499/"
+        }
+      ]
+    },
+    {
+      "detection": "Agent_TRC035_CostUntrustedSpendingControl",
+      "title": "RemMap::Agent_TRC035_CostUntrustedSpendingControl",
+      "mitre_atlas": [
+        {
+          "id": "AML.T0034",
+          "name": "Cost Harvesting",
+          "url": "https://atlas.mitre.org/techniques/AML.T0034"
+        },
+        {
+          "id": "AML.T0034.001",
+          "name": "Resource-Intensive Queries",
+          "url": "https://atlas.mitre.org/techniques/AML.T0034.001"
+        }
+      ],
+      "mitre_attack": [
+        {
+          "id": "T1499",
+          "name": "Endpoint Denial of Service",
+          "url": "https://attack.mitre.org/techniques/T1499/"
+        }
+      ]
+    },
+    {
+      "detection": "Agent_TRC037_CostTokenAmplification",
+      "title": "RemMap::Agent_TRC037_CostTokenAmplification",
+      "mitre_atlas": [
+        {
+          "id": "AML.T0034.002",
+          "name": "Agentic Resource Consumption",
+          "url": "https://atlas.mitre.org/techniques/AML.T0034.002"
+        }
+      ],
+      "mitre_attack": [
+        {
+          "id": "T1499",
+          "name": "Endpoint Denial of Service",
+          "url": "https://attack.mitre.org/techniques/T1499/"
+        }
+      ]
     }
   ]
 }

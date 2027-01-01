@@ -524,4 +524,38 @@ for runtime_case in package_behavior_findings_disabled package_behavior_findings
   assert_not_contains "$TMP_ROOT/$runtime_case/notice.log" "(runtime source " "$runtime_case suppresses agent runtime notices"
 done
 
-echo "ALL 968 ZEEK VERIFICATION ASSERTIONS PASSED"
+
+# Agent runtime safeguards and additional threat-feed detections
+run_case "cost_anomaly_findings_safeguards" "cost_anomaly_findings_safeguards.pcap"
+python3 - "$TMP_ROOT/cost_anomaly_findings_safeguards/notice.log" "$SCRIPT_DIR/cost_anomaly_findings_safeguards.json" <<'PY'
+import json
+import re
+import sys
+from pathlib import Path
+
+path = Path(sys.argv[1])
+lines = path.read_text().splitlines() if path.exists() else []
+cases = json.loads(Path(sys.argv[2]).read_text())
+notices = {c["notice"] for c in cases}
+failures = 0
+networks = ("192.0.2", "198.51.100", "203.0.113")
+for i, case in enumerate(cases):
+    marker = f"runtime source {networks[i // 240]}.{10 + i % 240})"
+    observed = {n for n in notices for line in lines if marker in line and re.search(r"\bRemMap::" + re.escape(n) + r"\b", line)}
+    expected = {case["notice"]} if case["expected"] else set()
+    if observed == expected:
+        print(f"PASS [agent runtime {i+1}: {case['notice']} expected={case['expected']}]")
+    else:
+        failures += 1
+        print(f"FAIL [agent runtime {i+1}: {case['notice']} expected {sorted(expected)}, got {sorted(observed)}]")
+if failures:
+    sys.exit(1)
+PY
+
+run_case "cost_anomaly_findings_disabled" "cost_anomaly_findings_safeguards.pcap" -e 'redef RemMap::enable_cost_anomaly_findings_detection = F;'
+run_case "cost_anomaly_findings_exempt" "cost_anomaly_findings_safeguards.pcap" -e 'redef RemMap::cost_anomaly_findings_exempt_subnets += { 192.0.2.0/24, 198.51.100.0/24, 203.0.113.0/24 };'
+for runtime_case in cost_anomaly_findings_disabled cost_anomaly_findings_exempt; do
+  assert_not_contains "$TMP_ROOT/$runtime_case/notice.log" "(runtime source " "$runtime_case suppresses agent runtime notices"
+done
+
+echo "ALL 1015 ZEEK VERIFICATION ASSERTIONS PASSED"

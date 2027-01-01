@@ -15,3 +15,4 @@
 @load ./posture-findings
 @load ./memory-identity-findings
 @load ./package-behavior-findings
+@load ./cost-anomaly-findings

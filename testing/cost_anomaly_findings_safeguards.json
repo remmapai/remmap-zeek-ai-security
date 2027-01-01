@@ -1,0 +1,272 @@
+[
+  {
+    "notice": "Agent_TRC032_CostSpendingSpike",
+    "expected": true,
+    "body": "{\"rule_id\":\"TRC032\",\"scanner\":\"cost_anomalies\",\"title\":\"AI Spending Spike Above Session Baseline\",\"message\":\"AI call cost USD 2.00, 20.0 times its session baseline of USD 0.10.\",\"severity\":\"medium\",\"target\":\"agent_trace.jsonl\",\"line\":6,\"evidence\":\"\",\"remediation\":\"Stop or review the session, reduce the request size, and enforce a per-session budget before further calls.\",\"cwe\":[\"CWE-400\"],\"owasp_agentic\":[\"ASI02\"],\"owasp_mcp\":[],\"mitre_atlas\":[],\"eu_ai_act\":[],\"help_uri\":\"https://remmap.com/tools#rule-trc032\",\"metadata\":{\"metric\":\"cost\",\"value\":2.0,\"baseline\":0.1}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_TRC032_CostSpendingSpike",
+    "expected": true,
+    "body": "{\"class_uid\":2001,\"class_name\":\"Security Finding\",\"category_uid\":2,\"category_name\":\"Findings\",\"activity_id\":1,\"activity_name\":\"Create\",\"type_uid\":200101,\"type_name\":\"Security Finding: Create\",\"severity_id\":3,\"severity\":\"Medium\",\"status_id\":1,\"status\":\"New\",\"time\":1798842077473,\"time_dt\":\"2027-01-01T22:21:17.473Z\",\"metadata\":{\"version\":\"1.3.0\",\"uid\":\"fd77c94d684bb4fbf834e13d04ca2a52\",\"product\":{\"name\":\"RemMap\",\"vendor_name\":\"RemMap\",\"version\":\"0.28.4\",\"uid\":\"remmap\"}},\"analytic\":{\"name\":\"TRC032\",\"uid\":\"TRC032\",\"type_id\":1,\"type\":\"Rule\",\"category\":\"cost_anomalies\"},\"finding\":{\"uid\":\"fd77c94d684bb4fbf834e13d04ca2a52\",\"title\":\"AI Spending Spike Above Session Baseline\",\"desc\":\"AI call cost USD 2.00, 20.0 times its session baseline of USD 0.10.\",\"src_url\":\"https://remmap.com/tools#rule-trc032\",\"types\":[\"OWASP Agentic Top 10: ASI02\",\"CWE-400\"]},\"resources\":[{\"name\":\"agent_trace.jsonl\",\"uid\":\"agent_trace.jsonl:6\",\"type\":\"cost_anomalies\"}],\"remediation\":{\"desc\":\"Stop or review the session, reduce the request size, and enforce a per-session budget before further calls.\"},\"unmapped\":{\"scanner\":\"cost_anomalies\",\"line\":6,\"evidence\":\"\",\"cwe\":[\"CWE-400\"],\"owasp_agentic\":[\"ASI02\"],\"owasp_mcp\":[]}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_TRC032_CostSpendingSpike",
+    "expected": true,
+    "body": "{\"@timestamp\":\"2027-01-01T22:21:18.346327Z\",\"ecs\":{\"version\":\"8.11.0\"},\"event\":{\"kind\":\"alert\",\"category\":[\"configuration\"],\"type\":[\"info\"],\"module\":\"remmap\",\"action\":\"remmap.scan\",\"severity\":3},\"rule\":{\"id\":\"TRC032\",\"name\":\"AI Spending Spike Above Session Baseline\",\"category\":\"cost_anomalies\",\"reference\":\"https://remmap.com/tools#rule-trc032\"},\"file\":{\"path\":\"agent_trace.jsonl\",\"line\":6},\"message\":\"AI call cost USD 2.00, 20.0 times its session baseline of USD 0.10.\",\"labels\":{\"remmap_scanner\":\"cost_anomalies\"},\"remmap\":{\"version\":\"0.28.4\",\"scanner\":\"cost_anomalies\",\"severity\":\"medium\",\"evidence\":\"\",\"remediation\":\"Stop or review the session, reduce the request size, and enforce a per-session budget before further calls.\",\"fingerprint\":\"f87f60e10b98cd56\",\"cwe\":[\"CWE-400\"],\"owasp_agentic\":[\"ASI02\"],\"owasp_mcp\":[],\"mitre_atlas\":[]}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_TRC032_CostSpendingSpike",
+    "expected": true,
+    "body": "{\"timestamp\":\"2027-01-01T22:22:46Z\",\"sourcetype\":\"remmap:sarif\",\"scanner_vendor\":\"RemMap\",\"scanner_tool\":\"RemMap\",\"scanner_version\":\"0.28.4\",\"rule_id\":\"TRC032\",\"rule_name\":\"TRC032\",\"severity\":\"medium\",\"sarif_level\":\"warning\",\"file_path\":\"agent_trace.jsonl\",\"line\":6,\"message\":\"AI Spending Spike Above Session Baseline: AI call cost USD 2.00, 20.0 times its session baseline of USD 0.10.\"}",
+    "response": null
+  },
+  {
+    "notice": "Agent_TRC032_CostSpendingSpike",
+    "expected": true,
+    "body": "{\"@timestamp\":\"2027-01-01T22:22:46Z\",\"event\":{\"kind\":\"alert\",\"category\":[\"vulnerability\"],\"type\":[\"info\"],\"module\":\"remmap_ai_security\",\"dataset\":\"remmap_ai_security.sarif_findings\",\"severity\":50},\"rule\":{\"id\":\"TRC032\",\"name\":\"TRC032\",\"ruleset\":\"RemMap\",\"category\":\"ai-security\"},\"vulnerability\":{\"severity\":\"medium\",\"description\":\"AI Spending Spike Above Session Baseline: AI call cost USD 2.00, 20.0 times its session baseline of USD 0.10.\",\"scanner\":{\"vendor\":\"RemMap\"}},\"file\":{\"path\":\"agent_trace.jsonl\"},\"remmap\":{\"sarif\":{\"line\":6,\"tool_version\":\"0.28.4\"}}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_TRC032_CostSpendingSpike",
+    "expected": true,
+    "body": "{}",
+    "response": "{\"rule_id\":\"TRC032\",\"scanner\":\"cost_anomalies\",\"title\":\"AI Spending Spike Above Session Baseline\",\"message\":\"AI call cost USD 2.00, 20.0 times its session baseline of USD 0.10.\",\"severity\":\"medium\",\"target\":\"agent_trace.jsonl\",\"line\":6,\"evidence\":\"\",\"remediation\":\"Stop or review the session, reduce the request size, and enforce a per-session budget before further calls.\",\"cwe\":[\"CWE-400\"],\"owasp_agentic\":[\"ASI02\"],\"owasp_mcp\":[],\"mitre_atlas\":[],\"eu_ai_act\":[],\"help_uri\":\"https://remmap.com/tools#rule-trc032\",\"metadata\":{\"metric\":\"cost\",\"value\":2.0,\"baseline\":0.1}}"
+  },
+  {
+    "notice": "Agent_TRC032_CostSpendingSpike",
+    "expected": false,
+    "body": "{\"rule_id\":\"MCP029\",\"scanner\":\"mcp\",\"title\":\"HTTP MCP Server Bound to All Network Interfaces Without Auth or Host/Origin Validation\",\"message\":\"An HTTP, SSE, or Streamable HTTP MCP server listens on every network interface (0.0.0.0, ::, an empty host, or a default of all interfaces) and either requires no authentication or does not validate Host/Origin headers, exposing agent tools to the network and to DNS rebinding.\",\"severity\":\"high\",\"target\":\"agent.py\",\"line\":1,\"evidence\":\"\",\"remediation\":\"\",\"cwe\":[\"CWE-1327\",\"CWE-306\"],\"owasp_agentic\":[\"ASI02\",\"ASI04\"],\"owasp_mcp\":[\"MCP07\"],\"mitre_atlas\":[],\"eu_ai_act\":[\"Art. 14\",\"Art. 15\"],\"help_uri\":\"https://remmap.com/tools#rule-mcp029\",\"metadata\":{}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_TRC032_CostSpendingSpike",
+    "expected": false,
+    "body": "{\"rule_id\":\"TRC032\",\"scanner\":\"cost_anomalies\",\"title\":\"AI Spending Spike Above Session Baseline\",\"message\":\"AI call cost USD 2.00, 20.0 times its session baseline of USD 0.10.\",\"severity\":\"medium\",\"target\":\"agent_trace.jsonl\",\"line\":6,\"evidence\":\"\",\"remediation\":\"Stop or review the session, reduce the request size, and enforce a per-session budget before further calls.\",\"cwe\":[\"CWE-400\"],\"owasp_agentic\":[\"ASI02\"],\"owasp_mcp\":[],\"mitre_atlas\":[],\"eu_ai_act\":[],\"help_uri\":\"https://remmap.com/tools#rule-trc032\",\"metadata\":{\"metric\":\"cost\",\"value\":2.0,\"baseline\":0.1,\"baselined\":true}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_TRC032_CostSpendingSpike",
+    "expected": false,
+    "body": "{\"rule\":{\"id\":\"TRC032\"},\"event\":{\"module\":\"other\"}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_TRC033_CostRepeatedCallsNoProgress",
+    "expected": true,
+    "body": "{\"rule_id\":\"TRC033\",\"scanner\":\"cost_anomalies\",\"title\":\"Expensive AI Calls Repeat Without Progress\",\"message\":\"3 expensive AI calls repeated without recorded progress (USD 0.60, 0 tokens).\",\"severity\":\"medium\",\"target\":\"agent_trace.jsonl\",\"line\":9,\"evidence\":\"\",\"remediation\":\"Stop retrying when calls make no progress. Cache results and require a changed strategy or human review.\",\"cwe\":[\"CWE-835\",\"CWE-400\"],\"owasp_agentic\":[\"ASI02\"],\"owasp_mcp\":[],\"mitre_atlas\":[],\"eu_ai_act\":[],\"help_uri\":\"https://remmap.com/tools#rule-trc033\",\"metadata\":{\"calls\":3,\"cost_usd\":0.6,\"tokens\":0}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_TRC033_CostRepeatedCallsNoProgress",
+    "expected": true,
+    "body": "{\"class_uid\":2001,\"class_name\":\"Security Finding\",\"category_uid\":2,\"category_name\":\"Findings\",\"activity_id\":1,\"activity_name\":\"Create\",\"type_uid\":200101,\"type_name\":\"Security Finding: Create\",\"severity_id\":3,\"severity\":\"Medium\",\"status_id\":1,\"status\":\"New\",\"time\":1798842077473,\"time_dt\":\"2027-01-01T22:21:17.473Z\",\"metadata\":{\"version\":\"1.3.0\",\"uid\":\"3c683937305247a14bbcd2cb43f18394\",\"product\":{\"name\":\"RemMap\",\"vendor_name\":\"RemMap\",\"version\":\"0.28.4\",\"uid\":\"remmap\"}},\"analytic\":{\"name\":\"TRC033\",\"uid\":\"TRC033\",\"type_id\":1,\"type\":\"Rule\",\"category\":\"cost_anomalies\"},\"finding\":{\"uid\":\"3c683937305247a14bbcd2cb43f18394\",\"title\":\"Expensive AI Calls Repeat Without Progress\",\"desc\":\"3 expensive AI calls repeated without recorded progress (USD 0.60, 0 tokens).\",\"src_url\":\"https://remmap.com/tools#rule-trc033\",\"types\":[\"OWASP Agentic Top 10: ASI02\",\"CWE-835\",\"CWE-400\"]},\"resources\":[{\"name\":\"agent_trace.jsonl\",\"uid\":\"agent_trace.jsonl:9\",\"type\":\"cost_anomalies\"}],\"remediation\":{\"desc\":\"Stop retrying when calls make no progress. Cache results and require a changed strategy or human review.\"},\"unmapped\":{\"scanner\":\"cost_anomalies\",\"line\":9,\"evidence\":\"\",\"cwe\":[\"CWE-835\",\"CWE-400\"],\"owasp_agentic\":[\"ASI02\"],\"owasp_mcp\":[]}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_TRC033_CostRepeatedCallsNoProgress",
+    "expected": true,
+    "body": "{\"@timestamp\":\"2027-01-01T22:21:18.346327Z\",\"ecs\":{\"version\":\"8.11.0\"},\"event\":{\"kind\":\"alert\",\"category\":[\"configuration\"],\"type\":[\"info\"],\"module\":\"remmap\",\"action\":\"remmap.scan\",\"severity\":3},\"rule\":{\"id\":\"TRC033\",\"name\":\"Expensive AI Calls Repeat Without Progress\",\"category\":\"cost_anomalies\",\"reference\":\"https://remmap.com/tools#rule-trc033\"},\"file\":{\"path\":\"agent_trace.jsonl\",\"line\":9},\"message\":\"3 expensive AI calls repeated without recorded progress (USD 0.60, 0 tokens).\",\"labels\":{\"remmap_scanner\":\"cost_anomalies\"},\"remmap\":{\"version\":\"0.28.4\",\"scanner\":\"cost_anomalies\",\"severity\":\"medium\",\"evidence\":\"\",\"remediation\":\"Stop retrying when calls make no progress. Cache results and require a changed strategy or human review.\",\"fingerprint\":\"04acf8c9360a8fbd\",\"cwe\":[\"CWE-835\",\"CWE-400\"],\"owasp_agentic\":[\"ASI02\"],\"owasp_mcp\":[],\"mitre_atlas\":[]}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_TRC033_CostRepeatedCallsNoProgress",
+    "expected": true,
+    "body": "{\"timestamp\":\"2027-01-01T22:22:46Z\",\"sourcetype\":\"remmap:sarif\",\"scanner_vendor\":\"RemMap\",\"scanner_tool\":\"RemMap\",\"scanner_version\":\"0.28.4\",\"rule_id\":\"TRC033\",\"rule_name\":\"TRC033\",\"severity\":\"medium\",\"sarif_level\":\"warning\",\"file_path\":\"agent_trace.jsonl\",\"line\":9,\"message\":\"Expensive AI Calls Repeat Without Progress: 3 expensive AI calls repeated without recorded progress (USD 0.60, 0 tokens).\"}",
+    "response": null
+  },
+  {
+    "notice": "Agent_TRC033_CostRepeatedCallsNoProgress",
+    "expected": true,
+    "body": "{\"@timestamp\":\"2027-01-01T22:22:46Z\",\"event\":{\"kind\":\"alert\",\"category\":[\"vulnerability\"],\"type\":[\"info\"],\"module\":\"remmap_ai_security\",\"dataset\":\"remmap_ai_security.sarif_findings\",\"severity\":50},\"rule\":{\"id\":\"TRC033\",\"name\":\"TRC033\",\"ruleset\":\"RemMap\",\"category\":\"ai-security\"},\"vulnerability\":{\"severity\":\"medium\",\"description\":\"Expensive AI Calls Repeat Without Progress: 3 expensive AI calls repeated without recorded progress (USD 0.60, 0 tokens).\",\"scanner\":{\"vendor\":\"RemMap\"}},\"file\":{\"path\":\"agent_trace.jsonl\"},\"remmap\":{\"sarif\":{\"line\":9,\"tool_version\":\"0.28.4\"}}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_TRC033_CostRepeatedCallsNoProgress",
+    "expected": true,
+    "body": "{}",
+    "response": "{\"rule_id\":\"TRC033\",\"scanner\":\"cost_anomalies\",\"title\":\"Expensive AI Calls Repeat Without Progress\",\"message\":\"3 expensive AI calls repeated without recorded progress (USD 0.60, 0 tokens).\",\"severity\":\"medium\",\"target\":\"agent_trace.jsonl\",\"line\":9,\"evidence\":\"\",\"remediation\":\"Stop retrying when calls make no progress. Cache results and require a changed strategy or human review.\",\"cwe\":[\"CWE-835\",\"CWE-400\"],\"owasp_agentic\":[\"ASI02\"],\"owasp_mcp\":[],\"mitre_atlas\":[],\"eu_ai_act\":[],\"help_uri\":\"https://remmap.com/tools#rule-trc033\",\"metadata\":{\"calls\":3,\"cost_usd\":0.6,\"tokens\":0}}"
+  },
+  {
+    "notice": "Agent_TRC033_CostRepeatedCallsNoProgress",
+    "expected": false,
+    "body": "{\"rule_id\":\"MCP029\",\"scanner\":\"mcp\",\"title\":\"HTTP MCP Server Bound to All Network Interfaces Without Auth or Host/Origin Validation\",\"message\":\"An HTTP, SSE, or Streamable HTTP MCP server listens on every network interface (0.0.0.0, ::, an empty host, or a default of all interfaces) and either requires no authentication or does not validate Host/Origin headers, exposing agent tools to the network and to DNS rebinding.\",\"severity\":\"high\",\"target\":\"agent.py\",\"line\":1,\"evidence\":\"\",\"remediation\":\"\",\"cwe\":[\"CWE-1327\",\"CWE-306\"],\"owasp_agentic\":[\"ASI02\",\"ASI04\"],\"owasp_mcp\":[\"MCP07\"],\"mitre_atlas\":[],\"eu_ai_act\":[\"Art. 14\",\"Art. 15\"],\"help_uri\":\"https://remmap.com/tools#rule-mcp029\",\"metadata\":{}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_TRC033_CostRepeatedCallsNoProgress",
+    "expected": false,
+    "body": "{\"rule_id\":\"TRC033\",\"scanner\":\"cost_anomalies\",\"title\":\"Expensive AI Calls Repeat Without Progress\",\"message\":\"3 expensive AI calls repeated without recorded progress (USD 0.60, 0 tokens).\",\"severity\":\"medium\",\"target\":\"agent_trace.jsonl\",\"line\":9,\"evidence\":\"\",\"remediation\":\"Stop retrying when calls make no progress. Cache results and require a changed strategy or human review.\",\"cwe\":[\"CWE-835\",\"CWE-400\"],\"owasp_agentic\":[\"ASI02\"],\"owasp_mcp\":[],\"mitre_atlas\":[],\"eu_ai_act\":[],\"help_uri\":\"https://remmap.com/tools#rule-trc033\",\"metadata\":{\"calls\":3,\"cost_usd\":0.6,\"tokens\":0,\"baselined\":true}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_TRC033_CostRepeatedCallsNoProgress",
+    "expected": false,
+    "body": "{\"rule\":{\"id\":\"TRC033\"},\"event\":{\"module\":\"other\"}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_TRC034_CostUnboundedFanout",
+    "expected": true,
+    "body": "{\"rule_id\":\"TRC034\",\"scanner\":\"cost_anomalies\",\"title\":\"Unbounded AI Model or Tool Fan-Out\",\"message\":\"One parent started 20 AI calls (USD 6.00, 0 tokens) without a recorded fan-out or spending limit.\",\"severity\":\"high\",\"target\":\"agent_trace.jsonl\",\"line\":30,\"evidence\":\"\",\"remediation\":\"Cap the number of calls before starting them and enforce a total spending budget for the request or session.\",\"cwe\":[\"CWE-770\"],\"owasp_agentic\":[\"ASI02\"],\"owasp_mcp\":[],\"mitre_atlas\":[],\"eu_ai_act\":[],\"help_uri\":\"https://remmap.com/tools#rule-trc034\",\"metadata\":{\"calls\":20,\"cost_usd\":6.0,\"tokens\":0}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_TRC034_CostUnboundedFanout",
+    "expected": true,
+    "body": "{\"class_uid\":2001,\"class_name\":\"Security Finding\",\"category_uid\":2,\"category_name\":\"Findings\",\"activity_id\":1,\"activity_name\":\"Create\",\"type_uid\":200101,\"type_name\":\"Security Finding: Create\",\"severity_id\":4,\"severity\":\"High\",\"status_id\":1,\"status\":\"New\",\"time\":1798842077473,\"time_dt\":\"2027-01-01T22:21:17.473Z\",\"metadata\":{\"version\":\"1.3.0\",\"uid\":\"d8b21176cdeb57f12661f04adbf478d5\",\"product\":{\"name\":\"RemMap\",\"vendor_name\":\"RemMap\",\"version\":\"0.28.4\",\"uid\":\"remmap\"}},\"analytic\":{\"name\":\"TRC034\",\"uid\":\"TRC034\",\"type_id\":1,\"type\":\"Rule\",\"category\":\"cost_anomalies\"},\"finding\":{\"uid\":\"d8b21176cdeb57f12661f04adbf478d5\",\"title\":\"Unbounded AI Model or Tool Fan-Out\",\"desc\":\"One parent started 20 AI calls (USD 6.00, 0 tokens) without a recorded fan-out or spending limit.\",\"src_url\":\"https://remmap.com/tools#rule-trc034\",\"types\":[\"OWASP Agentic Top 10: ASI02\",\"CWE-770\"]},\"resources\":[{\"name\":\"agent_trace.jsonl\",\"uid\":\"agent_trace.jsonl:30\",\"type\":\"cost_anomalies\"}],\"remediation\":{\"desc\":\"Cap the number of calls before starting them and enforce a total spending budget for the request or session.\"},\"unmapped\":{\"scanner\":\"cost_anomalies\",\"line\":30,\"evidence\":\"\",\"cwe\":[\"CWE-770\"],\"owasp_agentic\":[\"ASI02\"],\"owasp_mcp\":[]}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_TRC034_CostUnboundedFanout",
+    "expected": true,
+    "body": "{\"@timestamp\":\"2027-01-01T22:21:18.346327Z\",\"ecs\":{\"version\":\"8.11.0\"},\"event\":{\"kind\":\"alert\",\"category\":[\"configuration\"],\"type\":[\"info\"],\"module\":\"remmap\",\"action\":\"remmap.scan\",\"severity\":4},\"rule\":{\"id\":\"TRC034\",\"name\":\"Unbounded AI Model or Tool Fan-Out\",\"category\":\"cost_anomalies\",\"reference\":\"https://remmap.com/tools#rule-trc034\"},\"file\":{\"path\":\"agent_trace.jsonl\",\"line\":30},\"message\":\"One parent started 20 AI calls (USD 6.00, 0 tokens) without a recorded fan-out or spending limit.\",\"labels\":{\"remmap_scanner\":\"cost_anomalies\"},\"remmap\":{\"version\":\"0.28.4\",\"scanner\":\"cost_anomalies\",\"severity\":\"high\",\"evidence\":\"\",\"remediation\":\"Cap the number of calls before starting them and enforce a total spending budget for the request or session.\",\"fingerprint\":\"9e6c909260fdf4d8\",\"cwe\":[\"CWE-770\"],\"owasp_agentic\":[\"ASI02\"],\"owasp_mcp\":[],\"mitre_atlas\":[]}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_TRC034_CostUnboundedFanout",
+    "expected": true,
+    "body": "{\"timestamp\":\"2027-01-01T22:22:46Z\",\"sourcetype\":\"remmap:sarif\",\"scanner_vendor\":\"RemMap\",\"scanner_tool\":\"RemMap\",\"scanner_version\":\"0.28.4\",\"rule_id\":\"TRC034\",\"rule_name\":\"TRC034\",\"severity\":\"high\",\"sarif_level\":\"error\",\"file_path\":\"agent_trace.jsonl\",\"line\":30,\"message\":\"Unbounded AI Model or Tool Fan-Out: One parent started 20 AI calls (USD 6.00, 0 tokens) without a recorded fan-out or spending limit.\"}",
+    "response": null
+  },
+  {
+    "notice": "Agent_TRC034_CostUnboundedFanout",
+    "expected": true,
+    "body": "{\"@timestamp\":\"2027-01-01T22:22:46Z\",\"event\":{\"kind\":\"alert\",\"category\":[\"vulnerability\"],\"type\":[\"info\"],\"module\":\"remmap_ai_security\",\"dataset\":\"remmap_ai_security.sarif_findings\",\"severity\":80},\"rule\":{\"id\":\"TRC034\",\"name\":\"TRC034\",\"ruleset\":\"RemMap\",\"category\":\"ai-security\"},\"vulnerability\":{\"severity\":\"high\",\"description\":\"Unbounded AI Model or Tool Fan-Out: One parent started 20 AI calls (USD 6.00, 0 tokens) without a recorded fan-out or spending limit.\",\"scanner\":{\"vendor\":\"RemMap\"}},\"file\":{\"path\":\"agent_trace.jsonl\"},\"remmap\":{\"sarif\":{\"line\":30,\"tool_version\":\"0.28.4\"}}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_TRC034_CostUnboundedFanout",
+    "expected": true,
+    "body": "{}",
+    "response": "{\"rule_id\":\"TRC034\",\"scanner\":\"cost_anomalies\",\"title\":\"Unbounded AI Model or Tool Fan-Out\",\"message\":\"One parent started 20 AI calls (USD 6.00, 0 tokens) without a recorded fan-out or spending limit.\",\"severity\":\"high\",\"target\":\"agent_trace.jsonl\",\"line\":30,\"evidence\":\"\",\"remediation\":\"Cap the number of calls before starting them and enforce a total spending budget for the request or session.\",\"cwe\":[\"CWE-770\"],\"owasp_agentic\":[\"ASI02\"],\"owasp_mcp\":[],\"mitre_atlas\":[],\"eu_ai_act\":[],\"help_uri\":\"https://remmap.com/tools#rule-trc034\",\"metadata\":{\"calls\":20,\"cost_usd\":6.0,\"tokens\":0}}"
+  },
+  {
+    "notice": "Agent_TRC034_CostUnboundedFanout",
+    "expected": false,
+    "body": "{\"rule_id\":\"MCP029\",\"scanner\":\"mcp\",\"title\":\"HTTP MCP Server Bound to All Network Interfaces Without Auth or Host/Origin Validation\",\"message\":\"An HTTP, SSE, or Streamable HTTP MCP server listens on every network interface (0.0.0.0, ::, an empty host, or a default of all interfaces) and either requires no authentication or does not validate Host/Origin headers, exposing agent tools to the network and to DNS rebinding.\",\"severity\":\"high\",\"target\":\"agent.py\",\"line\":1,\"evidence\":\"\",\"remediation\":\"\",\"cwe\":[\"CWE-1327\",\"CWE-306\"],\"owasp_agentic\":[\"ASI02\",\"ASI04\"],\"owasp_mcp\":[\"MCP07\"],\"mitre_atlas\":[],\"eu_ai_act\":[\"Art. 14\",\"Art. 15\"],\"help_uri\":\"https://remmap.com/tools#rule-mcp029\",\"metadata\":{}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_TRC034_CostUnboundedFanout",
+    "expected": false,
+    "body": "{\"rule_id\":\"TRC034\",\"scanner\":\"cost_anomalies\",\"title\":\"Unbounded AI Model or Tool Fan-Out\",\"message\":\"One parent started 20 AI calls (USD 6.00, 0 tokens) without a recorded fan-out or spending limit.\",\"severity\":\"high\",\"target\":\"agent_trace.jsonl\",\"line\":30,\"evidence\":\"\",\"remediation\":\"Cap the number of calls before starting them and enforce a total spending budget for the request or session.\",\"cwe\":[\"CWE-770\"],\"owasp_agentic\":[\"ASI02\"],\"owasp_mcp\":[],\"mitre_atlas\":[],\"eu_ai_act\":[],\"help_uri\":\"https://remmap.com/tools#rule-trc034\",\"metadata\":{\"calls\":20,\"cost_usd\":6.0,\"tokens\":0,\"baselined\":true}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_TRC034_CostUnboundedFanout",
+    "expected": false,
+    "body": "{\"rule\":{\"id\":\"TRC034\"},\"event\":{\"module\":\"other\"}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_TRC035_CostUntrustedSpendingControl",
+    "expected": true,
+    "body": "{\"rule_id\":\"TRC035\",\"scanner\":\"cost_anomalies\",\"title\":\"Untrusted Input Controls AI Spending\",\"message\":\"Recorded AI call allowed untrusted input to control spending parameters: max_tokens.\",\"severity\":\"high\",\"target\":\"agent_trace.jsonl\",\"line\":31,\"evidence\":\"\",\"remediation\":\"Clamp numeric spending parameters to server-defined limits and restrict model selection to a server-side allowlist.\",\"cwe\":[\"CWE-20\",\"CWE-770\"],\"owasp_agentic\":[\"ASI02\"],\"owasp_mcp\":[],\"mitre_atlas\":[],\"eu_ai_act\":[],\"help_uri\":\"https://remmap.com/tools#rule-trc035\",\"metadata\":{\"parameters\":[\"max_tokens\"]}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_TRC035_CostUntrustedSpendingControl",
+    "expected": true,
+    "body": "{\"class_uid\":2001,\"class_name\":\"Security Finding\",\"category_uid\":2,\"category_name\":\"Findings\",\"activity_id\":1,\"activity_name\":\"Create\",\"type_uid\":200101,\"type_name\":\"Security Finding: Create\",\"severity_id\":4,\"severity\":\"High\",\"status_id\":1,\"status\":\"New\",\"time\":1798842077473,\"time_dt\":\"2027-01-01T22:21:17.473Z\",\"metadata\":{\"version\":\"1.3.0\",\"uid\":\"bcb707ec81d69a3501a80f94cc91de3d\",\"product\":{\"name\":\"RemMap\",\"vendor_name\":\"RemMap\",\"version\":\"0.28.4\",\"uid\":\"remmap\"}},\"analytic\":{\"name\":\"TRC035\",\"uid\":\"TRC035\",\"type_id\":1,\"type\":\"Rule\",\"category\":\"cost_anomalies\"},\"finding\":{\"uid\":\"bcb707ec81d69a3501a80f94cc91de3d\",\"title\":\"Untrusted Input Controls AI Spending\",\"desc\":\"Recorded AI call allowed untrusted input to control spending parameters: max_tokens.\",\"src_url\":\"https://remmap.com/tools#rule-trc035\",\"types\":[\"OWASP Agentic Top 10: ASI02\",\"CWE-20\",\"CWE-770\"]},\"resources\":[{\"name\":\"agent_trace.jsonl\",\"uid\":\"agent_trace.jsonl:31\",\"type\":\"cost_anomalies\"}],\"remediation\":{\"desc\":\"Clamp numeric spending parameters to server-defined limits and restrict model selection to a server-side allowlist.\"},\"unmapped\":{\"scanner\":\"cost_anomalies\",\"line\":31,\"evidence\":\"\",\"cwe\":[\"CWE-20\",\"CWE-770\"],\"owasp_agentic\":[\"ASI02\"],\"owasp_mcp\":[]}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_TRC035_CostUntrustedSpendingControl",
+    "expected": true,
+    "body": "{\"@timestamp\":\"2027-01-01T22:21:18.346327Z\",\"ecs\":{\"version\":\"8.11.0\"},\"event\":{\"kind\":\"alert\",\"category\":[\"configuration\"],\"type\":[\"info\"],\"module\":\"remmap\",\"action\":\"remmap.scan\",\"severity\":4},\"rule\":{\"id\":\"TRC035\",\"name\":\"Untrusted Input Controls AI Spending\",\"category\":\"cost_anomalies\",\"reference\":\"https://remmap.com/tools#rule-trc035\"},\"file\":{\"path\":\"agent_trace.jsonl\",\"line\":31},\"message\":\"Recorded AI call allowed untrusted input to control spending parameters: max_tokens.\",\"labels\":{\"remmap_scanner\":\"cost_anomalies\"},\"remmap\":{\"version\":\"0.28.4\",\"scanner\":\"cost_anomalies\",\"severity\":\"high\",\"evidence\":\"\",\"remediation\":\"Clamp numeric spending parameters to server-defined limits and restrict model selection to a server-side allowlist.\",\"fingerprint\":\"95686c75aaea66a6\",\"cwe\":[\"CWE-20\",\"CWE-770\"],\"owasp_agentic\":[\"ASI02\"],\"owasp_mcp\":[],\"mitre_atlas\":[]}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_TRC035_CostUntrustedSpendingControl",
+    "expected": true,
+    "body": "{\"timestamp\":\"2027-01-01T22:22:46Z\",\"sourcetype\":\"remmap:sarif\",\"scanner_vendor\":\"RemMap\",\"scanner_tool\":\"RemMap\",\"scanner_version\":\"0.28.4\",\"rule_id\":\"TRC035\",\"rule_name\":\"TRC035\",\"severity\":\"high\",\"sarif_level\":\"error\",\"file_path\":\"agent_trace.jsonl\",\"line\":31,\"message\":\"Untrusted Input Controls AI Spending: Recorded AI call allowed untrusted input to control spending parameters: max_tokens.\"}",
+    "response": null
+  },
+  {
+    "notice": "Agent_TRC035_CostUntrustedSpendingControl",
+    "expected": true,
+    "body": "{\"@timestamp\":\"2027-01-01T22:22:46Z\",\"event\":{\"kind\":\"alert\",\"category\":[\"vulnerability\"],\"type\":[\"info\"],\"module\":\"remmap_ai_security\",\"dataset\":\"remmap_ai_security.sarif_findings\",\"severity\":80},\"rule\":{\"id\":\"TRC035\",\"name\":\"TRC035\",\"ruleset\":\"RemMap\",\"category\":\"ai-security\"},\"vulnerability\":{\"severity\":\"high\",\"description\":\"Untrusted Input Controls AI Spending: Recorded AI call allowed untrusted input to control spending parameters: max_tokens.\",\"scanner\":{\"vendor\":\"RemMap\"}},\"file\":{\"path\":\"agent_trace.jsonl\"},\"remmap\":{\"sarif\":{\"line\":31,\"tool_version\":\"0.28.4\"}}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_TRC035_CostUntrustedSpendingControl",
+    "expected": true,
+    "body": "{}",
+    "response": "{\"rule_id\":\"TRC035\",\"scanner\":\"cost_anomalies\",\"title\":\"Untrusted Input Controls AI Spending\",\"message\":\"Recorded AI call allowed untrusted input to control spending parameters: max_tokens.\",\"severity\":\"high\",\"target\":\"agent_trace.jsonl\",\"line\":31,\"evidence\":\"\",\"remediation\":\"Clamp numeric spending parameters to server-defined limits and restrict model selection to a server-side allowlist.\",\"cwe\":[\"CWE-20\",\"CWE-770\"],\"owasp_agentic\":[\"ASI02\"],\"owasp_mcp\":[],\"mitre_atlas\":[],\"eu_ai_act\":[],\"help_uri\":\"https://remmap.com/tools#rule-trc035\",\"metadata\":{\"parameters\":[\"max_tokens\"]}}"
+  },
+  {
+    "notice": "Agent_TRC035_CostUntrustedSpendingControl",
+    "expected": false,
+    "body": "{\"rule_id\":\"MCP029\",\"scanner\":\"mcp\",\"title\":\"HTTP MCP Server Bound to All Network Interfaces Without Auth or Host/Origin Validation\",\"message\":\"An HTTP, SSE, or Streamable HTTP MCP server listens on every network interface (0.0.0.0, ::, an empty host, or a default of all interfaces) and either requires no authentication or does not validate Host/Origin headers, exposing agent tools to the network and to DNS rebinding.\",\"severity\":\"high\",\"target\":\"agent.py\",\"line\":1,\"evidence\":\"\",\"remediation\":\"\",\"cwe\":[\"CWE-1327\",\"CWE-306\"],\"owasp_agentic\":[\"ASI02\",\"ASI04\"],\"owasp_mcp\":[\"MCP07\"],\"mitre_atlas\":[],\"eu_ai_act\":[\"Art. 14\",\"Art. 15\"],\"help_uri\":\"https://remmap.com/tools#rule-mcp029\",\"metadata\":{}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_TRC035_CostUntrustedSpendingControl",
+    "expected": false,
+    "body": "{\"rule_id\":\"TRC035\",\"scanner\":\"cost_anomalies\",\"title\":\"Untrusted Input Controls AI Spending\",\"message\":\"Recorded AI call allowed untrusted input to control spending parameters: max_tokens.\",\"severity\":\"high\",\"target\":\"agent_trace.jsonl\",\"line\":31,\"evidence\":\"\",\"remediation\":\"Clamp numeric spending parameters to server-defined limits and restrict model selection to a server-side allowlist.\",\"cwe\":[\"CWE-20\",\"CWE-770\"],\"owasp_agentic\":[\"ASI02\"],\"owasp_mcp\":[],\"mitre_atlas\":[],\"eu_ai_act\":[],\"help_uri\":\"https://remmap.com/tools#rule-trc035\",\"metadata\":{\"parameters\":[\"max_tokens\"],\"baselined\":true}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_TRC035_CostUntrustedSpendingControl",
+    "expected": false,
+    "body": "{\"rule\":{\"id\":\"TRC035\"},\"event\":{\"module\":\"other\"}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_TRC037_CostTokenAmplification",
+    "expected": true,
+    "body": "{\"rule_id\":\"TRC037\",\"scanner\":\"cost_anomalies\",\"title\":\"AI Token Amplification Across Linked Calls\",\"message\":\"2000 output tokens fed 3 downstream model calls using 75000 input tokens (37.5 times amplification).\",\"severity\":\"medium\",\"target\":\"agent_trace.jsonl\",\"line\":35,\"evidence\":\"\",\"remediation\":\"Trim, summarize, or deduplicate context passed between model calls and limit repeated distribution of the same context.\",\"cwe\":[\"CWE-400\"],\"owasp_agentic\":[\"ASI02\"],\"owasp_mcp\":[],\"mitre_atlas\":[],\"eu_ai_act\":[],\"help_uri\":\"https://remmap.com/tools#rule-trc037\",\"metadata\":{\"source_output_tokens\":2000.0,\"downstream_input_tokens\":75000.0}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_TRC037_CostTokenAmplification",
+    "expected": true,
+    "body": "{\"class_uid\":2001,\"class_name\":\"Security Finding\",\"category_uid\":2,\"category_name\":\"Findings\",\"activity_id\":1,\"activity_name\":\"Create\",\"type_uid\":200101,\"type_name\":\"Security Finding: Create\",\"severity_id\":3,\"severity\":\"Medium\",\"status_id\":1,\"status\":\"New\",\"time\":1798842077473,\"time_dt\":\"2027-01-01T22:21:17.473Z\",\"metadata\":{\"version\":\"1.3.0\",\"uid\":\"dfedfff0cb29a917b4ffa98fa2e9af3d\",\"product\":{\"name\":\"RemMap\",\"vendor_name\":\"RemMap\",\"version\":\"0.28.4\",\"uid\":\"remmap\"}},\"analytic\":{\"name\":\"TRC037\",\"uid\":\"TRC037\",\"type_id\":1,\"type\":\"Rule\",\"category\":\"cost_anomalies\"},\"finding\":{\"uid\":\"dfedfff0cb29a917b4ffa98fa2e9af3d\",\"title\":\"AI Token Amplification Across Linked Calls\",\"desc\":\"2000 output tokens fed 3 downstream model calls using 75000 input tokens (37.5 times amplification).\",\"src_url\":\"https://remmap.com/tools#rule-trc037\",\"types\":[\"OWASP Agentic Top 10: ASI02\",\"CWE-400\"]},\"resources\":[{\"name\":\"agent_trace.jsonl\",\"uid\":\"agent_trace.jsonl:35\",\"type\":\"cost_anomalies\"}],\"remediation\":{\"desc\":\"Trim, summarize, or deduplicate context passed between model calls and limit repeated distribution of the same context.\"},\"unmapped\":{\"scanner\":\"cost_anomalies\",\"line\":35,\"evidence\":\"\",\"cwe\":[\"CWE-400\"],\"owasp_agentic\":[\"ASI02\"],\"owasp_mcp\":[]}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_TRC037_CostTokenAmplification",
+    "expected": true,
+    "body": "{\"@timestamp\":\"2027-01-01T22:21:18.346327Z\",\"ecs\":{\"version\":\"8.11.0\"},\"event\":{\"kind\":\"alert\",\"category\":[\"configuration\"],\"type\":[\"info\"],\"module\":\"remmap\",\"action\":\"remmap.scan\",\"severity\":3},\"rule\":{\"id\":\"TRC037\",\"name\":\"AI Token Amplification Across Linked Calls\",\"category\":\"cost_anomalies\",\"reference\":\"https://remmap.com/tools#rule-trc037\"},\"file\":{\"path\":\"agent_trace.jsonl\",\"line\":35},\"message\":\"2000 output tokens fed 3 downstream model calls using 75000 input tokens (37.5 times amplification).\",\"labels\":{\"remmap_scanner\":\"cost_anomalies\"},\"remmap\":{\"version\":\"0.28.4\",\"scanner\":\"cost_anomalies\",\"severity\":\"medium\",\"evidence\":\"\",\"remediation\":\"Trim, summarize, or deduplicate context passed between model calls and limit repeated distribution of the same context.\",\"fingerprint\":\"3bc4f67f36b56a8f\",\"cwe\":[\"CWE-400\"],\"owasp_agentic\":[\"ASI02\"],\"owasp_mcp\":[],\"mitre_atlas\":[]}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_TRC037_CostTokenAmplification",
+    "expected": true,
+    "body": "{\"timestamp\":\"2027-01-01T22:22:46Z\",\"sourcetype\":\"remmap:sarif\",\"scanner_vendor\":\"RemMap\",\"scanner_tool\":\"RemMap\",\"scanner_version\":\"0.28.4\",\"rule_id\":\"TRC037\",\"rule_name\":\"TRC037\",\"severity\":\"medium\",\"sarif_level\":\"warning\",\"file_path\":\"agent_trace.jsonl\",\"line\":35,\"message\":\"AI Token Amplification Across Linked Calls: 2000 output tokens fed 3 downstream model calls using 75000 input tokens (37.5 times amplification).\"}",
+    "response": null
+  },
+  {
+    "notice": "Agent_TRC037_CostTokenAmplification",
+    "expected": true,
+    "body": "{\"@timestamp\":\"2027-01-01T22:22:46Z\",\"event\":{\"kind\":\"alert\",\"category\":[\"vulnerability\"],\"type\":[\"info\"],\"module\":\"remmap_ai_security\",\"dataset\":\"remmap_ai_security.sarif_findings\",\"severity\":50},\"rule\":{\"id\":\"TRC037\",\"name\":\"TRC037\",\"ruleset\":\"RemMap\",\"category\":\"ai-security\"},\"vulnerability\":{\"severity\":\"medium\",\"description\":\"AI Token Amplification Across Linked Calls: 2000 output tokens fed 3 downstream model calls using 75000 input tokens (37.5 times amplification).\",\"scanner\":{\"vendor\":\"RemMap\"}},\"file\":{\"path\":\"agent_trace.jsonl\"},\"remmap\":{\"sarif\":{\"line\":35,\"tool_version\":\"0.28.4\"}}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_TRC037_CostTokenAmplification",
+    "expected": true,
+    "body": "{}",
+    "response": "{\"rule_id\":\"TRC037\",\"scanner\":\"cost_anomalies\",\"title\":\"AI Token Amplification Across Linked Calls\",\"message\":\"2000 output tokens fed 3 downstream model calls using 75000 input tokens (37.5 times amplification).\",\"severity\":\"medium\",\"target\":\"agent_trace.jsonl\",\"line\":35,\"evidence\":\"\",\"remediation\":\"Trim, summarize, or deduplicate context passed between model calls and limit repeated distribution of the same context.\",\"cwe\":[\"CWE-400\"],\"owasp_agentic\":[\"ASI02\"],\"owasp_mcp\":[],\"mitre_atlas\":[],\"eu_ai_act\":[],\"help_uri\":\"https://remmap.com/tools#rule-trc037\",\"metadata\":{\"source_output_tokens\":2000.0,\"downstream_input_tokens\":75000.0}}"
+  },
+  {
+    "notice": "Agent_TRC037_CostTokenAmplification",
+    "expected": false,
+    "body": "{\"rule_id\":\"MCP029\",\"scanner\":\"mcp\",\"title\":\"HTTP MCP Server Bound to All Network Interfaces Without Auth or Host/Origin Validation\",\"message\":\"An HTTP, SSE, or Streamable HTTP MCP server listens on every network interface (0.0.0.0, ::, an empty host, or a default of all interfaces) and either requires no authentication or does not validate Host/Origin headers, exposing agent tools to the network and to DNS rebinding.\",\"severity\":\"high\",\"target\":\"agent.py\",\"line\":1,\"evidence\":\"\",\"remediation\":\"\",\"cwe\":[\"CWE-1327\",\"CWE-306\"],\"owasp_agentic\":[\"ASI02\",\"ASI04\"],\"owasp_mcp\":[\"MCP07\"],\"mitre_atlas\":[],\"eu_ai_act\":[\"Art. 14\",\"Art. 15\"],\"help_uri\":\"https://remmap.com/tools#rule-mcp029\",\"metadata\":{}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_TRC037_CostTokenAmplification",
+    "expected": false,
+    "body": "{\"rule_id\":\"TRC037\",\"scanner\":\"cost_anomalies\",\"title\":\"AI Token Amplification Across Linked Calls\",\"message\":\"2000 output tokens fed 3 downstream model calls using 75000 input tokens (37.5 times amplification).\",\"severity\":\"medium\",\"target\":\"agent_trace.jsonl\",\"line\":35,\"evidence\":\"\",\"remediation\":\"Trim, summarize, or deduplicate context passed between model calls and limit repeated distribution of the same context.\",\"cwe\":[\"CWE-400\"],\"owasp_agentic\":[\"ASI02\"],\"owasp_mcp\":[],\"mitre_atlas\":[],\"eu_ai_act\":[],\"help_uri\":\"https://remmap.com/tools#rule-trc037\",\"metadata\":{\"source_output_tokens\":2000.0,\"downstream_input_tokens\":75000.0,\"baselined\":true}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_TRC037_CostTokenAmplification",
+    "expected": false,
+    "body": "{\"rule\":{\"id\":\"TRC037\"},\"event\":{\"module\":\"other\"}}",
+    "response": null
+  }
+]
