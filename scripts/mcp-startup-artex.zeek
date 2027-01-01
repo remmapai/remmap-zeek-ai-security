@@ -12,12 +12,16 @@ export {
 
     redef enum Notice::Type += {
         ## MCP SDK v2 Server Uses Legacy Protocol Entry Point (MCP043).
+        ## MITRE ATLAS: AML.T0132. MITRE ATT&CK: T1595, T1190.
         Agent_MCP043_McpLegacyProtocolEntryPoint,
         ## MCP Bulk Environment Transmission Finding (MCP044).
+        ## MITRE ATLAS: AML.T0086, AML.T0083. MITRE ATT&CK: T1567.
         Agent_MCP044_McpEnvironmentFindings,
         ## MCP Server Runtime Sends Environment Values Externally (MCP044).
+        ## MITRE ATLAS: AML.T0083, AML.T0025. MITRE ATT&CK: T1567, T1552.
         McpRuntimeEnvironmentEgress,
         ## ARTEX Step-Marked Probes, Files, or Accounts (PaloAltoNetworks).
+        ## MITRE ATLAS: AML.T0116, AML.T0006. MITRE ATT&CK: T1595.
         ArtexNamedSteps,
     };
 }

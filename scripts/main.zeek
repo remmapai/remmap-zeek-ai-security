@@ -23,16 +23,22 @@ export {
     ## Notice types raised across all six RemMap detection modules.
     redef enum Notice::Type += {
         ## MCP traffic observed over unencrypted plaintext HTTP.
+        ## MITRE ATLAS: AML.T0132. MITRE ATT&CK: T1040.
         MCP_Unencrypted_HTTP,
         ## Internal host communicating with an external, unapproved MCP endpoint.
+        ## MITRE ATLAS: AML.T0118.001, AML.T0025. MITRE ATT&CK: T1071.001.
         MCP_External_Endpoint,
         ## Internal host discovering an external A2A Agent Card (/.well-known/agent.json).
+        ## MITRE ATLAS: AML.T0084, AML.T0118.001. MITRE ATT&CK: T1199.
         A2A_External_Discovery,
         ## A2A task or message request sent over unencrypted plaintext HTTP.
+        ## MITRE ATLAS: AML.T0132, AML.T0118.001. MITRE ATT&CK: T1040.
         A2A_Unencrypted_Task,
         ## Unapproved egress to an external LLM / AI API provider.
+        ## MITRE ATLAS: AML.T0025. MITRE ATT&CK: T1567.
         Shadow_AI_Egress,
         ## Burst of unapproved LLM / AI API sessions from a single source IP.
+        ## MITRE ATLAS: AML.T0025. MITRE ATT&CK: T1567.
         Shadow_AI_Burst_Egress,
         ## DNS query with an unusually long, high-entropy subdomain label.
         DNS_High_Entropy_Label,
@@ -53,16 +59,22 @@ export {
         ## Plaintext API key or access token observed in unencrypted HTTP traffic.
         Cred_Plaintext_API_Key_HTTP,
         ## Rapid HTTP burst from a single source cycling through multiple distinct tool/User-Agent families (AOF behavioral tempo).
+        ## MITRE ATLAS: AML.T0116, AML.T0006.002. MITRE ATT&CK: T1595.
         AOF_Tool_Family_Burst,
         ## HTTP exploitation probe targeting internet-facing AI platforms (Ray, Langflow, LiteLLM, Dify, Flowise).
+        ## MITRE ATLAS: AML.T0049, AML.T0116. MITRE ATT&CK: T1595.002, T1190.
         AOF_AI_Platform_Exploit_Probe,
         ## Explicit Agentic Offensive Framework (ARTEX, HexStrike, CyberStrikeAI, PentAGI, Strix) artifact in HTTP headers or URI.
+        ## MITRE ATLAS: AML.T0116, AML.T0006.002. MITRE ATT&CK: T1595.
         AOF_Framework_Artifact,
         ## Low severity: self-declared ARTEX assessment label; not proof of authorization.
+        ## MITRE ATLAS: AML.T0116, AML.T0006.002. MITRE ATT&CK: T1595.
         AOF_ARTEX_Assessment,
         ## Medium severity: ARTEX run marker inside a browser User-Agent.
+        ## MITRE ATLAS: AML.T0116, AML.T0006.002. MITRE ATT&CK: T1595.
         AOF_ARTEX_Browser_User_Agent,
         ## High severity: ARTEX User-Agent observed contacting Docker APIs.
+        ## MITRE ATLAS: AML.T0116, AML.T0006.002. MITRE ATT&CK: T1595.
         AOF_ARTEX_Docker_User_Agent,
     };
 

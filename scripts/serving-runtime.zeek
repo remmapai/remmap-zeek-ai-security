@@ -12,10 +12,13 @@ export {
 
     redef enum Notice::Type += {
         ## Agent Framework Runs Generated Code Without Isolation (A2A030).
+        ## MITRE ATLAS: AML.T0050, AML.T0102. MITRE ATT&CK: T1059, T1059.004.
         FrameworkLocalCodeExecution,
         ## LiteLLM Allows Unverified Requests During Database Outage (GWY007).
+        ## MITRE ATLAS: AML.T0132, AML.T0040. MITRE ATT&CK: T1190.
         LitellmRuntimeAuthFailOpen,
         ## Ollama Starts with Universal Browser Origin Access (MDL043).
+        ## MITRE ATLAS: AML.T0132, AML.T0040. MITRE ATT&CK: T1190.
         OllamaRuntimeWildcardOrigins,
         ## vLLM Starts with Automatic Prefix Caching Disabled (OPT028).
         VllmRuntimePrefixCacheDisabled,

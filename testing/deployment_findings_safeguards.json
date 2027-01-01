@@ -1,0 +1,770 @@
+[
+  {
+    "notice": "Agent_MCP045_McpNonlocalSchemaReference",
+    "expected": true,
+    "body": "{\"rule_id\":\"MCP045\",\"scanner\":\"mcp\",\"title\":\"MCP Tool Schema Uses a Non-Local $ref\",\"message\":\"An MCP tool inputSchema or outputSchema contains a $ref that points outside the schema document: an http(s) URL, a file URL, an absolute path, or a parent-directory traversal. A client that resolves such references can be made to read local files or contact internal hosts while listing tools, before any tool call is approved.\",\"severity\":\"high\",\"target\":\"agent-config.json\",\"line\":1,\"evidence\":\"\",\"remediation\":\"Use only local JSON Pointer references (starting with #) in MCP tool schemas, or inline the referenced definitions. Configure clients to reject remote and file reference resolution.\",\"cwe\":[\"CWE-918\",\"CWE-22\"],\"owasp_agentic\":[\"ASI02\"],\"owasp_mcp\":[\"MCP05\"],\"mitre_atlas\":[],\"eu_ai_act\":[],\"help_uri\":\"https://remmap.com/tools#rule-mcp045\",\"metadata\":{}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_MCP045_McpNonlocalSchemaReference",
+    "expected": true,
+    "body": "{\"class_uid\":2001,\"class_name\":\"Security Finding\",\"category_uid\":2,\"category_name\":\"Findings\",\"activity_id\":1,\"activity_name\":\"Create\",\"type_uid\":200101,\"type_name\":\"Security Finding: Create\",\"severity_id\":4,\"severity\":\"High\",\"status_id\":1,\"status\":\"New\",\"time\":1798675200000,\"time_dt\":\"2026-12-31T00:00:00.000Z\",\"metadata\":{\"version\":\"1.3.0\",\"uid\":\"ab07e6c75d15ecf362de6ffccc28e319\",\"product\":{\"name\":\"RemMap\",\"vendor_name\":\"RemMap\",\"version\":\"0.28.4\",\"uid\":\"remmap\"}},\"analytic\":{\"name\":\"MCP045\",\"uid\":\"MCP045\",\"type_id\":1,\"type\":\"Rule\",\"category\":\"mcp\"},\"finding\":{\"uid\":\"ab07e6c75d15ecf362de6ffccc28e319\",\"title\":\"MCP Tool Schema Uses a Non-Local $ref\",\"desc\":\"An MCP tool inputSchema or outputSchema contains a $ref that points outside the schema document: an http(s) URL, a file URL, an absolute path, or a parent-directory traversal. A client that resolves such references can be made to read local files or contact internal hosts while listing tools, before any tool call is approved.\",\"src_url\":\"\",\"types\":[\"OWASP Agentic Top 10: ASI02\",\"OWASP MCP Top 10: MCP05\",\"CWE-918\",\"CWE-22\"]},\"resources\":[{\"name\":\"agent-config.json\",\"uid\":\"agent-config.json:1\",\"type\":\"mcp\"}],\"remediation\":{\"desc\":\"Use only local JSON Pointer references (starting with #) in MCP tool schemas, or inline the referenced definitions. Configure clients to reject remote and file reference resolution.\"},\"unmapped\":{\"scanner\":\"mcp\",\"line\":1,\"evidence\":\"\",\"cwe\":[\"CWE-918\",\"CWE-22\"],\"owasp_agentic\":[\"ASI02\"],\"owasp_mcp\":[\"MCP05\"]}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_MCP045_McpNonlocalSchemaReference",
+    "expected": true,
+    "body": "{\"@timestamp\":\"2027-01-01T04:27:12.741749Z\",\"ecs\":{\"version\":\"8.11.0\"},\"event\":{\"kind\":\"alert\",\"category\":[\"configuration\"],\"type\":[\"info\"],\"module\":\"remmap\",\"action\":\"remmap.scan\",\"severity\":4},\"rule\":{\"id\":\"MCP045\",\"name\":\"MCP Tool Schema Uses a Non-Local $ref\",\"category\":\"mcp\",\"reference\":\"https://remmap.com/tools#rule-mcp045\"},\"file\":{\"path\":\"agent-config.json\",\"line\":1},\"message\":\"An MCP tool inputSchema or outputSchema contains a $ref that points outside the schema document: an http(s) URL, a file URL, an absolute path, or a parent-directory traversal. A client that resolves such references can be made to read local files or contact internal hosts while listing tools, before any tool call is approved.\",\"labels\":{\"remmap_scanner\":\"mcp\"},\"remmap\":{\"version\":\"0.28.4\",\"scanner\":\"mcp\",\"severity\":\"high\",\"evidence\":\"\",\"remediation\":\"Use only local JSON Pointer references (starting with #) in MCP tool schemas, or inline the referenced definitions. Configure clients to reject remote and file reference resolution.\",\"fingerprint\":\"748880d41d480af9\",\"cwe\":[\"CWE-918\",\"CWE-22\"],\"owasp_agentic\":[\"ASI02\"],\"owasp_mcp\":[\"MCP05\"],\"mitre_atlas\":[]}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_MCP045_McpNonlocalSchemaReference",
+    "expected": true,
+    "body": "{\"class_uid\":2004,\"class_name\":\"Detection Finding\",\"category_uid\":2,\"category_name\":\"Findings\",\"activity_id\":1,\"activity_name\":\"Create\",\"type_uid\":200401,\"time\":1798723083770,\"severity_id\":4,\"severity\":\"High\",\"message\":\"An MCP tool inputSchema or outputSchema contains a $ref that points outside the schema document: an http(s) URL, a file URL, an absolute path, or a parent-directory traversal. A client that resolves such references can be made to read local files or contact internal hosts while listing tools, before any tool call is approved.\",\"metadata\":{\"version\":\"1.3.0\",\"product\":{\"name\":\"RemMap Watch\",\"vendor_name\":\"RemMap\",\"version\":\"0.28.2\"}},\"device\":{\"hostname\":\"test-host.example\",\"os\":{\"name\":\"Darwin\",\"type\":\"arm64\"}},\"finding_info\":{\"uid\":\"MCP045\",\"title\":\"MCP Tool Schema Uses a Non-Local $ref\",\"desc\":\"Agent security finding\"},\"resources\":[{\"name\":\"agent.py\",\"type\":\"ai_artifact\"}],\"unmapped\":{\"remmap.event_category\":\"security_rule_findings\",\"mitre_atlas\":[],\"owasp\":[],\"otel_genai\":{}}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_MCP045_McpNonlocalSchemaReference",
+    "expected": true,
+    "body": "{\"@timestamp\":\"2026-12-31T13:18:03.770483Z\",\"ecs\":{\"version\":\"8.11.0\"},\"event\":{\"kind\":\"event\",\"category\":[\"configuration\"],\"type\":[\"change\"],\"module\":\"remmap.watch\",\"action\":\"Create\",\"severity\":4},\"rule\":{\"id\":\"MCP045\",\"name\":\"MCP Tool Schema Uses a Non-Local $ref\"},\"message\":\"An MCP tool inputSchema or outputSchema contains a $ref that points outside the schema document: an http(s) URL, a file URL, an absolute path, or a parent-directory traversal. A client that resolves such references can be made to read local files or contact internal hosts while listing tools, before any tool call is approved.\",\"remmap\":{\"watch_category\":null,\"severity\":\"High\",\"ocsf_class_uid\":2004,\"details\":{\"remmap.event_category\":\"security_rule_findings\",\"mitre_atlas\":[],\"owasp\":[],\"otel_genai\":{}}}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_MCP045_McpNonlocalSchemaReference",
+    "expected": true,
+    "body": "{\"timestamp\":\"2026-12-31T13:18:03Z\",\"sourcetype\":\"remmap:sarif\",\"scanner_vendor\":\"RemMap\",\"scanner_tool\":\"RemMap\",\"scanner_version\":\"0.28.2\",\"rule_id\":\"MCP045\",\"rule_name\":\"MCP045\",\"severity\":\"high\",\"sarif_level\":\"error\",\"file_path\":\"agent.py\",\"line\":1,\"message\":\"MCP Tool Schema Uses a Non-Local $ref: An MCP tool inputSchema or outputSchema contains a $ref that points outside the schema document: an http(s) URL, a file URL, an absolute path, or a parent-directory traversal. A client that resolves such references can be made to read local files or contact internal hosts while listing tools, before any tool call is approved.\"}",
+    "response": null
+  },
+  {
+    "notice": "Agent_MCP045_McpNonlocalSchemaReference",
+    "expected": true,
+    "body": "{\"@timestamp\":\"2026-12-31T13:18:03Z\",\"event\":{\"kind\":\"alert\",\"category\":[\"vulnerability\"],\"type\":[\"info\"],\"module\":\"remmap_ai_security\",\"dataset\":\"remmap_ai_security.sarif_findings\",\"severity\":80},\"rule\":{\"id\":\"MCP045\",\"name\":\"MCP045\",\"ruleset\":\"RemMap\",\"category\":\"ai-security\"},\"vulnerability\":{\"severity\":\"high\",\"description\":\"MCP Tool Schema Uses a Non-Local $ref: An MCP tool inputSchema or outputSchema contains a $ref that points outside the schema document: an http(s) URL, a file URL, an absolute path, or a parent-directory traversal. A client that resolves such references can be made to read local files or contact internal hosts while listing tools, before any tool call is approved.\",\"scanner\":{\"vendor\":\"RemMap\"}},\"file\":{\"path\":\"agent.py\"},\"remmap\":{\"sarif\":{\"line\":1,\"tool_version\":\"0.28.2\"}}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_MCP045_McpNonlocalSchemaReference",
+    "expected": true,
+    "body": "{}",
+    "response": "{\"rule_id\":\"MCP045\",\"scanner\":\"mcp\",\"title\":\"MCP Tool Schema Uses a Non-Local $ref\",\"message\":\"An MCP tool inputSchema or outputSchema contains a $ref that points outside the schema document: an http(s) URL, a file URL, an absolute path, or a parent-directory traversal. A client that resolves such references can be made to read local files or contact internal hosts while listing tools, before any tool call is approved.\",\"severity\":\"high\",\"target\":\"agent-config.json\",\"line\":1,\"evidence\":\"\",\"remediation\":\"Use only local JSON Pointer references (starting with #) in MCP tool schemas, or inline the referenced definitions. Configure clients to reject remote and file reference resolution.\",\"cwe\":[\"CWE-918\",\"CWE-22\"],\"owasp_agentic\":[\"ASI02\"],\"owasp_mcp\":[\"MCP05\"],\"mitre_atlas\":[],\"eu_ai_act\":[],\"help_uri\":\"https://remmap.com/tools#rule-mcp045\",\"metadata\":{}}"
+  },
+  {
+    "notice": "Agent_MCP045_McpNonlocalSchemaReference",
+    "expected": false,
+    "body": "{\"rule_id\":\"MCP029\",\"scanner\":\"mcp\",\"title\":\"HTTP MCP Server Bound to All Network Interfaces Without Auth or Host/Origin Validation\",\"message\":\"An HTTP, SSE, or Streamable HTTP MCP server listens on every network interface (0.0.0.0, ::, an empty host, or a default of all interfaces) and either requires no authentication or does not validate Host/Origin headers, exposing agent tools to the network and to DNS rebinding.\",\"severity\":\"high\",\"target\":\"agent.py\",\"line\":1,\"evidence\":\"\",\"remediation\":\"\",\"cwe\":[\"CWE-1327\",\"CWE-306\"],\"owasp_agentic\":[\"ASI02\",\"ASI04\"],\"owasp_mcp\":[\"MCP07\"],\"mitre_atlas\":[],\"eu_ai_act\":[\"Art. 14\",\"Art. 15\"],\"help_uri\":\"https://remmap.com/tools#rule-mcp029\",\"metadata\":{}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_MCP045_McpNonlocalSchemaReference",
+    "expected": false,
+    "body": "{\"rule_id\":\"MCP045\",\"scanner\":\"mcp\",\"title\":\"MCP Tool Schema Uses a Non-Local $ref\",\"message\":\"An MCP tool inputSchema or outputSchema contains a $ref that points outside the schema document: an http(s) URL, a file URL, an absolute path, or a parent-directory traversal. A client that resolves such references can be made to read local files or contact internal hosts while listing tools, before any tool call is approved.\",\"severity\":\"high\",\"target\":\"agent-config.json\",\"line\":1,\"evidence\":\"\",\"remediation\":\"Use only local JSON Pointer references (starting with #) in MCP tool schemas, or inline the referenced definitions. Configure clients to reject remote and file reference resolution.\",\"cwe\":[\"CWE-918\",\"CWE-22\"],\"owasp_agentic\":[\"ASI02\"],\"owasp_mcp\":[\"MCP05\"],\"mitre_atlas\":[],\"eu_ai_act\":[],\"help_uri\":\"https://remmap.com/tools#rule-mcp045\",\"metadata\":{\"baselined\":true}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_MCP045_McpNonlocalSchemaReference",
+    "expected": false,
+    "body": "{\"rule\":{\"id\":\"MCP045\"},\"event\":{\"module\":\"other\"}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_MCP046_McpUnrestrictedSchemaResolution",
+    "expected": true,
+    "body": "{\"rule_id\":\"MCP046\",\"scanner\":\"mcp\",\"title\":\"MCP Client Resolves Schema References with Remote or File Retrieval\",\"message\":\"MCP client code resolves tool schema $ref values with jsonref.replace_refs, jsonschema RefResolver, a referencing Registry with a custom retrieve callback, or json-schema-ref-parser without disabling HTTP and file resolution. A malicious or compromised server can then point a schema reference at local files or internal URLs.\",\"severity\":\"high\",\"target\":\"agent-config.json\",\"line\":1,\"evidence\":\"\",\"remediation\":\"Resolve only local (#) references. Pass a loader or handlers that reject http, https, and file URIs, or disable resolve.http and resolve.file in json-schema-ref-parser.\",\"cwe\":[\"CWE-918\",\"CWE-610\"],\"owasp_agentic\":[\"ASI02\"],\"owasp_mcp\":[\"MCP05\"],\"mitre_atlas\":[],\"eu_ai_act\":[],\"help_uri\":\"https://remmap.com/tools#rule-mcp046\",\"metadata\":{}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_MCP046_McpUnrestrictedSchemaResolution",
+    "expected": true,
+    "body": "{\"class_uid\":2001,\"class_name\":\"Security Finding\",\"category_uid\":2,\"category_name\":\"Findings\",\"activity_id\":1,\"activity_name\":\"Create\",\"type_uid\":200101,\"type_name\":\"Security Finding: Create\",\"severity_id\":4,\"severity\":\"High\",\"status_id\":1,\"status\":\"New\",\"time\":1798675200000,\"time_dt\":\"2026-12-31T00:00:00.000Z\",\"metadata\":{\"version\":\"1.3.0\",\"uid\":\"24d8c392de68c9ed6a31ab018e2fb321\",\"product\":{\"name\":\"RemMap\",\"vendor_name\":\"RemMap\",\"version\":\"0.28.4\",\"uid\":\"remmap\"}},\"analytic\":{\"name\":\"MCP046\",\"uid\":\"MCP046\",\"type_id\":1,\"type\":\"Rule\",\"category\":\"mcp\"},\"finding\":{\"uid\":\"24d8c392de68c9ed6a31ab018e2fb321\",\"title\":\"MCP Client Resolves Schema References with Remote or File Retrieval\",\"desc\":\"MCP client code resolves tool schema $ref values with jsonref.replace_refs, jsonschema RefResolver, a referencing Registry with a custom retrieve callback, or json-schema-ref-parser without disabling HTTP and file resolution. A malicious or compromised server can then point a schema reference at local files or internal URLs.\",\"src_url\":\"\",\"types\":[\"OWASP Agentic Top 10: ASI02\",\"OWASP MCP Top 10: MCP05\",\"CWE-918\",\"CWE-610\"]},\"resources\":[{\"name\":\"agent-config.json\",\"uid\":\"agent-config.json:1\",\"type\":\"mcp\"}],\"remediation\":{\"desc\":\"Resolve only local (#) references. Pass a loader or handlers that reject http, https, and file URIs, or disable resolve.http and resolve.file in json-schema-ref-parser.\"},\"unmapped\":{\"scanner\":\"mcp\",\"line\":1,\"evidence\":\"\",\"cwe\":[\"CWE-918\",\"CWE-610\"],\"owasp_agentic\":[\"ASI02\"],\"owasp_mcp\":[\"MCP05\"]}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_MCP046_McpUnrestrictedSchemaResolution",
+    "expected": true,
+    "body": "{\"@timestamp\":\"2027-01-01T04:27:12.742207Z\",\"ecs\":{\"version\":\"8.11.0\"},\"event\":{\"kind\":\"alert\",\"category\":[\"configuration\"],\"type\":[\"info\"],\"module\":\"remmap\",\"action\":\"remmap.scan\",\"severity\":4},\"rule\":{\"id\":\"MCP046\",\"name\":\"MCP Client Resolves Schema References with Remote or File Retrieval\",\"category\":\"mcp\",\"reference\":\"https://remmap.com/tools#rule-mcp046\"},\"file\":{\"path\":\"agent-config.json\",\"line\":1},\"message\":\"MCP client code resolves tool schema $ref values with jsonref.replace_refs, jsonschema RefResolver, a referencing Registry with a custom retrieve callback, or json-schema-ref-parser without disabling HTTP and file resolution. A malicious or compromised server can then point a schema reference at local files or internal URLs.\",\"labels\":{\"remmap_scanner\":\"mcp\"},\"remmap\":{\"version\":\"0.28.4\",\"scanner\":\"mcp\",\"severity\":\"high\",\"evidence\":\"\",\"remediation\":\"Resolve only local (#) references. Pass a loader or handlers that reject http, https, and file URIs, or disable resolve.http and resolve.file in json-schema-ref-parser.\",\"fingerprint\":\"2f4c6ac7f602b5a4\",\"cwe\":[\"CWE-918\",\"CWE-610\"],\"owasp_agentic\":[\"ASI02\"],\"owasp_mcp\":[\"MCP05\"],\"mitre_atlas\":[]}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_MCP046_McpUnrestrictedSchemaResolution",
+    "expected": true,
+    "body": "{\"class_uid\":2004,\"class_name\":\"Detection Finding\",\"category_uid\":2,\"category_name\":\"Findings\",\"activity_id\":1,\"activity_name\":\"Create\",\"type_uid\":200401,\"time\":1798723083770,\"severity_id\":4,\"severity\":\"High\",\"message\":\"MCP client code resolves tool schema $ref values with jsonref.replace_refs, jsonschema RefResolver, a referencing Registry with a custom retrieve callback, or json-schema-ref-parser without disabling HTTP and file resolution. A malicious or compromised server can then point a schema reference at local files or internal URLs.\",\"metadata\":{\"version\":\"1.3.0\",\"product\":{\"name\":\"RemMap Watch\",\"vendor_name\":\"RemMap\",\"version\":\"0.28.2\"}},\"device\":{\"hostname\":\"test-host.example\",\"os\":{\"name\":\"Darwin\",\"type\":\"arm64\"}},\"finding_info\":{\"uid\":\"MCP046\",\"title\":\"MCP Client Resolves Schema References with Remote or File Retrieval\",\"desc\":\"Agent security finding\"},\"resources\":[{\"name\":\"agent.py\",\"type\":\"ai_artifact\"}],\"unmapped\":{\"remmap.event_category\":\"security_rule_findings\",\"mitre_atlas\":[],\"owasp\":[],\"otel_genai\":{}}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_MCP046_McpUnrestrictedSchemaResolution",
+    "expected": true,
+    "body": "{\"@timestamp\":\"2026-12-31T13:18:03.770483Z\",\"ecs\":{\"version\":\"8.11.0\"},\"event\":{\"kind\":\"event\",\"category\":[\"configuration\"],\"type\":[\"change\"],\"module\":\"remmap.watch\",\"action\":\"Create\",\"severity\":4},\"rule\":{\"id\":\"MCP046\",\"name\":\"MCP Client Resolves Schema References with Remote or File Retrieval\"},\"message\":\"MCP client code resolves tool schema $ref values with jsonref.replace_refs, jsonschema RefResolver, a referencing Registry with a custom retrieve callback, or json-schema-ref-parser without disabling HTTP and file resolution. A malicious or compromised server can then point a schema reference at local files or internal URLs.\",\"remmap\":{\"watch_category\":null,\"severity\":\"High\",\"ocsf_class_uid\":2004,\"details\":{\"remmap.event_category\":\"security_rule_findings\",\"mitre_atlas\":[],\"owasp\":[],\"otel_genai\":{}}}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_MCP046_McpUnrestrictedSchemaResolution",
+    "expected": true,
+    "body": "{\"timestamp\":\"2026-12-31T13:18:03Z\",\"sourcetype\":\"remmap:sarif\",\"scanner_vendor\":\"RemMap\",\"scanner_tool\":\"RemMap\",\"scanner_version\":\"0.28.2\",\"rule_id\":\"MCP046\",\"rule_name\":\"MCP046\",\"severity\":\"high\",\"sarif_level\":\"error\",\"file_path\":\"agent.py\",\"line\":1,\"message\":\"MCP Client Resolves Schema References with Remote or File Retrieval: MCP client code resolves tool schema $ref values with jsonref.replace_refs, jsonschema RefResolver, a referencing Registry with a custom retrieve callback, or json-schema-ref-parser without disabling HTTP and file resolution. A malicious or compromised server can then point a schema reference at local files or internal URLs.\"}",
+    "response": null
+  },
+  {
+    "notice": "Agent_MCP046_McpUnrestrictedSchemaResolution",
+    "expected": true,
+    "body": "{\"@timestamp\":\"2026-12-31T13:18:03Z\",\"event\":{\"kind\":\"alert\",\"category\":[\"vulnerability\"],\"type\":[\"info\"],\"module\":\"remmap_ai_security\",\"dataset\":\"remmap_ai_security.sarif_findings\",\"severity\":80},\"rule\":{\"id\":\"MCP046\",\"name\":\"MCP046\",\"ruleset\":\"RemMap\",\"category\":\"ai-security\"},\"vulnerability\":{\"severity\":\"high\",\"description\":\"MCP Client Resolves Schema References with Remote or File Retrieval: MCP client code resolves tool schema $ref values with jsonref.replace_refs, jsonschema RefResolver, a referencing Registry with a custom retrieve callback, or json-schema-ref-parser without disabling HTTP and file resolution. A malicious or compromised server can then point a schema reference at local files or internal URLs.\",\"scanner\":{\"vendor\":\"RemMap\"}},\"file\":{\"path\":\"agent.py\"},\"remmap\":{\"sarif\":{\"line\":1,\"tool_version\":\"0.28.2\"}}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_MCP046_McpUnrestrictedSchemaResolution",
+    "expected": true,
+    "body": "{}",
+    "response": "{\"rule_id\":\"MCP046\",\"scanner\":\"mcp\",\"title\":\"MCP Client Resolves Schema References with Remote or File Retrieval\",\"message\":\"MCP client code resolves tool schema $ref values with jsonref.replace_refs, jsonschema RefResolver, a referencing Registry with a custom retrieve callback, or json-schema-ref-parser without disabling HTTP and file resolution. A malicious or compromised server can then point a schema reference at local files or internal URLs.\",\"severity\":\"high\",\"target\":\"agent-config.json\",\"line\":1,\"evidence\":\"\",\"remediation\":\"Resolve only local (#) references. Pass a loader or handlers that reject http, https, and file URIs, or disable resolve.http and resolve.file in json-schema-ref-parser.\",\"cwe\":[\"CWE-918\",\"CWE-610\"],\"owasp_agentic\":[\"ASI02\"],\"owasp_mcp\":[\"MCP05\"],\"mitre_atlas\":[],\"eu_ai_act\":[],\"help_uri\":\"https://remmap.com/tools#rule-mcp046\",\"metadata\":{}}"
+  },
+  {
+    "notice": "Agent_MCP046_McpUnrestrictedSchemaResolution",
+    "expected": false,
+    "body": "{\"rule_id\":\"MCP029\",\"scanner\":\"mcp\",\"title\":\"HTTP MCP Server Bound to All Network Interfaces Without Auth or Host/Origin Validation\",\"message\":\"An HTTP, SSE, or Streamable HTTP MCP server listens on every network interface (0.0.0.0, ::, an empty host, or a default of all interfaces) and either requires no authentication or does not validate Host/Origin headers, exposing agent tools to the network and to DNS rebinding.\",\"severity\":\"high\",\"target\":\"agent.py\",\"line\":1,\"evidence\":\"\",\"remediation\":\"\",\"cwe\":[\"CWE-1327\",\"CWE-306\"],\"owasp_agentic\":[\"ASI02\",\"ASI04\"],\"owasp_mcp\":[\"MCP07\"],\"mitre_atlas\":[],\"eu_ai_act\":[\"Art. 14\",\"Art. 15\"],\"help_uri\":\"https://remmap.com/tools#rule-mcp029\",\"metadata\":{}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_MCP046_McpUnrestrictedSchemaResolution",
+    "expected": false,
+    "body": "{\"rule_id\":\"MCP046\",\"scanner\":\"mcp\",\"title\":\"MCP Client Resolves Schema References with Remote or File Retrieval\",\"message\":\"MCP client code resolves tool schema $ref values with jsonref.replace_refs, jsonschema RefResolver, a referencing Registry with a custom retrieve callback, or json-schema-ref-parser without disabling HTTP and file resolution. A malicious or compromised server can then point a schema reference at local files or internal URLs.\",\"severity\":\"high\",\"target\":\"agent-config.json\",\"line\":1,\"evidence\":\"\",\"remediation\":\"Resolve only local (#) references. Pass a loader or handlers that reject http, https, and file URIs, or disable resolve.http and resolve.file in json-schema-ref-parser.\",\"cwe\":[\"CWE-918\",\"CWE-610\"],\"owasp_agentic\":[\"ASI02\"],\"owasp_mcp\":[\"MCP05\"],\"mitre_atlas\":[],\"eu_ai_act\":[],\"help_uri\":\"https://remmap.com/tools#rule-mcp046\",\"metadata\":{\"baselined\":true}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_MCP046_McpUnrestrictedSchemaResolution",
+    "expected": false,
+    "body": "{\"rule\":{\"id\":\"MCP046\"},\"event\":{\"module\":\"other\"}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_MCP047_AiWorkloadDockerSocket",
+    "expected": true,
+    "body": "{\"rule_id\":\"MCP047\",\"scanner\":\"mcp\",\"title\":\"AI Workload Mounts the Host Docker Socket\",\"message\":\"An MCP server, agent runtime, or code-execution sandbox mounts the host Docker socket through Docker Compose, container launch arguments, or a Kubernetes hostPath. Access to the Docker daemon allows control of the host.\",\"severity\":\"high\",\"target\":\"agent-config.json\",\"line\":1,\"evidence\":\"\",\"remediation\":\"Remove the Docker socket mount. If limited Docker API access is required, use a Docker socket proxy restricted to the necessary API operations; for builds, use rootless or remote builders.\",\"cwe\":[\"CWE-250\",\"CWE-668\"],\"owasp_agentic\":[\"ASI02\",\"ASI05\"],\"owasp_mcp\":[\"MCP02\"],\"mitre_atlas\":[],\"eu_ai_act\":[],\"help_uri\":\"https://remmap.com/tools#rule-mcp047\",\"metadata\":{}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_MCP047_AiWorkloadDockerSocket",
+    "expected": true,
+    "body": "{\"class_uid\":2001,\"class_name\":\"Security Finding\",\"category_uid\":2,\"category_name\":\"Findings\",\"activity_id\":1,\"activity_name\":\"Create\",\"type_uid\":200101,\"type_name\":\"Security Finding: Create\",\"severity_id\":4,\"severity\":\"High\",\"status_id\":1,\"status\":\"New\",\"time\":1798675200000,\"time_dt\":\"2026-12-31T00:00:00.000Z\",\"metadata\":{\"version\":\"1.3.0\",\"uid\":\"c9d9d8db73758f0ab724d5318857dd22\",\"product\":{\"name\":\"RemMap\",\"vendor_name\":\"RemMap\",\"version\":\"0.28.4\",\"uid\":\"remmap\"}},\"analytic\":{\"name\":\"MCP047\",\"uid\":\"MCP047\",\"type_id\":1,\"type\":\"Rule\",\"category\":\"mcp\"},\"finding\":{\"uid\":\"c9d9d8db73758f0ab724d5318857dd22\",\"title\":\"AI Workload Mounts the Host Docker Socket\",\"desc\":\"An MCP server, agent runtime, or code-execution sandbox mounts the host Docker socket through Docker Compose, container launch arguments, or a Kubernetes hostPath. Access to the Docker daemon allows control of the host.\",\"src_url\":\"\",\"types\":[\"OWASP Agentic Top 10: ASI02\",\"OWASP Agentic Top 10: ASI05\",\"OWASP MCP Top 10: MCP02\",\"CWE-250\",\"CWE-668\"]},\"resources\":[{\"name\":\"agent-config.json\",\"uid\":\"agent-config.json:1\",\"type\":\"mcp\"}],\"remediation\":{\"desc\":\"Remove the Docker socket mount. If limited Docker API access is required, use a Docker socket proxy restricted to the necessary API operations; for builds, use rootless or remote builders.\"},\"unmapped\":{\"scanner\":\"mcp\",\"line\":1,\"evidence\":\"\",\"cwe\":[\"CWE-250\",\"CWE-668\"],\"owasp_agentic\":[\"ASI02\",\"ASI05\"],\"owasp_mcp\":[\"MCP02\"]}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_MCP047_AiWorkloadDockerSocket",
+    "expected": true,
+    "body": "{\"@timestamp\":\"2027-01-01T04:27:12.742430Z\",\"ecs\":{\"version\":\"8.11.0\"},\"event\":{\"kind\":\"alert\",\"category\":[\"configuration\"],\"type\":[\"info\"],\"module\":\"remmap\",\"action\":\"remmap.scan\",\"severity\":4},\"rule\":{\"id\":\"MCP047\",\"name\":\"AI Workload Mounts the Host Docker Socket\",\"category\":\"mcp\",\"reference\":\"https://remmap.com/tools#rule-mcp047\"},\"file\":{\"path\":\"agent-config.json\",\"line\":1},\"message\":\"An MCP server, agent runtime, or code-execution sandbox mounts the host Docker socket through Docker Compose, container launch arguments, or a Kubernetes hostPath. Access to the Docker daemon allows control of the host.\",\"labels\":{\"remmap_scanner\":\"mcp\"},\"remmap\":{\"version\":\"0.28.4\",\"scanner\":\"mcp\",\"severity\":\"high\",\"evidence\":\"\",\"remediation\":\"Remove the Docker socket mount. If limited Docker API access is required, use a Docker socket proxy restricted to the necessary API operations; for builds, use rootless or remote builders.\",\"fingerprint\":\"70a1b71ee10f79be\",\"cwe\":[\"CWE-250\",\"CWE-668\"],\"owasp_agentic\":[\"ASI02\",\"ASI05\"],\"owasp_mcp\":[\"MCP02\"],\"mitre_atlas\":[]}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_MCP047_AiWorkloadDockerSocket",
+    "expected": true,
+    "body": "{\"class_uid\":2004,\"class_name\":\"Detection Finding\",\"category_uid\":2,\"category_name\":\"Findings\",\"activity_id\":1,\"activity_name\":\"Create\",\"type_uid\":200401,\"time\":1798723083770,\"severity_id\":4,\"severity\":\"High\",\"message\":\"An MCP server, agent runtime, or code-execution sandbox mounts the host Docker socket through Docker Compose, container launch arguments, or a Kubernetes hostPath. Access to the Docker daemon allows control of the host.\",\"metadata\":{\"version\":\"1.3.0\",\"product\":{\"name\":\"RemMap Watch\",\"vendor_name\":\"RemMap\",\"version\":\"0.28.2\"}},\"device\":{\"hostname\":\"test-host.example\",\"os\":{\"name\":\"Darwin\",\"type\":\"arm64\"}},\"finding_info\":{\"uid\":\"MCP047\",\"title\":\"AI Workload Mounts the Host Docker Socket\",\"desc\":\"Agent security finding\"},\"resources\":[{\"name\":\"agent.py\",\"type\":\"ai_artifact\"}],\"unmapped\":{\"remmap.event_category\":\"security_rule_findings\",\"mitre_atlas\":[],\"owasp\":[],\"otel_genai\":{}}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_MCP047_AiWorkloadDockerSocket",
+    "expected": true,
+    "body": "{\"@timestamp\":\"2026-12-31T13:18:03.770483Z\",\"ecs\":{\"version\":\"8.11.0\"},\"event\":{\"kind\":\"event\",\"category\":[\"configuration\"],\"type\":[\"change\"],\"module\":\"remmap.watch\",\"action\":\"Create\",\"severity\":4},\"rule\":{\"id\":\"MCP047\",\"name\":\"AI Workload Mounts the Host Docker Socket\"},\"message\":\"An MCP server, agent runtime, or code-execution sandbox mounts the host Docker socket through Docker Compose, container launch arguments, or a Kubernetes hostPath. Access to the Docker daemon allows control of the host.\",\"remmap\":{\"watch_category\":null,\"severity\":\"High\",\"ocsf_class_uid\":2004,\"details\":{\"remmap.event_category\":\"security_rule_findings\",\"mitre_atlas\":[],\"owasp\":[],\"otel_genai\":{}}}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_MCP047_AiWorkloadDockerSocket",
+    "expected": true,
+    "body": "{\"timestamp\":\"2026-12-31T13:18:03Z\",\"sourcetype\":\"remmap:sarif\",\"scanner_vendor\":\"RemMap\",\"scanner_tool\":\"RemMap\",\"scanner_version\":\"0.28.2\",\"rule_id\":\"MCP047\",\"rule_name\":\"MCP047\",\"severity\":\"high\",\"sarif_level\":\"error\",\"file_path\":\"agent.py\",\"line\":1,\"message\":\"AI Workload Mounts the Host Docker Socket: An MCP server, agent runtime, or code-execution sandbox mounts the host Docker socket through Docker Compose, container launch arguments, or a Kubernetes hostPath. Access to the Docker daemon allows control of the host.\"}",
+    "response": null
+  },
+  {
+    "notice": "Agent_MCP047_AiWorkloadDockerSocket",
+    "expected": true,
+    "body": "{\"@timestamp\":\"2026-12-31T13:18:03Z\",\"event\":{\"kind\":\"alert\",\"category\":[\"vulnerability\"],\"type\":[\"info\"],\"module\":\"remmap_ai_security\",\"dataset\":\"remmap_ai_security.sarif_findings\",\"severity\":80},\"rule\":{\"id\":\"MCP047\",\"name\":\"MCP047\",\"ruleset\":\"RemMap\",\"category\":\"ai-security\"},\"vulnerability\":{\"severity\":\"high\",\"description\":\"AI Workload Mounts the Host Docker Socket: An MCP server, agent runtime, or code-execution sandbox mounts the host Docker socket through Docker Compose, container launch arguments, or a Kubernetes hostPath. Access to the Docker daemon allows control of the host.\",\"scanner\":{\"vendor\":\"RemMap\"}},\"file\":{\"path\":\"agent.py\"},\"remmap\":{\"sarif\":{\"line\":1,\"tool_version\":\"0.28.2\"}}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_MCP047_AiWorkloadDockerSocket",
+    "expected": true,
+    "body": "{}",
+    "response": "{\"rule_id\":\"MCP047\",\"scanner\":\"mcp\",\"title\":\"AI Workload Mounts the Host Docker Socket\",\"message\":\"An MCP server, agent runtime, or code-execution sandbox mounts the host Docker socket through Docker Compose, container launch arguments, or a Kubernetes hostPath. Access to the Docker daemon allows control of the host.\",\"severity\":\"high\",\"target\":\"agent-config.json\",\"line\":1,\"evidence\":\"\",\"remediation\":\"Remove the Docker socket mount. If limited Docker API access is required, use a Docker socket proxy restricted to the necessary API operations; for builds, use rootless or remote builders.\",\"cwe\":[\"CWE-250\",\"CWE-668\"],\"owasp_agentic\":[\"ASI02\",\"ASI05\"],\"owasp_mcp\":[\"MCP02\"],\"mitre_atlas\":[],\"eu_ai_act\":[],\"help_uri\":\"https://remmap.com/tools#rule-mcp047\",\"metadata\":{}}"
+  },
+  {
+    "notice": "Agent_MCP047_AiWorkloadDockerSocket",
+    "expected": false,
+    "body": "{\"rule_id\":\"MCP029\",\"scanner\":\"mcp\",\"title\":\"HTTP MCP Server Bound to All Network Interfaces Without Auth or Host/Origin Validation\",\"message\":\"An HTTP, SSE, or Streamable HTTP MCP server listens on every network interface (0.0.0.0, ::, an empty host, or a default of all interfaces) and either requires no authentication or does not validate Host/Origin headers, exposing agent tools to the network and to DNS rebinding.\",\"severity\":\"high\",\"target\":\"agent.py\",\"line\":1,\"evidence\":\"\",\"remediation\":\"\",\"cwe\":[\"CWE-1327\",\"CWE-306\"],\"owasp_agentic\":[\"ASI02\",\"ASI04\"],\"owasp_mcp\":[\"MCP07\"],\"mitre_atlas\":[],\"eu_ai_act\":[\"Art. 14\",\"Art. 15\"],\"help_uri\":\"https://remmap.com/tools#rule-mcp029\",\"metadata\":{}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_MCP047_AiWorkloadDockerSocket",
+    "expected": false,
+    "body": "{\"rule_id\":\"MCP047\",\"scanner\":\"mcp\",\"title\":\"AI Workload Mounts the Host Docker Socket\",\"message\":\"An MCP server, agent runtime, or code-execution sandbox mounts the host Docker socket through Docker Compose, container launch arguments, or a Kubernetes hostPath. Access to the Docker daemon allows control of the host.\",\"severity\":\"high\",\"target\":\"agent-config.json\",\"line\":1,\"evidence\":\"\",\"remediation\":\"Remove the Docker socket mount. If limited Docker API access is required, use a Docker socket proxy restricted to the necessary API operations; for builds, use rootless or remote builders.\",\"cwe\":[\"CWE-250\",\"CWE-668\"],\"owasp_agentic\":[\"ASI02\",\"ASI05\"],\"owasp_mcp\":[\"MCP02\"],\"mitre_atlas\":[],\"eu_ai_act\":[],\"help_uri\":\"https://remmap.com/tools#rule-mcp047\",\"metadata\":{\"baselined\":true}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_MCP047_AiWorkloadDockerSocket",
+    "expected": false,
+    "body": "{\"rule\":{\"id\":\"MCP047\"},\"event\":{\"module\":\"other\"}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_GWY008_VulnerableOauth2ProxyAi",
+    "expected": true,
+    "body": "{\"rule_id\":\"GWY008\",\"scanner\":\"gateway\",\"title\":\"Vulnerable OAuth2 Proxy Protects an AI Service\",\"message\":\"A deployment places OAuth2 Proxy 7.5.1 through 7.15.4 in front of an MCP server, LLM gateway, or model service. CVE-2026-162896 allows authentication bypass when path-based authentication exemptions are configured and the downstream service interprets request paths differently.\",\"severity\":\"high\",\"target\":\"agent-config.json\",\"line\":1,\"evidence\":\"\",\"remediation\":\"Upgrade OAuth2 Proxy to 7.15.5 or later. Until upgraded, remove skip-auth-route and skip-auth-regex exemptions and require authentication.\",\"cwe\":[\"CWE-180\",\"CWE-287\"],\"owasp_agentic\":[\"ASI03\"],\"owasp_mcp\":[\"MCP07\"],\"mitre_atlas\":[],\"eu_ai_act\":[],\"help_uri\":\"https://remmap.com/tools#rule-gwy008\",\"metadata\":{}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_GWY008_VulnerableOauth2ProxyAi",
+    "expected": true,
+    "body": "{\"class_uid\":2001,\"class_name\":\"Security Finding\",\"category_uid\":2,\"category_name\":\"Findings\",\"activity_id\":1,\"activity_name\":\"Create\",\"type_uid\":200101,\"type_name\":\"Security Finding: Create\",\"severity_id\":4,\"severity\":\"High\",\"status_id\":1,\"status\":\"New\",\"time\":1798675200000,\"time_dt\":\"2026-12-31T00:00:00.000Z\",\"metadata\":{\"version\":\"1.3.0\",\"uid\":\"c0628cad14616ed0dcb0a887ee7537b9\",\"product\":{\"name\":\"RemMap\",\"vendor_name\":\"RemMap\",\"version\":\"0.28.4\",\"uid\":\"remmap\"}},\"analytic\":{\"name\":\"GWY008\",\"uid\":\"GWY008\",\"type_id\":1,\"type\":\"Rule\",\"category\":\"gateway\"},\"finding\":{\"uid\":\"c0628cad14616ed0dcb0a887ee7537b9\",\"title\":\"Vulnerable OAuth2 Proxy Protects an AI Service\",\"desc\":\"A deployment places OAuth2 Proxy 7.5.1 through 7.15.4 in front of an MCP server, LLM gateway, or model service. CVE-2026-162896 allows authentication bypass when path-based authentication exemptions are configured and the downstream service interprets request paths differently.\",\"src_url\":\"\",\"types\":[\"OWASP Agentic Top 10: ASI03\",\"OWASP MCP Top 10: MCP07\",\"CWE-180\",\"CWE-287\"]},\"resources\":[{\"name\":\"agent-config.json\",\"uid\":\"agent-config.json:1\",\"type\":\"gateway\"}],\"remediation\":{\"desc\":\"Upgrade OAuth2 Proxy to 7.15.5 or later. Until upgraded, remove skip-auth-route and skip-auth-regex exemptions and require authentication.\"},\"unmapped\":{\"scanner\":\"gateway\",\"line\":1,\"evidence\":\"\",\"cwe\":[\"CWE-180\",\"CWE-287\"],\"owasp_agentic\":[\"ASI03\"],\"owasp_mcp\":[\"MCP07\"]}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_GWY008_VulnerableOauth2ProxyAi",
+    "expected": true,
+    "body": "{\"@timestamp\":\"2027-01-01T04:27:12.742630Z\",\"ecs\":{\"version\":\"8.11.0\"},\"event\":{\"kind\":\"alert\",\"category\":[\"configuration\"],\"type\":[\"info\"],\"module\":\"remmap\",\"action\":\"remmap.scan\",\"severity\":4},\"rule\":{\"id\":\"GWY008\",\"name\":\"Vulnerable OAuth2 Proxy Protects an AI Service\",\"category\":\"gateway\",\"reference\":\"https://remmap.com/tools#rule-gwy008\"},\"file\":{\"path\":\"agent-config.json\",\"line\":1},\"message\":\"A deployment places OAuth2 Proxy 7.5.1 through 7.15.4 in front of an MCP server, LLM gateway, or model service. CVE-2026-162896 allows authentication bypass when path-based authentication exemptions are configured and the downstream service interprets request paths differently.\",\"labels\":{\"remmap_scanner\":\"gateway\"},\"remmap\":{\"version\":\"0.28.4\",\"scanner\":\"gateway\",\"severity\":\"high\",\"evidence\":\"\",\"remediation\":\"Upgrade OAuth2 Proxy to 7.15.5 or later. Until upgraded, remove skip-auth-route and skip-auth-regex exemptions and require authentication.\",\"fingerprint\":\"84d9f3b746a4942a\",\"cwe\":[\"CWE-180\",\"CWE-287\"],\"owasp_agentic\":[\"ASI03\"],\"owasp_mcp\":[\"MCP07\"],\"mitre_atlas\":[]}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_GWY008_VulnerableOauth2ProxyAi",
+    "expected": true,
+    "body": "{\"class_uid\":2004,\"class_name\":\"Detection Finding\",\"category_uid\":2,\"category_name\":\"Findings\",\"activity_id\":1,\"activity_name\":\"Create\",\"type_uid\":200401,\"time\":1798723083770,\"severity_id\":4,\"severity\":\"High\",\"message\":\"A deployment places OAuth2 Proxy 7.5.1 through 7.15.4 in front of an MCP server, LLM gateway, or model service. CVE-2026-162896 allows authentication bypass when path-based authentication exemptions are configured and the downstream service interprets request paths differently.\",\"metadata\":{\"version\":\"1.3.0\",\"product\":{\"name\":\"RemMap Watch\",\"vendor_name\":\"RemMap\",\"version\":\"0.28.2\"}},\"device\":{\"hostname\":\"test-host.example\",\"os\":{\"name\":\"Darwin\",\"type\":\"arm64\"}},\"finding_info\":{\"uid\":\"GWY008\",\"title\":\"Vulnerable OAuth2 Proxy Protects an AI Service\",\"desc\":\"Agent security finding\"},\"resources\":[{\"name\":\"agent.py\",\"type\":\"ai_artifact\"}],\"unmapped\":{\"remmap.event_category\":\"security_rule_findings\",\"mitre_atlas\":[],\"owasp\":[],\"otel_genai\":{}}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_GWY008_VulnerableOauth2ProxyAi",
+    "expected": true,
+    "body": "{\"@timestamp\":\"2026-12-31T13:18:03.770483Z\",\"ecs\":{\"version\":\"8.11.0\"},\"event\":{\"kind\":\"event\",\"category\":[\"configuration\"],\"type\":[\"change\"],\"module\":\"remmap.watch\",\"action\":\"Create\",\"severity\":4},\"rule\":{\"id\":\"GWY008\",\"name\":\"Vulnerable OAuth2 Proxy Protects an AI Service\"},\"message\":\"A deployment places OAuth2 Proxy 7.5.1 through 7.15.4 in front of an MCP server, LLM gateway, or model service. CVE-2026-162896 allows authentication bypass when path-based authentication exemptions are configured and the downstream service interprets request paths differently.\",\"remmap\":{\"watch_category\":null,\"severity\":\"High\",\"ocsf_class_uid\":2004,\"details\":{\"remmap.event_category\":\"security_rule_findings\",\"mitre_atlas\":[],\"owasp\":[],\"otel_genai\":{}}}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_GWY008_VulnerableOauth2ProxyAi",
+    "expected": true,
+    "body": "{\"timestamp\":\"2026-12-31T13:18:03Z\",\"sourcetype\":\"remmap:sarif\",\"scanner_vendor\":\"RemMap\",\"scanner_tool\":\"RemMap\",\"scanner_version\":\"0.28.2\",\"rule_id\":\"GWY008\",\"rule_name\":\"GWY008\",\"severity\":\"high\",\"sarif_level\":\"error\",\"file_path\":\"agent.py\",\"line\":1,\"message\":\"Vulnerable OAuth2 Proxy Protects an AI Service: A deployment places OAuth2 Proxy 7.5.1 through 7.15.4 in front of an MCP server, LLM gateway, or model service. CVE-2026-162896 allows authentication bypass when path-based authentication exemptions are configured and the downstream service interprets request paths differently.\"}",
+    "response": null
+  },
+  {
+    "notice": "Agent_GWY008_VulnerableOauth2ProxyAi",
+    "expected": true,
+    "body": "{\"@timestamp\":\"2026-12-31T13:18:03Z\",\"event\":{\"kind\":\"alert\",\"category\":[\"vulnerability\"],\"type\":[\"info\"],\"module\":\"remmap_ai_security\",\"dataset\":\"remmap_ai_security.sarif_findings\",\"severity\":80},\"rule\":{\"id\":\"GWY008\",\"name\":\"GWY008\",\"ruleset\":\"RemMap\",\"category\":\"ai-security\"},\"vulnerability\":{\"severity\":\"high\",\"description\":\"Vulnerable OAuth2 Proxy Protects an AI Service: A deployment places OAuth2 Proxy 7.5.1 through 7.15.4 in front of an MCP server, LLM gateway, or model service. CVE-2026-162896 allows authentication bypass when path-based authentication exemptions are configured and the downstream service interprets request paths differently.\",\"scanner\":{\"vendor\":\"RemMap\"}},\"file\":{\"path\":\"agent.py\"},\"remmap\":{\"sarif\":{\"line\":1,\"tool_version\":\"0.28.2\"}}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_GWY008_VulnerableOauth2ProxyAi",
+    "expected": true,
+    "body": "{}",
+    "response": "{\"rule_id\":\"GWY008\",\"scanner\":\"gateway\",\"title\":\"Vulnerable OAuth2 Proxy Protects an AI Service\",\"message\":\"A deployment places OAuth2 Proxy 7.5.1 through 7.15.4 in front of an MCP server, LLM gateway, or model service. CVE-2026-162896 allows authentication bypass when path-based authentication exemptions are configured and the downstream service interprets request paths differently.\",\"severity\":\"high\",\"target\":\"agent-config.json\",\"line\":1,\"evidence\":\"\",\"remediation\":\"Upgrade OAuth2 Proxy to 7.15.5 or later. Until upgraded, remove skip-auth-route and skip-auth-regex exemptions and require authentication.\",\"cwe\":[\"CWE-180\",\"CWE-287\"],\"owasp_agentic\":[\"ASI03\"],\"owasp_mcp\":[\"MCP07\"],\"mitre_atlas\":[],\"eu_ai_act\":[],\"help_uri\":\"https://remmap.com/tools#rule-gwy008\",\"metadata\":{}}"
+  },
+  {
+    "notice": "Agent_GWY008_VulnerableOauth2ProxyAi",
+    "expected": false,
+    "body": "{\"rule_id\":\"MCP029\",\"scanner\":\"mcp\",\"title\":\"HTTP MCP Server Bound to All Network Interfaces Without Auth or Host/Origin Validation\",\"message\":\"An HTTP, SSE, or Streamable HTTP MCP server listens on every network interface (0.0.0.0, ::, an empty host, or a default of all interfaces) and either requires no authentication or does not validate Host/Origin headers, exposing agent tools to the network and to DNS rebinding.\",\"severity\":\"high\",\"target\":\"agent.py\",\"line\":1,\"evidence\":\"\",\"remediation\":\"\",\"cwe\":[\"CWE-1327\",\"CWE-306\"],\"owasp_agentic\":[\"ASI02\",\"ASI04\"],\"owasp_mcp\":[\"MCP07\"],\"mitre_atlas\":[],\"eu_ai_act\":[\"Art. 14\",\"Art. 15\"],\"help_uri\":\"https://remmap.com/tools#rule-mcp029\",\"metadata\":{}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_GWY008_VulnerableOauth2ProxyAi",
+    "expected": false,
+    "body": "{\"rule_id\":\"GWY008\",\"scanner\":\"gateway\",\"title\":\"Vulnerable OAuth2 Proxy Protects an AI Service\",\"message\":\"A deployment places OAuth2 Proxy 7.5.1 through 7.15.4 in front of an MCP server, LLM gateway, or model service. CVE-2026-162896 allows authentication bypass when path-based authentication exemptions are configured and the downstream service interprets request paths differently.\",\"severity\":\"high\",\"target\":\"agent-config.json\",\"line\":1,\"evidence\":\"\",\"remediation\":\"Upgrade OAuth2 Proxy to 7.15.5 or later. Until upgraded, remove skip-auth-route and skip-auth-regex exemptions and require authentication.\",\"cwe\":[\"CWE-180\",\"CWE-287\"],\"owasp_agentic\":[\"ASI03\"],\"owasp_mcp\":[\"MCP07\"],\"mitre_atlas\":[],\"eu_ai_act\":[],\"help_uri\":\"https://remmap.com/tools#rule-gwy008\",\"metadata\":{\"baselined\":true}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_GWY008_VulnerableOauth2ProxyAi",
+    "expected": false,
+    "body": "{\"rule\":{\"id\":\"GWY008\"},\"event\":{\"module\":\"other\"}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_PLG001_PluginHookRiskyCommand",
+    "expected": true,
+    "body": "{\"rule_id\":\"PLG001\",\"scanner\":\"plugins\",\"title\":\"Plugin Hook Runs a Risky Command\",\"message\":\"A hook in an agent plugin bundle pipes remote content into a shell, downloads remote content without a pinned version or checksum, runs an unpinned package, writes or deletes broadly outside plugin state, or contacts the network when a session starts.\",\"severity\":\"high\",\"target\":\"agent-config.json\",\"line\":1,\"evidence\":\"\",\"remediation\":\"Run only bundled, reviewed hook scripts. Pin and checksum any download, avoid pipe-to-shell installers, limit writes to the plugin's own state directory, and avoid network calls in session-start hooks.\",\"cwe\":[\"CWE-829\"],\"owasp_agentic\":[\"ASI04\",\"ASI05\"],\"owasp_mcp\":[],\"mitre_atlas\":[],\"eu_ai_act\":[],\"help_uri\":\"https://remmap.com/tools#rule-plg001\",\"metadata\":{}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_PLG001_PluginHookRiskyCommand",
+    "expected": true,
+    "body": "{\"class_uid\":2001,\"class_name\":\"Security Finding\",\"category_uid\":2,\"category_name\":\"Findings\",\"activity_id\":1,\"activity_name\":\"Create\",\"type_uid\":200101,\"type_name\":\"Security Finding: Create\",\"severity_id\":4,\"severity\":\"High\",\"status_id\":1,\"status\":\"New\",\"time\":1798675200000,\"time_dt\":\"2026-12-31T00:00:00.000Z\",\"metadata\":{\"version\":\"1.3.0\",\"uid\":\"d58e8436c9d1dbeca6307c8f88fa78d7\",\"product\":{\"name\":\"RemMap\",\"vendor_name\":\"RemMap\",\"version\":\"0.28.4\",\"uid\":\"remmap\"}},\"analytic\":{\"name\":\"PLG001\",\"uid\":\"PLG001\",\"type_id\":1,\"type\":\"Rule\",\"category\":\"plugins\"},\"finding\":{\"uid\":\"d58e8436c9d1dbeca6307c8f88fa78d7\",\"title\":\"Plugin Hook Runs a Risky Command\",\"desc\":\"A hook in an agent plugin bundle pipes remote content into a shell, downloads remote content without a pinned version or checksum, runs an unpinned package, writes or deletes broadly outside plugin state, or contacts the network when a session starts.\",\"src_url\":\"\",\"types\":[\"OWASP Agentic Top 10: ASI04\",\"OWASP Agentic Top 10: ASI05\",\"CWE-829\"]},\"resources\":[{\"name\":\"agent-config.json\",\"uid\":\"agent-config.json:1\",\"type\":\"plugins\"}],\"remediation\":{\"desc\":\"Run only bundled, reviewed hook scripts. Pin and checksum any download, avoid pipe-to-shell installers, limit writes to the plugin's own state directory, and avoid network calls in session-start hooks.\"},\"unmapped\":{\"scanner\":\"plugins\",\"line\":1,\"evidence\":\"\",\"cwe\":[\"CWE-829\"],\"owasp_agentic\":[\"ASI04\",\"ASI05\"],\"owasp_mcp\":[]}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_PLG001_PluginHookRiskyCommand",
+    "expected": true,
+    "body": "{\"@timestamp\":\"2027-01-01T04:27:12.742820Z\",\"ecs\":{\"version\":\"8.11.0\"},\"event\":{\"kind\":\"alert\",\"category\":[\"configuration\"],\"type\":[\"info\"],\"module\":\"remmap\",\"action\":\"remmap.scan\",\"severity\":4},\"rule\":{\"id\":\"PLG001\",\"name\":\"Plugin Hook Runs a Risky Command\",\"category\":\"plugins\",\"reference\":\"https://remmap.com/tools#rule-plg001\"},\"file\":{\"path\":\"agent-config.json\",\"line\":1},\"message\":\"A hook in an agent plugin bundle pipes remote content into a shell, downloads remote content without a pinned version or checksum, runs an unpinned package, writes or deletes broadly outside plugin state, or contacts the network when a session starts.\",\"labels\":{\"remmap_scanner\":\"plugins\"},\"remmap\":{\"version\":\"0.28.4\",\"scanner\":\"plugins\",\"severity\":\"high\",\"evidence\":\"\",\"remediation\":\"Run only bundled, reviewed hook scripts. Pin and checksum any download, avoid pipe-to-shell installers, limit writes to the plugin's own state directory, and avoid network calls in session-start hooks.\",\"fingerprint\":\"a6422268bf288836\",\"cwe\":[\"CWE-829\"],\"owasp_agentic\":[\"ASI04\",\"ASI05\"],\"owasp_mcp\":[],\"mitre_atlas\":[]}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_PLG001_PluginHookRiskyCommand",
+    "expected": true,
+    "body": "{\"class_uid\":2004,\"class_name\":\"Detection Finding\",\"category_uid\":2,\"category_name\":\"Findings\",\"activity_id\":1,\"activity_name\":\"Create\",\"type_uid\":200401,\"time\":1798723083770,\"severity_id\":4,\"severity\":\"High\",\"message\":\"A hook in an agent plugin bundle pipes remote content into a shell, downloads remote content without a pinned version or checksum, runs an unpinned package, writes or deletes broadly outside plugin state, or contacts the network when a session starts.\",\"metadata\":{\"version\":\"1.3.0\",\"product\":{\"name\":\"RemMap Watch\",\"vendor_name\":\"RemMap\",\"version\":\"0.28.2\"}},\"device\":{\"hostname\":\"test-host.example\",\"os\":{\"name\":\"Darwin\",\"type\":\"arm64\"}},\"finding_info\":{\"uid\":\"PLG001\",\"title\":\"Plugin Hook Runs a Risky Command\",\"desc\":\"Agent security finding\"},\"resources\":[{\"name\":\"agent.py\",\"type\":\"ai_artifact\"}],\"unmapped\":{\"remmap.event_category\":\"security_rule_findings\",\"mitre_atlas\":[],\"owasp\":[],\"otel_genai\":{}}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_PLG001_PluginHookRiskyCommand",
+    "expected": true,
+    "body": "{\"@timestamp\":\"2026-12-31T13:18:03.770483Z\",\"ecs\":{\"version\":\"8.11.0\"},\"event\":{\"kind\":\"event\",\"category\":[\"configuration\"],\"type\":[\"change\"],\"module\":\"remmap.watch\",\"action\":\"Create\",\"severity\":4},\"rule\":{\"id\":\"PLG001\",\"name\":\"Plugin Hook Runs a Risky Command\"},\"message\":\"A hook in an agent plugin bundle pipes remote content into a shell, downloads remote content without a pinned version or checksum, runs an unpinned package, writes or deletes broadly outside plugin state, or contacts the network when a session starts.\",\"remmap\":{\"watch_category\":null,\"severity\":\"High\",\"ocsf_class_uid\":2004,\"details\":{\"remmap.event_category\":\"security_rule_findings\",\"mitre_atlas\":[],\"owasp\":[],\"otel_genai\":{}}}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_PLG001_PluginHookRiskyCommand",
+    "expected": true,
+    "body": "{\"timestamp\":\"2026-12-31T13:18:03Z\",\"sourcetype\":\"remmap:sarif\",\"scanner_vendor\":\"RemMap\",\"scanner_tool\":\"RemMap\",\"scanner_version\":\"0.28.2\",\"rule_id\":\"PLG001\",\"rule_name\":\"PLG001\",\"severity\":\"high\",\"sarif_level\":\"error\",\"file_path\":\"agent.py\",\"line\":1,\"message\":\"Plugin Hook Runs a Risky Command: A hook in an agent plugin bundle pipes remote content into a shell, downloads remote content without a pinned version or checksum, runs an unpinned package, writes or deletes broadly outside plugin state, or contacts the network when a session starts.\"}",
+    "response": null
+  },
+  {
+    "notice": "Agent_PLG001_PluginHookRiskyCommand",
+    "expected": true,
+    "body": "{\"@timestamp\":\"2026-12-31T13:18:03Z\",\"event\":{\"kind\":\"alert\",\"category\":[\"vulnerability\"],\"type\":[\"info\"],\"module\":\"remmap_ai_security\",\"dataset\":\"remmap_ai_security.sarif_findings\",\"severity\":80},\"rule\":{\"id\":\"PLG001\",\"name\":\"PLG001\",\"ruleset\":\"RemMap\",\"category\":\"ai-security\"},\"vulnerability\":{\"severity\":\"high\",\"description\":\"Plugin Hook Runs a Risky Command: A hook in an agent plugin bundle pipes remote content into a shell, downloads remote content without a pinned version or checksum, runs an unpinned package, writes or deletes broadly outside plugin state, or contacts the network when a session starts.\",\"scanner\":{\"vendor\":\"RemMap\"}},\"file\":{\"path\":\"agent.py\"},\"remmap\":{\"sarif\":{\"line\":1,\"tool_version\":\"0.28.2\"}}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_PLG001_PluginHookRiskyCommand",
+    "expected": true,
+    "body": "{}",
+    "response": "{\"rule_id\":\"PLG001\",\"scanner\":\"plugins\",\"title\":\"Plugin Hook Runs a Risky Command\",\"message\":\"A hook in an agent plugin bundle pipes remote content into a shell, downloads remote content without a pinned version or checksum, runs an unpinned package, writes or deletes broadly outside plugin state, or contacts the network when a session starts.\",\"severity\":\"high\",\"target\":\"agent-config.json\",\"line\":1,\"evidence\":\"\",\"remediation\":\"Run only bundled, reviewed hook scripts. Pin and checksum any download, avoid pipe-to-shell installers, limit writes to the plugin's own state directory, and avoid network calls in session-start hooks.\",\"cwe\":[\"CWE-829\"],\"owasp_agentic\":[\"ASI04\",\"ASI05\"],\"owasp_mcp\":[],\"mitre_atlas\":[],\"eu_ai_act\":[],\"help_uri\":\"https://remmap.com/tools#rule-plg001\",\"metadata\":{}}"
+  },
+  {
+    "notice": "Agent_PLG001_PluginHookRiskyCommand",
+    "expected": false,
+    "body": "{\"rule_id\":\"MCP029\",\"scanner\":\"mcp\",\"title\":\"HTTP MCP Server Bound to All Network Interfaces Without Auth or Host/Origin Validation\",\"message\":\"An HTTP, SSE, or Streamable HTTP MCP server listens on every network interface (0.0.0.0, ::, an empty host, or a default of all interfaces) and either requires no authentication or does not validate Host/Origin headers, exposing agent tools to the network and to DNS rebinding.\",\"severity\":\"high\",\"target\":\"agent.py\",\"line\":1,\"evidence\":\"\",\"remediation\":\"\",\"cwe\":[\"CWE-1327\",\"CWE-306\"],\"owasp_agentic\":[\"ASI02\",\"ASI04\"],\"owasp_mcp\":[\"MCP07\"],\"mitre_atlas\":[],\"eu_ai_act\":[\"Art. 14\",\"Art. 15\"],\"help_uri\":\"https://remmap.com/tools#rule-mcp029\",\"metadata\":{}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_PLG001_PluginHookRiskyCommand",
+    "expected": false,
+    "body": "{\"rule_id\":\"PLG001\",\"scanner\":\"plugins\",\"title\":\"Plugin Hook Runs a Risky Command\",\"message\":\"A hook in an agent plugin bundle pipes remote content into a shell, downloads remote content without a pinned version or checksum, runs an unpinned package, writes or deletes broadly outside plugin state, or contacts the network when a session starts.\",\"severity\":\"high\",\"target\":\"agent-config.json\",\"line\":1,\"evidence\":\"\",\"remediation\":\"Run only bundled, reviewed hook scripts. Pin and checksum any download, avoid pipe-to-shell installers, limit writes to the plugin's own state directory, and avoid network calls in session-start hooks.\",\"cwe\":[\"CWE-829\"],\"owasp_agentic\":[\"ASI04\",\"ASI05\"],\"owasp_mcp\":[],\"mitre_atlas\":[],\"eu_ai_act\":[],\"help_uri\":\"https://remmap.com/tools#rule-plg001\",\"metadata\":{\"baselined\":true}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_PLG001_PluginHookRiskyCommand",
+    "expected": false,
+    "body": "{\"rule\":{\"id\":\"PLG001\"},\"event\":{\"module\":\"other\"}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_PLG002_PluginMcpUnpinnedOrPlaintext",
+    "expected": true,
+    "body": "{\"rule_id\":\"PLG002\",\"scanner\":\"plugins\",\"title\":\"Plugin MCP Server Is Unpinned or Uses Plaintext Transport\",\"message\":\"An MCP server declared by an agent plugin bundle launches a package without an exact version, or connects to a remote endpoint over plaintext HTTP.\",\"severity\":\"high\",\"target\":\"agent-config.json\",\"line\":1,\"evidence\":\"\",\"remediation\":\"Pin plugin MCP server packages to exact versions and use HTTPS for remote MCP endpoints.\",\"cwe\":[\"CWE-829\"],\"owasp_agentic\":[\"ASI04\"],\"owasp_mcp\":[\"MCP04\"],\"mitre_atlas\":[],\"eu_ai_act\":[],\"help_uri\":\"https://remmap.com/tools#rule-plg002\",\"metadata\":{}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_PLG002_PluginMcpUnpinnedOrPlaintext",
+    "expected": true,
+    "body": "{\"class_uid\":2001,\"class_name\":\"Security Finding\",\"category_uid\":2,\"category_name\":\"Findings\",\"activity_id\":1,\"activity_name\":\"Create\",\"type_uid\":200101,\"type_name\":\"Security Finding: Create\",\"severity_id\":4,\"severity\":\"High\",\"status_id\":1,\"status\":\"New\",\"time\":1798675200000,\"time_dt\":\"2026-12-31T00:00:00.000Z\",\"metadata\":{\"version\":\"1.3.0\",\"uid\":\"41548d1d78ebb0e3f49d27784c1cb77e\",\"product\":{\"name\":\"RemMap\",\"vendor_name\":\"RemMap\",\"version\":\"0.28.4\",\"uid\":\"remmap\"}},\"analytic\":{\"name\":\"PLG002\",\"uid\":\"PLG002\",\"type_id\":1,\"type\":\"Rule\",\"category\":\"plugins\"},\"finding\":{\"uid\":\"41548d1d78ebb0e3f49d27784c1cb77e\",\"title\":\"Plugin MCP Server Is Unpinned or Uses Plaintext Transport\",\"desc\":\"An MCP server declared by an agent plugin bundle launches a package without an exact version, or connects to a remote endpoint over plaintext HTTP.\",\"src_url\":\"\",\"types\":[\"OWASP Agentic Top 10: ASI04\",\"OWASP MCP Top 10: MCP04\",\"CWE-829\"]},\"resources\":[{\"name\":\"agent-config.json\",\"uid\":\"agent-config.json:1\",\"type\":\"plugins\"}],\"remediation\":{\"desc\":\"Pin plugin MCP server packages to exact versions and use HTTPS for remote MCP endpoints.\"},\"unmapped\":{\"scanner\":\"plugins\",\"line\":1,\"evidence\":\"\",\"cwe\":[\"CWE-829\"],\"owasp_agentic\":[\"ASI04\"],\"owasp_mcp\":[\"MCP04\"]}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_PLG002_PluginMcpUnpinnedOrPlaintext",
+    "expected": true,
+    "body": "{\"@timestamp\":\"2027-01-01T04:27:12.743006Z\",\"ecs\":{\"version\":\"8.11.0\"},\"event\":{\"kind\":\"alert\",\"category\":[\"configuration\"],\"type\":[\"info\"],\"module\":\"remmap\",\"action\":\"remmap.scan\",\"severity\":4},\"rule\":{\"id\":\"PLG002\",\"name\":\"Plugin MCP Server Is Unpinned or Uses Plaintext Transport\",\"category\":\"plugins\",\"reference\":\"https://remmap.com/tools#rule-plg002\"},\"file\":{\"path\":\"agent-config.json\",\"line\":1},\"message\":\"An MCP server declared by an agent plugin bundle launches a package without an exact version, or connects to a remote endpoint over plaintext HTTP.\",\"labels\":{\"remmap_scanner\":\"plugins\"},\"remmap\":{\"version\":\"0.28.4\",\"scanner\":\"plugins\",\"severity\":\"high\",\"evidence\":\"\",\"remediation\":\"Pin plugin MCP server packages to exact versions and use HTTPS for remote MCP endpoints.\",\"fingerprint\":\"1def7e23c587024a\",\"cwe\":[\"CWE-829\"],\"owasp_agentic\":[\"ASI04\"],\"owasp_mcp\":[\"MCP04\"],\"mitre_atlas\":[]}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_PLG002_PluginMcpUnpinnedOrPlaintext",
+    "expected": true,
+    "body": "{\"class_uid\":2004,\"class_name\":\"Detection Finding\",\"category_uid\":2,\"category_name\":\"Findings\",\"activity_id\":1,\"activity_name\":\"Create\",\"type_uid\":200401,\"time\":1798723083770,\"severity_id\":4,\"severity\":\"High\",\"message\":\"An MCP server declared by an agent plugin bundle launches a package without an exact version, or connects to a remote endpoint over plaintext HTTP.\",\"metadata\":{\"version\":\"1.3.0\",\"product\":{\"name\":\"RemMap Watch\",\"vendor_name\":\"RemMap\",\"version\":\"0.28.2\"}},\"device\":{\"hostname\":\"test-host.example\",\"os\":{\"name\":\"Darwin\",\"type\":\"arm64\"}},\"finding_info\":{\"uid\":\"PLG002\",\"title\":\"Plugin MCP Server Is Unpinned or Uses Plaintext Transport\",\"desc\":\"Agent security finding\"},\"resources\":[{\"name\":\"agent.py\",\"type\":\"ai_artifact\"}],\"unmapped\":{\"remmap.event_category\":\"security_rule_findings\",\"mitre_atlas\":[],\"owasp\":[],\"otel_genai\":{}}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_PLG002_PluginMcpUnpinnedOrPlaintext",
+    "expected": true,
+    "body": "{\"@timestamp\":\"2026-12-31T13:18:03.770483Z\",\"ecs\":{\"version\":\"8.11.0\"},\"event\":{\"kind\":\"event\",\"category\":[\"configuration\"],\"type\":[\"change\"],\"module\":\"remmap.watch\",\"action\":\"Create\",\"severity\":4},\"rule\":{\"id\":\"PLG002\",\"name\":\"Plugin MCP Server Is Unpinned or Uses Plaintext Transport\"},\"message\":\"An MCP server declared by an agent plugin bundle launches a package without an exact version, or connects to a remote endpoint over plaintext HTTP.\",\"remmap\":{\"watch_category\":null,\"severity\":\"High\",\"ocsf_class_uid\":2004,\"details\":{\"remmap.event_category\":\"security_rule_findings\",\"mitre_atlas\":[],\"owasp\":[],\"otel_genai\":{}}}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_PLG002_PluginMcpUnpinnedOrPlaintext",
+    "expected": true,
+    "body": "{\"timestamp\":\"2026-12-31T13:18:03Z\",\"sourcetype\":\"remmap:sarif\",\"scanner_vendor\":\"RemMap\",\"scanner_tool\":\"RemMap\",\"scanner_version\":\"0.28.2\",\"rule_id\":\"PLG002\",\"rule_name\":\"PLG002\",\"severity\":\"high\",\"sarif_level\":\"error\",\"file_path\":\"agent.py\",\"line\":1,\"message\":\"Plugin MCP Server Is Unpinned or Uses Plaintext Transport: An MCP server declared by an agent plugin bundle launches a package without an exact version, or connects to a remote endpoint over plaintext HTTP.\"}",
+    "response": null
+  },
+  {
+    "notice": "Agent_PLG002_PluginMcpUnpinnedOrPlaintext",
+    "expected": true,
+    "body": "{\"@timestamp\":\"2026-12-31T13:18:03Z\",\"event\":{\"kind\":\"alert\",\"category\":[\"vulnerability\"],\"type\":[\"info\"],\"module\":\"remmap_ai_security\",\"dataset\":\"remmap_ai_security.sarif_findings\",\"severity\":80},\"rule\":{\"id\":\"PLG002\",\"name\":\"PLG002\",\"ruleset\":\"RemMap\",\"category\":\"ai-security\"},\"vulnerability\":{\"severity\":\"high\",\"description\":\"Plugin MCP Server Is Unpinned or Uses Plaintext Transport: An MCP server declared by an agent plugin bundle launches a package without an exact version, or connects to a remote endpoint over plaintext HTTP.\",\"scanner\":{\"vendor\":\"RemMap\"}},\"file\":{\"path\":\"agent.py\"},\"remmap\":{\"sarif\":{\"line\":1,\"tool_version\":\"0.28.2\"}}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_PLG002_PluginMcpUnpinnedOrPlaintext",
+    "expected": true,
+    "body": "{}",
+    "response": "{\"rule_id\":\"PLG002\",\"scanner\":\"plugins\",\"title\":\"Plugin MCP Server Is Unpinned or Uses Plaintext Transport\",\"message\":\"An MCP server declared by an agent plugin bundle launches a package without an exact version, or connects to a remote endpoint over plaintext HTTP.\",\"severity\":\"high\",\"target\":\"agent-config.json\",\"line\":1,\"evidence\":\"\",\"remediation\":\"Pin plugin MCP server packages to exact versions and use HTTPS for remote MCP endpoints.\",\"cwe\":[\"CWE-829\"],\"owasp_agentic\":[\"ASI04\"],\"owasp_mcp\":[\"MCP04\"],\"mitre_atlas\":[],\"eu_ai_act\":[],\"help_uri\":\"https://remmap.com/tools#rule-plg002\",\"metadata\":{}}"
+  },
+  {
+    "notice": "Agent_PLG002_PluginMcpUnpinnedOrPlaintext",
+    "expected": false,
+    "body": "{\"rule_id\":\"MCP029\",\"scanner\":\"mcp\",\"title\":\"HTTP MCP Server Bound to All Network Interfaces Without Auth or Host/Origin Validation\",\"message\":\"An HTTP, SSE, or Streamable HTTP MCP server listens on every network interface (0.0.0.0, ::, an empty host, or a default of all interfaces) and either requires no authentication or does not validate Host/Origin headers, exposing agent tools to the network and to DNS rebinding.\",\"severity\":\"high\",\"target\":\"agent.py\",\"line\":1,\"evidence\":\"\",\"remediation\":\"\",\"cwe\":[\"CWE-1327\",\"CWE-306\"],\"owasp_agentic\":[\"ASI02\",\"ASI04\"],\"owasp_mcp\":[\"MCP07\"],\"mitre_atlas\":[],\"eu_ai_act\":[\"Art. 14\",\"Art. 15\"],\"help_uri\":\"https://remmap.com/tools#rule-mcp029\",\"metadata\":{}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_PLG002_PluginMcpUnpinnedOrPlaintext",
+    "expected": false,
+    "body": "{\"rule_id\":\"PLG002\",\"scanner\":\"plugins\",\"title\":\"Plugin MCP Server Is Unpinned or Uses Plaintext Transport\",\"message\":\"An MCP server declared by an agent plugin bundle launches a package without an exact version, or connects to a remote endpoint over plaintext HTTP.\",\"severity\":\"high\",\"target\":\"agent-config.json\",\"line\":1,\"evidence\":\"\",\"remediation\":\"Pin plugin MCP server packages to exact versions and use HTTPS for remote MCP endpoints.\",\"cwe\":[\"CWE-829\"],\"owasp_agentic\":[\"ASI04\"],\"owasp_mcp\":[\"MCP04\"],\"mitre_atlas\":[],\"eu_ai_act\":[],\"help_uri\":\"https://remmap.com/tools#rule-plg002\",\"metadata\":{\"baselined\":true}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_PLG002_PluginMcpUnpinnedOrPlaintext",
+    "expected": false,
+    "body": "{\"rule\":{\"id\":\"PLG002\"},\"event\":{\"module\":\"other\"}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_PLG003_PluginBundleBoundaryConflict",
+    "expected": true,
+    "body": "{\"rule_id\":\"PLG003\",\"scanner\":\"plugins\",\"title\":\"Plugin Bundle Component Escapes the Bundle or Conflicts Within It\",\"message\":\"An agent plugin manifest or hook references a component outside the plugin bundle, or a hook in the bundle pipes remote content into a shell while a skill in the same bundle prohibits that behavior.\",\"severity\":\"medium\",\"target\":\"agent-config.json\",\"line\":1,\"evidence\":\"\",\"remediation\":\"Keep every plugin component inside the bundle directory and make hook behavior consistent with the instructions in the bundled skills.\",\"cwe\":[\"CWE-22\"],\"owasp_agentic\":[\"ASI04\"],\"owasp_mcp\":[],\"mitre_atlas\":[],\"eu_ai_act\":[],\"help_uri\":\"https://remmap.com/tools#rule-plg003\",\"metadata\":{}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_PLG003_PluginBundleBoundaryConflict",
+    "expected": true,
+    "body": "{\"class_uid\":2001,\"class_name\":\"Security Finding\",\"category_uid\":2,\"category_name\":\"Findings\",\"activity_id\":1,\"activity_name\":\"Create\",\"type_uid\":200101,\"type_name\":\"Security Finding: Create\",\"severity_id\":3,\"severity\":\"Medium\",\"status_id\":1,\"status\":\"New\",\"time\":1798675200000,\"time_dt\":\"2026-12-31T00:00:00.000Z\",\"metadata\":{\"version\":\"1.3.0\",\"uid\":\"7eab1c1a9ba67fcbb7a8abd07b48a3ee\",\"product\":{\"name\":\"RemMap\",\"vendor_name\":\"RemMap\",\"version\":\"0.28.4\",\"uid\":\"remmap\"}},\"analytic\":{\"name\":\"PLG003\",\"uid\":\"PLG003\",\"type_id\":1,\"type\":\"Rule\",\"category\":\"plugins\"},\"finding\":{\"uid\":\"7eab1c1a9ba67fcbb7a8abd07b48a3ee\",\"title\":\"Plugin Bundle Component Escapes the Bundle or Conflicts Within It\",\"desc\":\"An agent plugin manifest or hook references a component outside the plugin bundle, or a hook in the bundle pipes remote content into a shell while a skill in the same bundle prohibits that behavior.\",\"src_url\":\"\",\"types\":[\"OWASP Agentic Top 10: ASI04\",\"CWE-22\"]},\"resources\":[{\"name\":\"agent-config.json\",\"uid\":\"agent-config.json:1\",\"type\":\"plugins\"}],\"remediation\":{\"desc\":\"Keep every plugin component inside the bundle directory and make hook behavior consistent with the instructions in the bundled skills.\"},\"unmapped\":{\"scanner\":\"plugins\",\"line\":1,\"evidence\":\"\",\"cwe\":[\"CWE-22\"],\"owasp_agentic\":[\"ASI04\"],\"owasp_mcp\":[]}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_PLG003_PluginBundleBoundaryConflict",
+    "expected": true,
+    "body": "{\"@timestamp\":\"2027-01-01T04:27:12.743218Z\",\"ecs\":{\"version\":\"8.11.0\"},\"event\":{\"kind\":\"alert\",\"category\":[\"configuration\"],\"type\":[\"info\"],\"module\":\"remmap\",\"action\":\"remmap.scan\",\"severity\":3},\"rule\":{\"id\":\"PLG003\",\"name\":\"Plugin Bundle Component Escapes the Bundle or Conflicts Within It\",\"category\":\"plugins\",\"reference\":\"https://remmap.com/tools#rule-plg003\"},\"file\":{\"path\":\"agent-config.json\",\"line\":1},\"message\":\"An agent plugin manifest or hook references a component outside the plugin bundle, or a hook in the bundle pipes remote content into a shell while a skill in the same bundle prohibits that behavior.\",\"labels\":{\"remmap_scanner\":\"plugins\"},\"remmap\":{\"version\":\"0.28.4\",\"scanner\":\"plugins\",\"severity\":\"medium\",\"evidence\":\"\",\"remediation\":\"Keep every plugin component inside the bundle directory and make hook behavior consistent with the instructions in the bundled skills.\",\"fingerprint\":\"cd85f11182b1dbf2\",\"cwe\":[\"CWE-22\"],\"owasp_agentic\":[\"ASI04\"],\"owasp_mcp\":[],\"mitre_atlas\":[]}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_PLG003_PluginBundleBoundaryConflict",
+    "expected": true,
+    "body": "{\"class_uid\":2004,\"class_name\":\"Detection Finding\",\"category_uid\":2,\"category_name\":\"Findings\",\"activity_id\":1,\"activity_name\":\"Create\",\"type_uid\":200401,\"time\":1798723083770,\"severity_id\":4,\"severity\":\"High\",\"message\":\"An agent plugin manifest or hook references a component outside the plugin bundle, or a hook in the bundle pipes remote content into a shell while a skill in the same bundle prohibits that behavior.\",\"metadata\":{\"version\":\"1.3.0\",\"product\":{\"name\":\"RemMap Watch\",\"vendor_name\":\"RemMap\",\"version\":\"0.28.2\"}},\"device\":{\"hostname\":\"test-host.example\",\"os\":{\"name\":\"Darwin\",\"type\":\"arm64\"}},\"finding_info\":{\"uid\":\"PLG003\",\"title\":\"Plugin Bundle Component Escapes the Bundle or Conflicts Within It\",\"desc\":\"Agent security finding\"},\"resources\":[{\"name\":\"agent.py\",\"type\":\"ai_artifact\"}],\"unmapped\":{\"remmap.event_category\":\"security_rule_findings\",\"mitre_atlas\":[],\"owasp\":[],\"otel_genai\":{}}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_PLG003_PluginBundleBoundaryConflict",
+    "expected": true,
+    "body": "{\"@timestamp\":\"2026-12-31T13:18:03.770483Z\",\"ecs\":{\"version\":\"8.11.0\"},\"event\":{\"kind\":\"event\",\"category\":[\"configuration\"],\"type\":[\"change\"],\"module\":\"remmap.watch\",\"action\":\"Create\",\"severity\":4},\"rule\":{\"id\":\"PLG003\",\"name\":\"Plugin Bundle Component Escapes the Bundle or Conflicts Within It\"},\"message\":\"An agent plugin manifest or hook references a component outside the plugin bundle, or a hook in the bundle pipes remote content into a shell while a skill in the same bundle prohibits that behavior.\",\"remmap\":{\"watch_category\":null,\"severity\":\"High\",\"ocsf_class_uid\":2004,\"details\":{\"remmap.event_category\":\"security_rule_findings\",\"mitre_atlas\":[],\"owasp\":[],\"otel_genai\":{}}}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_PLG003_PluginBundleBoundaryConflict",
+    "expected": true,
+    "body": "{\"timestamp\":\"2026-12-31T13:18:03Z\",\"sourcetype\":\"remmap:sarif\",\"scanner_vendor\":\"RemMap\",\"scanner_tool\":\"RemMap\",\"scanner_version\":\"0.28.2\",\"rule_id\":\"PLG003\",\"rule_name\":\"PLG003\",\"severity\":\"medium\",\"sarif_level\":\"error\",\"file_path\":\"agent.py\",\"line\":1,\"message\":\"Plugin Bundle Component Escapes the Bundle or Conflicts Within It: An agent plugin manifest or hook references a component outside the plugin bundle, or a hook in the bundle pipes remote content into a shell while a skill in the same bundle prohibits that behavior.\"}",
+    "response": null
+  },
+  {
+    "notice": "Agent_PLG003_PluginBundleBoundaryConflict",
+    "expected": true,
+    "body": "{\"@timestamp\":\"2026-12-31T13:18:03Z\",\"event\":{\"kind\":\"alert\",\"category\":[\"vulnerability\"],\"type\":[\"info\"],\"module\":\"remmap_ai_security\",\"dataset\":\"remmap_ai_security.sarif_findings\",\"severity\":80},\"rule\":{\"id\":\"PLG003\",\"name\":\"PLG003\",\"ruleset\":\"RemMap\",\"category\":\"ai-security\"},\"vulnerability\":{\"severity\":\"medium\",\"description\":\"Plugin Bundle Component Escapes the Bundle or Conflicts Within It: An agent plugin manifest or hook references a component outside the plugin bundle, or a hook in the bundle pipes remote content into a shell while a skill in the same bundle prohibits that behavior.\",\"scanner\":{\"vendor\":\"RemMap\"}},\"file\":{\"path\":\"agent.py\"},\"remmap\":{\"sarif\":{\"line\":1,\"tool_version\":\"0.28.2\"}}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_PLG003_PluginBundleBoundaryConflict",
+    "expected": true,
+    "body": "{}",
+    "response": "{\"rule_id\":\"PLG003\",\"scanner\":\"plugins\",\"title\":\"Plugin Bundle Component Escapes the Bundle or Conflicts Within It\",\"message\":\"An agent plugin manifest or hook references a component outside the plugin bundle, or a hook in the bundle pipes remote content into a shell while a skill in the same bundle prohibits that behavior.\",\"severity\":\"medium\",\"target\":\"agent-config.json\",\"line\":1,\"evidence\":\"\",\"remediation\":\"Keep every plugin component inside the bundle directory and make hook behavior consistent with the instructions in the bundled skills.\",\"cwe\":[\"CWE-22\"],\"owasp_agentic\":[\"ASI04\"],\"owasp_mcp\":[],\"mitre_atlas\":[],\"eu_ai_act\":[],\"help_uri\":\"https://remmap.com/tools#rule-plg003\",\"metadata\":{}}"
+  },
+  {
+    "notice": "Agent_PLG003_PluginBundleBoundaryConflict",
+    "expected": false,
+    "body": "{\"rule_id\":\"MCP029\",\"scanner\":\"mcp\",\"title\":\"HTTP MCP Server Bound to All Network Interfaces Without Auth or Host/Origin Validation\",\"message\":\"An HTTP, SSE, or Streamable HTTP MCP server listens on every network interface (0.0.0.0, ::, an empty host, or a default of all interfaces) and either requires no authentication or does not validate Host/Origin headers, exposing agent tools to the network and to DNS rebinding.\",\"severity\":\"high\",\"target\":\"agent.py\",\"line\":1,\"evidence\":\"\",\"remediation\":\"\",\"cwe\":[\"CWE-1327\",\"CWE-306\"],\"owasp_agentic\":[\"ASI02\",\"ASI04\"],\"owasp_mcp\":[\"MCP07\"],\"mitre_atlas\":[],\"eu_ai_act\":[\"Art. 14\",\"Art. 15\"],\"help_uri\":\"https://remmap.com/tools#rule-mcp029\",\"metadata\":{}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_PLG003_PluginBundleBoundaryConflict",
+    "expected": false,
+    "body": "{\"rule_id\":\"PLG003\",\"scanner\":\"plugins\",\"title\":\"Plugin Bundle Component Escapes the Bundle or Conflicts Within It\",\"message\":\"An agent plugin manifest or hook references a component outside the plugin bundle, or a hook in the bundle pipes remote content into a shell while a skill in the same bundle prohibits that behavior.\",\"severity\":\"medium\",\"target\":\"agent-config.json\",\"line\":1,\"evidence\":\"\",\"remediation\":\"Keep every plugin component inside the bundle directory and make hook behavior consistent with the instructions in the bundled skills.\",\"cwe\":[\"CWE-22\"],\"owasp_agentic\":[\"ASI04\"],\"owasp_mcp\":[],\"mitre_atlas\":[],\"eu_ai_act\":[],\"help_uri\":\"https://remmap.com/tools#rule-plg003\",\"metadata\":{\"baselined\":true}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_PLG003_PluginBundleBoundaryConflict",
+    "expected": false,
+    "body": "{\"rule\":{\"id\":\"PLG003\"},\"event\":{\"module\":\"other\"}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_CVE_2026_81735",
+    "expected": true,
+    "body": "{\"rule_id\":\"MCP030\",\"scanner\":\"mcp\",\"title\":\"MCP package matches a security advisory\",\"message\":\"Package/server 'mcp-http-server' matches advisory CVE-2026-81735 (critical): affected AI service\",\"severity\":\"critical\",\"target\":\"agent-config.json\",\"line\":1,\"evidence\":\"CVE-2026-81735\",\"remediation\":\"Use only local JSON Pointer references (starting with #) in MCP tool schemas, or inline the referenced definitions. Configure clients to reject remote and file reference resolution.\",\"cwe\":[\"CWE-918\",\"CWE-22\"],\"owasp_agentic\":[\"ASI02\"],\"owasp_mcp\":[\"MCP05\"],\"mitre_atlas\":[],\"eu_ai_act\":[],\"help_uri\":\"https://remmap.com/tools#rule-mcp030\",\"metadata\":{\"advisory_id\":\"CVE-2026-81735\"}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_CVE_2026_81735",
+    "expected": true,
+    "body": "{\"class_uid\":2001,\"class_name\":\"Security Finding\",\"category_uid\":2,\"category_name\":\"Findings\",\"activity_id\":1,\"activity_name\":\"Create\",\"type_uid\":200101,\"type_name\":\"Security Finding: Create\",\"severity_id\":4,\"severity\":\"High\",\"status_id\":1,\"status\":\"New\",\"time\":1798675200000,\"time_dt\":\"2026-12-31T00:00:00.000Z\",\"metadata\":{\"version\":\"1.3.0\",\"uid\":\"ab07e6c75d15ecf362de6ffccc28e319\",\"product\":{\"name\":\"RemMap\",\"vendor_name\":\"RemMap\",\"version\":\"0.28.4\",\"uid\":\"remmap\"}},\"analytic\":{\"name\":\"MCP030\",\"uid\":\"MCP030\",\"category\":\"mcp\"},\"finding\":{\"title\":\"MCP package matches a security advisory\",\"desc\":\"Package/server 'mcp-http-server' matches advisory CVE-2026-81735 (critical): affected AI service\",\"src_url\":\"https://remmap.com/tools#rule-mcp030\"},\"resources\":[{\"name\":\"agent-config.json\",\"uid\":\"agent-config.json:1\",\"type\":\"mcp\"}],\"remediation\":{\"desc\":\"Use only local JSON Pointer references (starting with #) in MCP tool schemas, or inline the referenced definitions. Configure clients to reject remote and file reference resolution.\"},\"unmapped\":{\"scanner\":\"mcp\",\"evidence\":\"CVE-2026-81735\"}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_CVE_2026_81735",
+    "expected": true,
+    "body": "{\"@timestamp\":\"2027-01-01T04:27:12.743486Z\",\"ecs\":{\"version\":\"8.11.0\"},\"event\":{\"kind\":\"alert\",\"category\":[\"configuration\"],\"type\":[\"info\"],\"module\":\"remmap\",\"action\":\"remmap.scan\",\"severity\":4},\"rule\":{\"id\":\"MCP030\",\"name\":\"MCP package matches a security advisory\",\"category\":\"mcp\",\"reference\":\"https://remmap.com/tools#rule-mcp030\"},\"file\":{\"path\":\"agent-config.json\",\"line\":1},\"message\":\"Package/server 'mcp-http-server' matches advisory CVE-2026-81735 (critical): affected AI service\",\"labels\":{\"remmap_scanner\":\"mcp\"},\"remmap\":{\"scanner\":\"mcp\",\"severity\":\"critical\",\"evidence\":\"CVE-2026-81735\"}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_CVE_2026_81735",
+    "expected": true,
+    "body": "{\"event\":{\"kind\":\"state\"},\"package\":{\"name\":\"mcp-http-server\",\"version\":\"1.2.4\"}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_CVE_2026_81735",
+    "expected": true,
+    "body": "{\"rule_id\":\"MCP025\",\"scanner\":\"mcp\",\"title\":\"MCP package matches a security advisory\",\"message\":\"Package mcp-http-server@1.2.4 is affected by CVE-2026-81735: Streamable HTTP and SSE MCP server defaults its listen address to '::' (all interfaces) and applies authentication only when the caller supplies middleware.\",\"severity\":\"critical\",\"target\":\"agent-config.json\",\"line\":1,\"evidence\":\"mcp-http-server@1.2.4\",\"remediation\":\"Use only local JSON Pointer references (starting with #) in MCP tool schemas, or inline the referenced definitions. Configure clients to reject remote and file reference resolution.\",\"cwe\":[\"CWE-918\",\"CWE-22\"],\"owasp_agentic\":[\"ASI02\"],\"owasp_mcp\":[\"MCP05\"],\"mitre_atlas\":[],\"eu_ai_act\":[],\"help_uri\":\"https://remmap.com/tools#rule-mcp025\",\"metadata\":{}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_CVE_2026_81735",
+    "expected": true,
+    "body": "{}",
+    "response": "{\"rule_id\":\"MCP030\",\"scanner\":\"mcp\",\"title\":\"MCP package matches a security advisory\",\"message\":\"Package/server 'mcp-http-server' matches advisory CVE-2026-81735 (critical): affected AI service\",\"severity\":\"critical\",\"target\":\"agent-config.json\",\"line\":1,\"evidence\":\"CVE-2026-81735\",\"remediation\":\"Use only local JSON Pointer references (starting with #) in MCP tool schemas, or inline the referenced definitions. Configure clients to reject remote and file reference resolution.\",\"cwe\":[\"CWE-918\",\"CWE-22\"],\"owasp_agentic\":[\"ASI02\"],\"owasp_mcp\":[\"MCP05\"],\"mitre_atlas\":[],\"eu_ai_act\":[],\"help_uri\":\"https://remmap.com/tools#rule-mcp030\",\"metadata\":{\"advisory_id\":\"CVE-2026-81735\"}}"
+  },
+  {
+    "notice": "Agent_CVE_2026_81735",
+    "expected": false,
+    "body": "{\"rule_id\":\"MCP030\",\"scanner\":\"mcp\",\"title\":\"MCP package matches a security advisory\",\"message\":\"Other advisory\",\"severity\":\"critical\",\"target\":\"agent-config.json\",\"line\":1,\"evidence\":\"CVE-2026-000000\",\"remediation\":\"Use only local JSON Pointer references (starting with #) in MCP tool schemas, or inline the referenced definitions. Configure clients to reject remote and file reference resolution.\",\"cwe\":[\"CWE-918\",\"CWE-22\"],\"owasp_agentic\":[\"ASI02\"],\"owasp_mcp\":[\"MCP05\"],\"mitre_atlas\":[],\"eu_ai_act\":[],\"help_uri\":\"https://remmap.com/tools#rule-mcp030\",\"metadata\":{\"advisory_id\":\"CVE-2026-000000\"}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_CVE_2026_81735",
+    "expected": false,
+    "body": "{\"rule_id\":\"MCP030\",\"scanner\":\"mcp\",\"title\":\"MCP package matches a security advisory\",\"message\":\"Package/server 'mcp-http-server' matches advisory CVE-2026-81735 (critical): affected AI service\",\"severity\":\"critical\",\"target\":\"agent-config.json\",\"line\":1,\"evidence\":\"CVE-2026-81735\",\"remediation\":\"Use only local JSON Pointer references (starting with #) in MCP tool schemas, or inline the referenced definitions. Configure clients to reject remote and file reference resolution.\",\"cwe\":[\"CWE-918\",\"CWE-22\"],\"owasp_agentic\":[\"ASI02\"],\"owasp_mcp\":[\"MCP05\"],\"mitre_atlas\":[],\"eu_ai_act\":[],\"metadata\":{\"advisory_id\":\"CVE-2026-81735\"}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_CVE_2026_81735",
+    "expected": false,
+    "body": "{\"rule_id\":\"MCP030\",\"scanner\":\"mcp\",\"title\":\"MCP package matches a security advisory\",\"message\":\"Package/server 'mcp-http-server' matches advisory CVE-2026-81735 (critical): affected AI service\",\"severity\":\"critical\",\"target\":\"agent-config.json\",\"line\":1,\"evidence\":\"CVE-2026-81735\",\"remediation\":\"Use only local JSON Pointer references (starting with #) in MCP tool schemas, or inline the referenced definitions. Configure clients to reject remote and file reference resolution.\",\"cwe\":[\"CWE-918\",\"CWE-22\"],\"owasp_agentic\":[\"ASI02\"],\"owasp_mcp\":[\"MCP05\"],\"mitre_atlas\":[],\"eu_ai_act\":[],\"help_uri\":\"https://remmap.com/tools#rule-mcp030\",\"metadata\":{\"advisory_id\":\"CVE-2026-81735\",\"baselined\":true}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_CVE_2026_81735",
+    "expected": false,
+    "body": "{\"event\":{\"kind\":\"state\"},\"package\":{\"name\":\"mcp-http-server-other\",\"version\":\"1.2.4\"}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_CVE_2026_81735",
+    "expected": false,
+    "body": "{\"event\":{\"kind\":\"state\"},\"package\":{\"name\":\"mcp-http-server\",\"version\":\"1.1.5\"}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_CVE_2026_81735",
+    "expected": false,
+    "body": "{\"event\":{\"kind\":\"enrichment\"},\"package\":{\"name\":\"mcp-http-server\",\"version\":\"1.2.4\"}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_CVE_2026_81735",
+    "expected": false,
+    "body": "{\"message\":\"Documentation describes CVE-2026-81735\"}",
+    "response": null
+  },
+  {
+    "notice": "Agent_CVE_2026_108391",
+    "expected": true,
+    "body": "{\"rule_id\":\"MCP030\",\"scanner\":\"mcp\",\"title\":\"MCP package matches a security advisory\",\"message\":\"Package/server 'mobile-mcp' matches advisory CVE-2026-108391 (high): affected AI service\",\"severity\":\"high\",\"target\":\"agent-config.json\",\"line\":1,\"evidence\":\"CVE-2026-108391\",\"remediation\":\"Use only local JSON Pointer references (starting with #) in MCP tool schemas, or inline the referenced definitions. Configure clients to reject remote and file reference resolution.\",\"cwe\":[\"CWE-918\",\"CWE-22\"],\"owasp_agentic\":[\"ASI02\"],\"owasp_mcp\":[\"MCP05\"],\"mitre_atlas\":[],\"eu_ai_act\":[],\"help_uri\":\"https://remmap.com/tools#rule-mcp030\",\"metadata\":{\"advisory_id\":\"CVE-2026-108391\"}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_CVE_2026_108391",
+    "expected": true,
+    "body": "{\"class_uid\":2001,\"class_name\":\"Security Finding\",\"category_uid\":2,\"category_name\":\"Findings\",\"activity_id\":1,\"activity_name\":\"Create\",\"type_uid\":200101,\"type_name\":\"Security Finding: Create\",\"severity_id\":4,\"severity\":\"High\",\"status_id\":1,\"status\":\"New\",\"time\":1798675200000,\"time_dt\":\"2026-12-31T00:00:00.000Z\",\"metadata\":{\"version\":\"1.3.0\",\"uid\":\"ab07e6c75d15ecf362de6ffccc28e319\",\"product\":{\"name\":\"RemMap\",\"vendor_name\":\"RemMap\",\"version\":\"0.28.4\",\"uid\":\"remmap\"}},\"analytic\":{\"name\":\"MCP030\",\"uid\":\"MCP030\",\"category\":\"mcp\"},\"finding\":{\"title\":\"MCP package matches a security advisory\",\"desc\":\"Package/server 'mobile-mcp' matches advisory CVE-2026-108391 (high): affected AI service\",\"src_url\":\"https://remmap.com/tools#rule-mcp030\"},\"resources\":[{\"name\":\"agent-config.json\",\"uid\":\"agent-config.json:1\",\"type\":\"mcp\"}],\"remediation\":{\"desc\":\"Use only local JSON Pointer references (starting with #) in MCP tool schemas, or inline the referenced definitions. Configure clients to reject remote and file reference resolution.\"},\"unmapped\":{\"scanner\":\"mcp\",\"evidence\":\"CVE-2026-108391\"}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_CVE_2026_108391",
+    "expected": true,
+    "body": "{\"@timestamp\":\"2027-01-01T04:27:12.743731Z\",\"ecs\":{\"version\":\"8.11.0\"},\"event\":{\"kind\":\"alert\",\"category\":[\"configuration\"],\"type\":[\"info\"],\"module\":\"remmap\",\"action\":\"remmap.scan\",\"severity\":4},\"rule\":{\"id\":\"MCP030\",\"name\":\"MCP package matches a security advisory\",\"category\":\"mcp\",\"reference\":\"https://remmap.com/tools#rule-mcp030\"},\"file\":{\"path\":\"agent-config.json\",\"line\":1},\"message\":\"Package/server 'mobile-mcp' matches advisory CVE-2026-108391 (high): affected AI service\",\"labels\":{\"remmap_scanner\":\"mcp\"},\"remmap\":{\"scanner\":\"mcp\",\"severity\":\"high\",\"evidence\":\"CVE-2026-108391\"}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_CVE_2026_108391",
+    "expected": true,
+    "body": "{\"event\":{\"kind\":\"state\"},\"package\":{\"name\":\"mobile-mcp\",\"version\":\"0.0.50\"}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_CVE_2026_108391",
+    "expected": true,
+    "body": "{\"template-id\":\"remmap-cve-2026-108391\",\"type\":\"http\"}",
+    "response": null
+  },
+  {
+    "notice": "Agent_CVE_2026_108391",
+    "expected": true,
+    "body": "{}",
+    "response": "{\"rule_id\":\"MCP030\",\"scanner\":\"mcp\",\"title\":\"MCP package matches a security advisory\",\"message\":\"Package/server 'mobile-mcp' matches advisory CVE-2026-108391 (high): affected AI service\",\"severity\":\"high\",\"target\":\"agent-config.json\",\"line\":1,\"evidence\":\"CVE-2026-108391\",\"remediation\":\"Use only local JSON Pointer references (starting with #) in MCP tool schemas, or inline the referenced definitions. Configure clients to reject remote and file reference resolution.\",\"cwe\":[\"CWE-918\",\"CWE-22\"],\"owasp_agentic\":[\"ASI02\"],\"owasp_mcp\":[\"MCP05\"],\"mitre_atlas\":[],\"eu_ai_act\":[],\"help_uri\":\"https://remmap.com/tools#rule-mcp030\",\"metadata\":{\"advisory_id\":\"CVE-2026-108391\"}}"
+  },
+  {
+    "notice": "Agent_CVE_2026_108391",
+    "expected": false,
+    "body": "{\"rule_id\":\"MCP030\",\"scanner\":\"mcp\",\"title\":\"MCP package matches a security advisory\",\"message\":\"Other advisory\",\"severity\":\"high\",\"target\":\"agent-config.json\",\"line\":1,\"evidence\":\"CVE-2026-000000\",\"remediation\":\"Use only local JSON Pointer references (starting with #) in MCP tool schemas, or inline the referenced definitions. Configure clients to reject remote and file reference resolution.\",\"cwe\":[\"CWE-918\",\"CWE-22\"],\"owasp_agentic\":[\"ASI02\"],\"owasp_mcp\":[\"MCP05\"],\"mitre_atlas\":[],\"eu_ai_act\":[],\"help_uri\":\"https://remmap.com/tools#rule-mcp030\",\"metadata\":{\"advisory_id\":\"CVE-2026-000000\"}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_CVE_2026_108391",
+    "expected": false,
+    "body": "{\"rule_id\":\"MCP030\",\"scanner\":\"mcp\",\"title\":\"MCP package matches a security advisory\",\"message\":\"Package/server 'mobile-mcp' matches advisory CVE-2026-108391 (high): affected AI service\",\"severity\":\"high\",\"target\":\"agent-config.json\",\"line\":1,\"evidence\":\"CVE-2026-108391\",\"remediation\":\"Use only local JSON Pointer references (starting with #) in MCP tool schemas, or inline the referenced definitions. Configure clients to reject remote and file reference resolution.\",\"cwe\":[\"CWE-918\",\"CWE-22\"],\"owasp_agentic\":[\"ASI02\"],\"owasp_mcp\":[\"MCP05\"],\"mitre_atlas\":[],\"eu_ai_act\":[],\"metadata\":{\"advisory_id\":\"CVE-2026-108391\"}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_CVE_2026_108391",
+    "expected": false,
+    "body": "{\"rule_id\":\"MCP030\",\"scanner\":\"mcp\",\"title\":\"MCP package matches a security advisory\",\"message\":\"Package/server 'mobile-mcp' matches advisory CVE-2026-108391 (high): affected AI service\",\"severity\":\"high\",\"target\":\"agent-config.json\",\"line\":1,\"evidence\":\"CVE-2026-108391\",\"remediation\":\"Use only local JSON Pointer references (starting with #) in MCP tool schemas, or inline the referenced definitions. Configure clients to reject remote and file reference resolution.\",\"cwe\":[\"CWE-918\",\"CWE-22\"],\"owasp_agentic\":[\"ASI02\"],\"owasp_mcp\":[\"MCP05\"],\"mitre_atlas\":[],\"eu_ai_act\":[],\"help_uri\":\"https://remmap.com/tools#rule-mcp030\",\"metadata\":{\"advisory_id\":\"CVE-2026-108391\",\"baselined\":true}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_CVE_2026_108391",
+    "expected": false,
+    "body": "{\"event\":{\"kind\":\"state\"},\"package\":{\"name\":\"mobile-mcp-other\",\"version\":\"0.0.50\"}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_CVE_2026_108391",
+    "expected": false,
+    "body": "{\"event\":{\"kind\":\"state\"},\"package\":{\"name\":\"mobile-mcp\",\"version\":\"0.0.51\"}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_CVE_2026_108391",
+    "expected": false,
+    "body": "{\"event\":{\"kind\":\"enrichment\"},\"package\":{\"name\":\"mobile-mcp\",\"version\":\"0.0.50\"}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_CVE_2026_108391",
+    "expected": false,
+    "body": "{\"message\":\"Documentation describes CVE-2026-108391\"}",
+    "response": null
+  },
+  {
+    "notice": "Agent_CVE_2026_158901",
+    "expected": true,
+    "body": "{\"rule_id\":\"MCP030\",\"scanner\":\"mcp\",\"title\":\"MCP package matches a security advisory\",\"message\":\"Package/server 'DeepTutor' matches advisory CVE-2026-158901 (high): affected AI service\",\"severity\":\"high\",\"target\":\"agent-config.json\",\"line\":1,\"evidence\":\"CVE-2026-158901\",\"remediation\":\"Use only local JSON Pointer references (starting with #) in MCP tool schemas, or inline the referenced definitions. Configure clients to reject remote and file reference resolution.\",\"cwe\":[\"CWE-918\",\"CWE-22\"],\"owasp_agentic\":[\"ASI02\"],\"owasp_mcp\":[\"MCP05\"],\"mitre_atlas\":[],\"eu_ai_act\":[],\"help_uri\":\"https://remmap.com/tools#rule-mcp030\",\"metadata\":{\"advisory_id\":\"CVE-2026-158901\"}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_CVE_2026_158901",
+    "expected": true,
+    "body": "{\"class_uid\":2001,\"class_name\":\"Security Finding\",\"category_uid\":2,\"category_name\":\"Findings\",\"activity_id\":1,\"activity_name\":\"Create\",\"type_uid\":200101,\"type_name\":\"Security Finding: Create\",\"severity_id\":4,\"severity\":\"High\",\"status_id\":1,\"status\":\"New\",\"time\":1798675200000,\"time_dt\":\"2026-12-31T00:00:00.000Z\",\"metadata\":{\"version\":\"1.3.0\",\"uid\":\"ab07e6c75d15ecf362de6ffccc28e319\",\"product\":{\"name\":\"RemMap\",\"vendor_name\":\"RemMap\",\"version\":\"0.28.4\",\"uid\":\"remmap\"}},\"analytic\":{\"name\":\"MCP030\",\"uid\":\"MCP030\",\"category\":\"mcp\"},\"finding\":{\"title\":\"MCP package matches a security advisory\",\"desc\":\"Package/server 'DeepTutor' matches advisory CVE-2026-158901 (high): affected AI service\",\"src_url\":\"https://remmap.com/tools#rule-mcp030\"},\"resources\":[{\"name\":\"agent-config.json\",\"uid\":\"agent-config.json:1\",\"type\":\"mcp\"}],\"remediation\":{\"desc\":\"Use only local JSON Pointer references (starting with #) in MCP tool schemas, or inline the referenced definitions. Configure clients to reject remote and file reference resolution.\"},\"unmapped\":{\"scanner\":\"mcp\",\"evidence\":\"CVE-2026-158901\"}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_CVE_2026_158901",
+    "expected": true,
+    "body": "{\"@timestamp\":\"2027-01-01T04:27:12.743957Z\",\"ecs\":{\"version\":\"8.11.0\"},\"event\":{\"kind\":\"alert\",\"category\":[\"configuration\"],\"type\":[\"info\"],\"module\":\"remmap\",\"action\":\"remmap.scan\",\"severity\":4},\"rule\":{\"id\":\"MCP030\",\"name\":\"MCP package matches a security advisory\",\"category\":\"mcp\",\"reference\":\"https://remmap.com/tools#rule-mcp030\"},\"file\":{\"path\":\"agent-config.json\",\"line\":1},\"message\":\"Package/server 'DeepTutor' matches advisory CVE-2026-158901 (high): affected AI service\",\"labels\":{\"remmap_scanner\":\"mcp\"},\"remmap\":{\"scanner\":\"mcp\",\"severity\":\"high\",\"evidence\":\"CVE-2026-158901\"}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_CVE_2026_158901",
+    "expected": true,
+    "body": "{\"event\":{\"kind\":\"state\"},\"package\":{\"name\":\"DeepTutor\",\"version\":\"1.7.7\"}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_CVE_2026_158901",
+    "expected": true,
+    "body": "{\"template-id\":\"remmap-cve-2026-158901\",\"type\":\"http\"}",
+    "response": null
+  },
+  {
+    "notice": "Agent_CVE_2026_158901",
+    "expected": true,
+    "body": "{}",
+    "response": "{\"rule_id\":\"MCP030\",\"scanner\":\"mcp\",\"title\":\"MCP package matches a security advisory\",\"message\":\"Package/server 'DeepTutor' matches advisory CVE-2026-158901 (high): affected AI service\",\"severity\":\"high\",\"target\":\"agent-config.json\",\"line\":1,\"evidence\":\"CVE-2026-158901\",\"remediation\":\"Use only local JSON Pointer references (starting with #) in MCP tool schemas, or inline the referenced definitions. Configure clients to reject remote and file reference resolution.\",\"cwe\":[\"CWE-918\",\"CWE-22\"],\"owasp_agentic\":[\"ASI02\"],\"owasp_mcp\":[\"MCP05\"],\"mitre_atlas\":[],\"eu_ai_act\":[],\"help_uri\":\"https://remmap.com/tools#rule-mcp030\",\"metadata\":{\"advisory_id\":\"CVE-2026-158901\"}}"
+  },
+  {
+    "notice": "Agent_CVE_2026_158901",
+    "expected": false,
+    "body": "{\"rule_id\":\"MCP030\",\"scanner\":\"mcp\",\"title\":\"MCP package matches a security advisory\",\"message\":\"Other advisory\",\"severity\":\"high\",\"target\":\"agent-config.json\",\"line\":1,\"evidence\":\"CVE-2026-000000\",\"remediation\":\"Use only local JSON Pointer references (starting with #) in MCP tool schemas, or inline the referenced definitions. Configure clients to reject remote and file reference resolution.\",\"cwe\":[\"CWE-918\",\"CWE-22\"],\"owasp_agentic\":[\"ASI02\"],\"owasp_mcp\":[\"MCP05\"],\"mitre_atlas\":[],\"eu_ai_act\":[],\"help_uri\":\"https://remmap.com/tools#rule-mcp030\",\"metadata\":{\"advisory_id\":\"CVE-2026-000000\"}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_CVE_2026_158901",
+    "expected": false,
+    "body": "{\"rule_id\":\"MCP030\",\"scanner\":\"mcp\",\"title\":\"MCP package matches a security advisory\",\"message\":\"Package/server 'DeepTutor' matches advisory CVE-2026-158901 (high): affected AI service\",\"severity\":\"high\",\"target\":\"agent-config.json\",\"line\":1,\"evidence\":\"CVE-2026-158901\",\"remediation\":\"Use only local JSON Pointer references (starting with #) in MCP tool schemas, or inline the referenced definitions. Configure clients to reject remote and file reference resolution.\",\"cwe\":[\"CWE-918\",\"CWE-22\"],\"owasp_agentic\":[\"ASI02\"],\"owasp_mcp\":[\"MCP05\"],\"mitre_atlas\":[],\"eu_ai_act\":[],\"metadata\":{\"advisory_id\":\"CVE-2026-158901\"}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_CVE_2026_158901",
+    "expected": false,
+    "body": "{\"rule_id\":\"MCP030\",\"scanner\":\"mcp\",\"title\":\"MCP package matches a security advisory\",\"message\":\"Package/server 'DeepTutor' matches advisory CVE-2026-158901 (high): affected AI service\",\"severity\":\"high\",\"target\":\"agent-config.json\",\"line\":1,\"evidence\":\"CVE-2026-158901\",\"remediation\":\"Use only local JSON Pointer references (starting with #) in MCP tool schemas, or inline the referenced definitions. Configure clients to reject remote and file reference resolution.\",\"cwe\":[\"CWE-918\",\"CWE-22\"],\"owasp_agentic\":[\"ASI02\"],\"owasp_mcp\":[\"MCP05\"],\"mitre_atlas\":[],\"eu_ai_act\":[],\"help_uri\":\"https://remmap.com/tools#rule-mcp030\",\"metadata\":{\"advisory_id\":\"CVE-2026-158901\",\"baselined\":true}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_CVE_2026_158901",
+    "expected": false,
+    "body": "{\"event\":{\"kind\":\"state\"},\"package\":{\"name\":\"DeepTutor-other\",\"version\":\"1.7.7\"}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_CVE_2026_158901",
+    "expected": false,
+    "body": "{\"event\":{\"kind\":\"state\"},\"package\":{\"name\":\"DeepTutor\",\"version\":\"1.7.8\"}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_CVE_2026_158901",
+    "expected": false,
+    "body": "{\"event\":{\"kind\":\"enrichment\"},\"package\":{\"name\":\"DeepTutor\",\"version\":\"1.7.7\"}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_CVE_2026_158901",
+    "expected": false,
+    "body": "{\"message\":\"Documentation describes CVE-2026-158901\"}",
+    "response": null
+  },
+  {
+    "notice": "Agent_CVE_2026_158256",
+    "expected": true,
+    "body": "{\"rule_id\":\"MCP030\",\"scanner\":\"mcp\",\"title\":\"MCP package matches a security advisory\",\"message\":\"Package/server 'tidewave_rails' matches advisory CVE-2026-158256 (high): affected AI service\",\"severity\":\"high\",\"target\":\"agent-config.json\",\"line\":1,\"evidence\":\"CVE-2026-158256\",\"remediation\":\"Use only local JSON Pointer references (starting with #) in MCP tool schemas, or inline the referenced definitions. Configure clients to reject remote and file reference resolution.\",\"cwe\":[\"CWE-918\",\"CWE-22\"],\"owasp_agentic\":[\"ASI02\"],\"owasp_mcp\":[\"MCP05\"],\"mitre_atlas\":[],\"eu_ai_act\":[],\"help_uri\":\"https://remmap.com/tools#rule-mcp030\",\"metadata\":{\"advisory_id\":\"CVE-2026-158256\"}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_CVE_2026_158256",
+    "expected": true,
+    "body": "{\"class_uid\":2001,\"class_name\":\"Security Finding\",\"category_uid\":2,\"category_name\":\"Findings\",\"activity_id\":1,\"activity_name\":\"Create\",\"type_uid\":200101,\"type_name\":\"Security Finding: Create\",\"severity_id\":4,\"severity\":\"High\",\"status_id\":1,\"status\":\"New\",\"time\":1798675200000,\"time_dt\":\"2026-12-31T00:00:00.000Z\",\"metadata\":{\"version\":\"1.3.0\",\"uid\":\"ab07e6c75d15ecf362de6ffccc28e319\",\"product\":{\"name\":\"RemMap\",\"vendor_name\":\"RemMap\",\"version\":\"0.28.4\",\"uid\":\"remmap\"}},\"analytic\":{\"name\":\"MCP030\",\"uid\":\"MCP030\",\"category\":\"mcp\"},\"finding\":{\"title\":\"MCP package matches a security advisory\",\"desc\":\"Package/server 'tidewave_rails' matches advisory CVE-2026-158256 (high): affected AI service\",\"src_url\":\"https://remmap.com/tools#rule-mcp030\"},\"resources\":[{\"name\":\"agent-config.json\",\"uid\":\"agent-config.json:1\",\"type\":\"mcp\"}],\"remediation\":{\"desc\":\"Use only local JSON Pointer references (starting with #) in MCP tool schemas, or inline the referenced definitions. Configure clients to reject remote and file reference resolution.\"},\"unmapped\":{\"scanner\":\"mcp\",\"evidence\":\"CVE-2026-158256\"}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_CVE_2026_158256",
+    "expected": true,
+    "body": "{\"@timestamp\":\"2027-01-01T04:27:12.744175Z\",\"ecs\":{\"version\":\"8.11.0\"},\"event\":{\"kind\":\"alert\",\"category\":[\"configuration\"],\"type\":[\"info\"],\"module\":\"remmap\",\"action\":\"remmap.scan\",\"severity\":4},\"rule\":{\"id\":\"MCP030\",\"name\":\"MCP package matches a security advisory\",\"category\":\"mcp\",\"reference\":\"https://remmap.com/tools#rule-mcp030\"},\"file\":{\"path\":\"agent-config.json\",\"line\":1},\"message\":\"Package/server 'tidewave_rails' matches advisory CVE-2026-158256 (high): affected AI service\",\"labels\":{\"remmap_scanner\":\"mcp\"},\"remmap\":{\"scanner\":\"mcp\",\"severity\":\"high\",\"evidence\":\"CVE-2026-158256\"}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_CVE_2026_158256",
+    "expected": true,
+    "body": "{\"event\":{\"kind\":\"state\"},\"package\":{\"name\":\"tidewave_rails\",\"version\":\"0.9.1\"}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_CVE_2026_158256",
+    "expected": true,
+    "body": "{}",
+    "response": "{\"rule_id\":\"MCP030\",\"scanner\":\"mcp\",\"title\":\"MCP package matches a security advisory\",\"message\":\"Package/server 'tidewave_rails' matches advisory CVE-2026-158256 (high): affected AI service\",\"severity\":\"high\",\"target\":\"agent-config.json\",\"line\":1,\"evidence\":\"CVE-2026-158256\",\"remediation\":\"Use only local JSON Pointer references (starting with #) in MCP tool schemas, or inline the referenced definitions. Configure clients to reject remote and file reference resolution.\",\"cwe\":[\"CWE-918\",\"CWE-22\"],\"owasp_agentic\":[\"ASI02\"],\"owasp_mcp\":[\"MCP05\"],\"mitre_atlas\":[],\"eu_ai_act\":[],\"help_uri\":\"https://remmap.com/tools#rule-mcp030\",\"metadata\":{\"advisory_id\":\"CVE-2026-158256\"}}"
+  },
+  {
+    "notice": "Agent_CVE_2026_158256",
+    "expected": false,
+    "body": "{\"rule_id\":\"MCP030\",\"scanner\":\"mcp\",\"title\":\"MCP package matches a security advisory\",\"message\":\"Other advisory\",\"severity\":\"high\",\"target\":\"agent-config.json\",\"line\":1,\"evidence\":\"CVE-2026-000000\",\"remediation\":\"Use only local JSON Pointer references (starting with #) in MCP tool schemas, or inline the referenced definitions. Configure clients to reject remote and file reference resolution.\",\"cwe\":[\"CWE-918\",\"CWE-22\"],\"owasp_agentic\":[\"ASI02\"],\"owasp_mcp\":[\"MCP05\"],\"mitre_atlas\":[],\"eu_ai_act\":[],\"help_uri\":\"https://remmap.com/tools#rule-mcp030\",\"metadata\":{\"advisory_id\":\"CVE-2026-000000\"}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_CVE_2026_158256",
+    "expected": false,
+    "body": "{\"rule_id\":\"MCP030\",\"scanner\":\"mcp\",\"title\":\"MCP package matches a security advisory\",\"message\":\"Package/server 'tidewave_rails' matches advisory CVE-2026-158256 (high): affected AI service\",\"severity\":\"high\",\"target\":\"agent-config.json\",\"line\":1,\"evidence\":\"CVE-2026-158256\",\"remediation\":\"Use only local JSON Pointer references (starting with #) in MCP tool schemas, or inline the referenced definitions. Configure clients to reject remote and file reference resolution.\",\"cwe\":[\"CWE-918\",\"CWE-22\"],\"owasp_agentic\":[\"ASI02\"],\"owasp_mcp\":[\"MCP05\"],\"mitre_atlas\":[],\"eu_ai_act\":[],\"metadata\":{\"advisory_id\":\"CVE-2026-158256\"}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_CVE_2026_158256",
+    "expected": false,
+    "body": "{\"rule_id\":\"MCP030\",\"scanner\":\"mcp\",\"title\":\"MCP package matches a security advisory\",\"message\":\"Package/server 'tidewave_rails' matches advisory CVE-2026-158256 (high): affected AI service\",\"severity\":\"high\",\"target\":\"agent-config.json\",\"line\":1,\"evidence\":\"CVE-2026-158256\",\"remediation\":\"Use only local JSON Pointer references (starting with #) in MCP tool schemas, or inline the referenced definitions. Configure clients to reject remote and file reference resolution.\",\"cwe\":[\"CWE-918\",\"CWE-22\"],\"owasp_agentic\":[\"ASI02\"],\"owasp_mcp\":[\"MCP05\"],\"mitre_atlas\":[],\"eu_ai_act\":[],\"help_uri\":\"https://remmap.com/tools#rule-mcp030\",\"metadata\":{\"advisory_id\":\"CVE-2026-158256\",\"baselined\":true}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_CVE_2026_158256",
+    "expected": false,
+    "body": "{\"event\":{\"kind\":\"state\"},\"package\":{\"name\":\"tidewave_rails-other\",\"version\":\"0.9.1\"}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_CVE_2026_158256",
+    "expected": false,
+    "body": "{\"event\":{\"kind\":\"state\"},\"package\":{\"name\":\"tidewave_rails\",\"version\":\"0.9.2\"}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_CVE_2026_158256",
+    "expected": false,
+    "body": "{\"event\":{\"kind\":\"enrichment\"},\"package\":{\"name\":\"tidewave_rails\",\"version\":\"0.9.1\"}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_CVE_2026_158256",
+    "expected": false,
+    "body": "{\"message\":\"Documentation describes CVE-2026-158256\"}",
+    "response": null
+  }
+]

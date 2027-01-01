@@ -4,6 +4,9 @@
 
 ### Added
 
+- Added MITRE ATLAS 2026.12 and additional MITRE ATT&CK Enterprise 20.2 mappings for AI security detections, with pinned identifier validation and an advisory catalog.
+- Added detections for MCP schema references (MCP045, MCP046), Docker socket mounts in AI workloads (MCP047), vulnerable OAuth2 Proxy deployments (GWY008), and agent plugin bundles (PLG001-PLG003), with positive and negative fixtures.
+- Added advisory detections for CVE-2026-81735, CVE-2026-108391, CVE-2026-158901, and CVE-2026-158256.
 - Added runtime detections for agent framework code execution without isolation (A2A030), LiteLLM authentication fail-open events (GWY007), Ollama wildcard browser origins (MDL043), and disabled vLLM prefix caching (OPT028). Included positive and negative fixtures.
 
 ## [0.3.1] - 2026-12-31

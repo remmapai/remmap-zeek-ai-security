@@ -213,3 +213,36 @@ For Sigma, Splunk, and Elastic, store AutoGen warnings, LiteLLM authentication w
 The vLLM prefix caching event is a low-severity optimization signal, not a security incident.
 
 The `scripts/serving-runtime.zeek` module reads forwarded audit events and service logs from unencrypted HTTP. Disable it with `redef RemMap::enable_serving_runtime_detection = F;` or exempt sources with `RemMap::serving_runtime_exempt_subnets`.
+
+## AI Deployment and Plugin Findings
+
+| Detection | Source | Zeek notice |
+| --- | --- | --- |
+| MCP Tool Schema Uses a Non-Local Reference | [MCP045](https://remmap.com/tools#rule-mcp045) | `RemMap::Agent_MCP045_McpNonlocalSchemaReference` |
+| MCP Client Resolves Unrestricted Schema References | [MCP046](https://remmap.com/tools#rule-mcp046) | `RemMap::Agent_MCP046_McpUnrestrictedSchemaResolution` |
+| AI Workload Mounts the Host Docker Socket | [MCP047](https://remmap.com/tools#rule-mcp047) | `RemMap::Agent_MCP047_AiWorkloadDockerSocket` |
+| Vulnerable OAuth2 Proxy Protects an AI Service | [GWY008](https://remmap.com/tools#rule-gwy008) | `RemMap::Agent_GWY008_VulnerableOauth2ProxyAi` |
+| Agent Plugin Hook Runs a Risky Command | [PLG001](https://remmap.com/tools#rule-plg001) | `RemMap::Agent_PLG001_PluginHookRiskyCommand` |
+| Agent Plugin MCP Server Is Unpinned or Uses Plaintext | [PLG002](https://remmap.com/tools#rule-plg002) | `RemMap::Agent_PLG002_PluginMcpUnpinnedOrPlaintext` |
+| Agent Plugin Bundle Escapes Its Directory or Conflicts | [PLG003](https://remmap.com/tools#rule-plg003) | `RemMap::Agent_PLG003_PluginBundleBoundaryConflict` |
+| Affected mcp-http-server Release | [CVE-2026-81735](https://nvd.nist.gov/vuln/detail/CVE-2026-81735) | `RemMap::Agent_CVE_2026_81735` |
+| Vulnerable mobile-mcp SSE Server | [CVE-2026-108391](https://nvd.nist.gov/vuln/detail/CVE-2026-108391) | `RemMap::Agent_CVE_2026_108391` |
+| Vulnerable DeepTutor MCP Settings | [CVE-2026-158901](https://nvd.nist.gov/vuln/detail/CVE-2026-158901) | `RemMap::Agent_CVE_2026_158901` |
+| Vulnerable Tidewave for Rails Remote Access | [CVE-2026-158256](https://nvd.nist.gov/vuln/detail/CVE-2026-158256) | `RemMap::Agent_CVE_2026_158256` |
+
+These detections match RemMap findings and the corresponding RemMap Zeek notices. Baselined findings are excluded.
+
+The advisory detections also match ECS software inventory events with `event.kind` = `state` and the affected `package.name` and `package.version`.
+The mobile-mcp and DeepTutor detections match native Nuclei JSONL results for the corresponding RemMap HTTP templates.
+
+The `scripts/deployment-findings.zeek` module reads forwarded audit events from unencrypted HTTP. Disable it with `redef RemMap::enable_deployment_findings_detection = F;` or exempt sources with `RemMap::deployment_findings_exempt_subnets`.
+
+## MITRE ATLAS and ATT&CK
+
+56 AI security detections are mapped to specific techniques in MITRE ATLAS 2026.12 and MITRE ATT&CK Enterprise 20.2. See the [searchable mapping table](mappings/README.md) or the [JSON catalog](mappings/mitre-mappings.json).
+
+Notice type declarations document the corresponding MITRE ATLAS and ATT&CK identifiers.
+
+The [AI advisory catalog](mappings/ai-advisories.json) lists affected products, affected versions, and sources for the AI service advisories detected by this pack.
+
+Run `python3 mappings/check_mitre_mappings.py` to verify mapped identifiers against the pinned MITRE data.

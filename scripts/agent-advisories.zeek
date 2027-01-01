@@ -15,10 +15,13 @@ export {
 
     redef enum Notice::Type += {
         ## Pullfrog Codex Configuration Change (CVE-2026-162880).
+        ## MITRE ATLAS: AML.T0081, AML.T0103. MITRE ATT&CK: T1059, T1565.001.
         Pullfrog_Codex_Config_Write,
         ## ARTEX Agent Traffic Reading (CVE-2026-162817).
+        ## MITRE ATLAS: AML.T0086, AML.T0053. MITRE ATT&CK: T1552, T1040.
         ARTEX_Traffic_Tool_Access,
         ## ARTEX Browser Access to Internal Destinations (CVE-2026-162831).
+        ## MITRE ATLAS: AML.T0055, AML.T0089. MITRE ATT&CK: T1552, T1552.005.
         ARTEX_Browser_Internal_Access,
     };
 }

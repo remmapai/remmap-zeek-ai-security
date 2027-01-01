@@ -1,0 +1,77 @@
+{
+  "schema": "remmap-siem-advisories/1",
+  "source": "https://github.com/remmapai/remmap",
+  "advisories": [
+    {
+      "cve": "CVE-2026-81735",
+      "title": "Affected mcp-http-server Release",
+      "level": "critical",
+      "products": [
+        "mcp-http-server"
+      ],
+      "affected": "1.2.0-beta.0, 1.2.0, 1.2.1-beta.0, 1.2.1-beta.1, 1.2.1-beta.2, 1.2.1, 1.2.2, 1.2.3, 1.2.4",
+      "description": "npm mcp-http-server releases listed by RemMap for CVE-2026-81735 listen on all interfaces by default and apply authentication only when middleware is supplied. Replace the affected release with a release confirmed to be unaffected and require authentication.",
+      "source": "https://nvd.nist.gov/vuln/detail/CVE-2026-81735",
+      "versions": [
+        "1.2.0-beta.0",
+        "1.2.0",
+        "1.2.1-beta.0",
+        "1.2.1-beta.1",
+        "1.2.1-beta.2",
+        "1.2.1",
+        "1.2.2",
+        "1.2.3",
+        "1.2.4"
+      ]
+    },
+    {
+      "cve": "CVE-2026-108391",
+      "title": "Vulnerable mobile-mcp SSE Server",
+      "level": "high",
+      "products": [
+        "mobile-mcp",
+        "mobile-next:mobile-mcp"
+      ],
+      "affected": "< 0.0.51",
+      "description": "mobile-mcp before 0.0.51 binds to all interfaces without authentication when started in SSE mode with --port (CVE-2026-108391). Upgrade to mobile-mcp 0.0.51 or later.",
+      "source": "https://nvd.nist.gov/vuln/detail/CVE-2026-108391",
+      "nuclei_template_id": "remmap-cve-2026-108391"
+    },
+    {
+      "cve": "CVE-2026-158901",
+      "title": "Vulnerable DeepTutor MCP Settings",
+      "level": "high",
+      "products": [
+        "DeepTutor"
+      ],
+      "affected": "<= 1.7.7",
+      "description": "DeepTutor through 1.7.7 allows any origin with credentials when authentication is disabled, exposing MCP server settings (CVE-2026-158901). Upgrade to a release later than 1.7.7 and require authentication.",
+      "source": "https://nvd.nist.gov/vuln/detail/CVE-2026-158901",
+      "nuclei_template_id": "remmap-cve-2026-158901"
+    },
+    {
+      "cve": "CVE-2026-158256",
+      "title": "Vulnerable Tidewave for Rails Remote Access",
+      "level": "high",
+      "products": [
+        "tidewave_rails",
+        "tidewave"
+      ],
+      "affected": ">= 0.2.0, < 0.9.2",
+      "description": "Tidewave for Rails 0.2.0 before 0.9.2 enables allow_remote_access by default, skipping loopback checks (CVE-2026-158256). Upgrade to Tidewave 0.9.2 or later and disable remote access.",
+      "source": "https://nvd.nist.gov/vuln/detail/CVE-2026-158256"
+    },
+    {
+      "cve": "CVE-2026-162896",
+      "title": "Vulnerable OAuth2 Proxy Protects an AI Service",
+      "level": "high",
+      "products": [
+        "oauth2-proxy"
+      ],
+      "affected": ">= 7.5.1, <= 7.15.4",
+      "remmap_rule_id": "GWY008",
+      "description": "A deployment places OAuth2 Proxy 7.5.1 through 7.15.4 in front of an MCP server, LLM gateway, or model service. CVE-2026-162896 allows authentication bypass when path-based authentication exemptions are configured and the downstream service interprets request paths differently.",
+      "source": "https://nvd.nist.gov/vuln/detail/CVE-2026-162896"
+    }
+  ]
+}

@@ -15,18 +15,25 @@ export {
 
     redef enum Notice::Type += {
         ## MCP Credentials in Configuration or Launch Arguments.
+        ## MITRE ATLAS: AML.T0083, AML.T0055. MITRE ATT&CK: T1552.001.
         MCP_Launch_Credentials,
         ## MCP Remote Browser Control.
+        ## MITRE ATLAS: AML.T0053, AML.T0156. MITRE ATT&CK: T1021.
         MCP_Remote_Browser_Control,
         ## MCP Lethal Trifecta.
+        ## MITRE ATLAS: AML.T0086, AML.T0051.001. MITRE ATT&CK: T1567.
         MCP_Lethal_Trifecta,
         ## Email-to-Agent Pipeline Security Risks.
+        ## MITRE ATLAS: AML.T0051.001, AML.T0052.000. MITRE ATT&CK: T1190.
         A2A_Email_Agent_Risk,
         ## Unverified AI Agent Identity Grants.
+        ## MITRE ATLAS: AML.T0073, AML.T0012. MITRE ATT&CK: T1556, T1078.
         A2A_Unverified_Agent_Identity,
         ## Overprivileged Review-Only Subagent.
+        ## MITRE ATLAS: AML.T0053, AML.T0081. MITRE ATT&CK: T1059, T1098.
         A2A_Review_Subagent_Privileges,
         ## Risky Agent Tool Calls Reported in Threat Feed.
+        ## MITRE ATLAS: AML.T0053, AML.T0102. MITRE ATT&CK: T1059.
         MCP_Risky_Tool_Invocation,
     };
 }

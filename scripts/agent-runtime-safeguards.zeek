@@ -12,36 +12,52 @@ export {
 
     redef enum Notice::Type += {
         ## MCP Form Elicitation Requests Credentials (MCP034).
+        ## MITRE ATLAS: AML.T0098, AML.T0052. MITRE ATT&CK: T1552, T1528.
         Agent_MCP034_McpCredentialElicitation,
         ## MCP Container Launched with Weakened Host Isolation (MCP035).
+        ## MITRE ATLAS: AML.T0105, AML.T0132. MITRE ATT&CK: T1059, T1611.
         Agent_MCP035_McpContainerIsolation,
         ## MCP Server Returns Raw Subprocess Errors (MCP036).
+        ## MITRE ATLAS: AML.T0098, AML.T0055. MITRE ATT&CK: T1552.
         Agent_MCP036_McpSubprocessErrorDisclosure,
         ## Agent Credential Exchange Follows HTTP Redirects (MCP037).
+        ## MITRE ATLAS: AML.T0025. MITRE ATT&CK: T1552, T1550.001.
         Agent_MCP037_AgentCredentialRedirect,
         ## Untrusted External Content Stored in Agent Memory (MCP038).
+        ## MITRE ATLAS: AML.T0080.000, AML.T0051.001. MITRE ATT&CK: T1195.002, T1565.001.
         Agent_MCP038_AgentMemoryUntrustedContent,
         ## LangChain Dangerous Deserialization Enabled (MCP039).
+        ## MITRE ATLAS: AML.T0011.000, AML.T0148. MITRE ATT&CK: T1059, T1204.002.
         Agent_MCP039_LangchainDangerousLoading,
         ## LangGraph Checkpoint Serializer Enables Unrestricted Deserialization (MCP040).
+        ## MITRE ATLAS: AML.T0011.000, AML.T0148. MITRE ATT&CK: T1059, T1203.
         Agent_MCP040_LanggraphCheckpointDeserialization,
         ## Agent Disables Approval for All Tool Calls (MCP041).
+        ## MITRE ATLAS: AML.T0081, AML.T0053. MITRE ATT&CK: T1059, T1685.
         Agent_MCP041_AgentToolApprovalDisabled,
         ## Model Serving Runtime Enables Privileged Modes (MDL041).
+        ## MITRE ATLAS: AML.T0132, AML.T0050. MITRE ATT&CK: T1059, T1190.
         Agent_MDL041_ModelServingPrivilegedRuntime,
         ## Model Serving Accepts Caller-Supplied Chat Templates (MDL042).
+        ## MITRE ATLAS: AML.T0051.000, AML.T0049. MITRE ATT&CK: T1190.
         Agent_MDL042_ModelServingRequestTemplates,
         ## Pulumi MCP Server Loads Provider Schema (CVE-2026-82515).
+        ## MITRE ATLAS: AML.T0010.005, AML.T0011.002. MITRE ATT&CK: T1059, T1195.001.
         PulumiMcpProviderSchema,
         ## Godot MCP Request Uses Path as Node Type (CVE-2026-161559).
+        ## MITRE ATLAS: AML.T0050, AML.T0053. MITRE ATT&CK: T1059.
         GodotMcpScriptPath,
         ## Gmail MCP Attachment Filename Traversal (CVE-2026-161558).
+        ## MITRE ATLAS: AML.T0053, AML.T0037. MITRE ATT&CK: T1059, T1083.
         GmailMcpAttachmentTraversal,
         ## ARTEX Text Plain MCP Server Registration (CVE-2026-147689).
+        ## MITRE ATLAS: AML.T0081, AML.T0010.005. MITRE ATT&CK: T1190, T1195.001.
         ArtexTextPlainMcpRegistration,
         ## ARTEX Ask Operator Requests Sensitive File (CVE-2026-162806).
+        ## MITRE ATLAS: AML.T0037, AML.T0053. MITRE ATT&CK: T1552, T1005.
         ArtexAskOperatorSensitiveFile,
         ## ARTEX LLM Model Request Redirected (CVE-2026-162840).
+        ## MITRE ATLAS: AML.T0040. MITRE ATT&CK: T1552, T1557.
         ArtexLlmModelRedirect,
     };
 }
