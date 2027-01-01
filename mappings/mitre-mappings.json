@@ -1549,6 +1549,198 @@
           "url": "https://attack.mitre.org/techniques/T1499/"
         }
       ]
+    },
+    {
+      "detection": "Agent_AGP001_CodingAgentApprovalBypass",
+      "title": "RemMap::Agent_AGP001_CodingAgentApprovalBypass",
+      "mitre_atlas": [
+        {
+          "id": "AML.T0081",
+          "name": "Modify AI Agent Configuration",
+          "url": "https://atlas.mitre.org/techniques/AML.T0081"
+        },
+        {
+          "id": "AML.T0050",
+          "name": "Command and Scripting Interpreter",
+          "url": "https://atlas.mitre.org/techniques/AML.T0050"
+        }
+      ],
+      "mitre_attack": [
+        {
+          "id": "T1059",
+          "name": "Command and Scripting Interpreter",
+          "url": "https://attack.mitre.org/techniques/T1059/"
+        }
+      ]
+    },
+    {
+      "detection": "Agent_AGP002_CodingAgentUnrestrictedAllowlist",
+      "title": "RemMap::Agent_AGP002_CodingAgentUnrestrictedAllowlist",
+      "mitre_atlas": [
+        {
+          "id": "AML.T0081",
+          "name": "Modify AI Agent Configuration",
+          "url": "https://atlas.mitre.org/techniques/AML.T0081"
+        },
+        {
+          "id": "AML.T0053",
+          "name": "AI Agent Tool Invocation",
+          "url": "https://atlas.mitre.org/techniques/AML.T0053"
+        }
+      ],
+      "mitre_attack": [
+        {
+          "id": "T1059",
+          "name": "Command and Scripting Interpreter",
+          "url": "https://attack.mitre.org/techniques/T1059/"
+        }
+      ]
+    },
+    {
+      "detection": "Agent_AGP003_CodingAgentRemoteHook",
+      "title": "RemMap::Agent_AGP003_CodingAgentRemoteHook",
+      "mitre_atlas": [
+        {
+          "id": "AML.T0081",
+          "name": "Modify AI Agent Configuration",
+          "url": "https://atlas.mitre.org/techniques/AML.T0081"
+        },
+        {
+          "id": "AML.T0142",
+          "name": "Event Triggered Execution",
+          "url": "https://atlas.mitre.org/techniques/AML.T0142"
+        }
+      ],
+      "mitre_attack": [
+        {
+          "id": "T1546",
+          "name": "Event Triggered Execution",
+          "url": "https://attack.mitre.org/techniques/T1546/"
+        }
+      ]
+    },
+    {
+      "detection": "Agent_AGP004_CodingAgentBroadTrust",
+      "title": "RemMap::Agent_AGP004_CodingAgentBroadTrust",
+      "mitre_atlas": [
+        {
+          "id": "AML.T0010.005",
+          "name": "AI Agent Tool",
+          "url": "https://atlas.mitre.org/techniques/AML.T0010.005"
+        },
+        {
+          "id": "AML.T0081",
+          "name": "Modify AI Agent Configuration",
+          "url": "https://atlas.mitre.org/techniques/AML.T0081"
+        }
+      ],
+      "mitre_attack": [
+        {
+          "id": "T1195.002",
+          "name": "Compromise Software Supply Chain",
+          "url": "https://attack.mitre.org/techniques/T1195/002/"
+        }
+      ]
+    },
+    {
+      "detection": "Agent_AGP005_CodingAgentWeakenedSafeguards",
+      "title": "RemMap::Agent_AGP005_CodingAgentWeakenedSafeguards",
+      "mitre_atlas": [
+        {
+          "id": "AML.T0081",
+          "name": "Modify AI Agent Configuration",
+          "url": "https://atlas.mitre.org/techniques/AML.T0081"
+        },
+        {
+          "id": "AML.T0154",
+          "name": "Tamper with AI Agent Monitoring",
+          "url": "https://atlas.mitre.org/techniques/AML.T0154"
+        }
+      ],
+      "mitre_attack": [
+        {
+          "id": "T1685",
+          "name": "Disable or Modify Tools",
+          "url": "https://attack.mitre.org/techniques/T1685/"
+        }
+      ]
+    },
+    {
+      "detection": "Agent_TRC030_TraceUnmaskedSensitiveData",
+      "title": "RemMap::Agent_TRC030_TraceUnmaskedSensitiveData",
+      "mitre_atlas": [
+        {
+          "id": "AML.T0055",
+          "name": "Unsecured Credentials",
+          "url": "https://atlas.mitre.org/techniques/AML.T0055"
+        },
+        {
+          "id": "AML.T0086",
+          "name": "Exfiltration via AI Agent Tool Invocation",
+          "url": "https://atlas.mitre.org/techniques/AML.T0086"
+        }
+      ],
+      "mitre_attack": [
+        {
+          "id": "T1552.001",
+          "name": "Credentials In Files",
+          "url": "https://attack.mitre.org/techniques/T1552/001/"
+        }
+      ]
+    },
+    {
+      "detection": "Agent_TRC031_TraceUnusedToolGrants",
+      "title": "RemMap::Agent_TRC031_TraceUnusedToolGrants",
+      "mitre_atlas": [
+        {
+          "id": "AML.T0053",
+          "name": "AI Agent Tool Invocation",
+          "url": "https://atlas.mitre.org/techniques/AML.T0053"
+        }
+      ],
+      "mitre_attack": [
+        {
+          "id": "T1078",
+          "name": "Valid Accounts",
+          "url": "https://attack.mitre.org/techniques/T1078/"
+        }
+      ]
+    },
+    {
+      "detection": "Agent_MW001_MiddlewareToolOperationDenied",
+      "title": "RemMap::Agent_MW001_MiddlewareToolOperationDenied",
+      "mitre_atlas": [
+        {
+          "id": "AML.T0053",
+          "name": "AI Agent Tool Invocation",
+          "url": "https://atlas.mitre.org/techniques/AML.T0053"
+        }
+      ],
+      "mitre_attack": [
+        {
+          "id": "T1059",
+          "name": "Command and Scripting Interpreter",
+          "url": "https://attack.mitre.org/techniques/T1059/"
+        }
+      ]
+    },
+    {
+      "detection": "Agent_MW002_MiddlewareToolPolicyWarning",
+      "title": "RemMap::Agent_MW002_MiddlewareToolPolicyWarning",
+      "mitre_atlas": [
+        {
+          "id": "AML.T0053",
+          "name": "AI Agent Tool Invocation",
+          "url": "https://atlas.mitre.org/techniques/AML.T0053"
+        }
+      ],
+      "mitre_attack": [
+        {
+          "id": "T1059",
+          "name": "Command and Scripting Interpreter",
+          "url": "https://attack.mitre.org/techniques/T1059/"
+        }
+      ]
     }
   ]
 }

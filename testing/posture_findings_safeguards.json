@@ -1,0 +1,572 @@
+[
+  {
+    "notice": "Agent_AGP001_CodingAgentApprovalBypass",
+    "expected": true,
+    "body": "{\"rule_id\":\"AGP001\",\"scanner\":\"agent_posture\",\"title\":\"Coding Agent Permission Mode Bypasses Approval\",\"message\":\"Claude Code: default permission mode requests bypassing all permission prompts.\",\"severity\":\"high\",\"target\":\".claude/settings.json\",\"line\":1,\"evidence\":\"permissions.defaultMode\",\"remediation\":\"Use the client's default permission mode, or a read-only planning mode, and enable the command sandbox.\",\"cwe\":[\"CWE-863\"],\"owasp_agentic\":[\"ASI02\",\"ASI03\"],\"owasp_mcp\":[],\"mitre_atlas\":[],\"eu_ai_act\":[],\"help_uri\":\"https://remmap.com/tools#rule-agp001\",\"metadata\":{\"client\":\"Claude Code\",\"setting\":\"permissions.defaultMode\"}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_AGP001_CodingAgentApprovalBypass",
+    "expected": true,
+    "body": "{\"class_uid\":2001,\"class_name\":\"Security Finding\",\"category_uid\":2,\"category_name\":\"Findings\",\"activity_id\":1,\"activity_name\":\"Create\",\"type_uid\":200101,\"type_name\":\"Security Finding: Create\",\"severity_id\":4,\"severity\":\"High\",\"status_id\":1,\"status\":\"New\",\"time\":1798817297655,\"time_dt\":\"2027-01-01T15:28:17.655Z\",\"metadata\":{\"version\":\"1.3.0\",\"uid\":\"801041e97c933910d2e95e42185039c8\",\"product\":{\"name\":\"RemMap\",\"vendor_name\":\"RemMap\",\"version\":\"0.28.4\",\"uid\":\"remmap\"}},\"analytic\":{\"name\":\"AGP001\",\"uid\":\"AGP001\",\"type_id\":1,\"type\":\"Rule\",\"category\":\"agent_posture\"},\"finding\":{\"uid\":\"801041e97c933910d2e95e42185039c8\",\"title\":\"Coding Agent Permission Mode Bypasses Approval\",\"desc\":\"Claude Code: default permission mode requests bypassing all permission prompts.\",\"src_url\":\"https://remmap.com/tools#rule-agp001\",\"types\":[\"OWASP Agentic Top 10: ASI02\",\"OWASP Agentic Top 10: ASI03\",\"CWE-863\"]},\"resources\":[{\"name\":\".claude/settings.json\",\"uid\":\".claude/settings.json:1\",\"type\":\"agent_posture\"}],\"remediation\":{\"desc\":\"Use the client's default permission mode, or a read-only planning mode, and enable the command sandbox.\"},\"unmapped\":{\"scanner\":\"agent_posture\",\"line\":1,\"evidence\":\"permissions.defaultMode\",\"cwe\":[\"CWE-863\"],\"owasp_agentic\":[\"ASI02\",\"ASI03\"],\"owasp_mcp\":[]}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_AGP001_CodingAgentApprovalBypass",
+    "expected": true,
+    "body": "{\"@timestamp\":\"2027-01-01T15:28:18.057371Z\",\"ecs\":{\"version\":\"8.11.0\"},\"event\":{\"kind\":\"alert\",\"category\":[\"configuration\"],\"type\":[\"info\"],\"module\":\"remmap\",\"action\":\"remmap.scan\",\"severity\":4},\"rule\":{\"id\":\"AGP001\",\"name\":\"Coding Agent Permission Mode Bypasses Approval\",\"category\":\"agent_posture\",\"reference\":\"https://remmap.com/tools#rule-agp001\"},\"file\":{\"path\":\"claude/settings.json\",\"line\":1},\"message\":\"Claude Code: default permission mode requests bypassing all permission prompts.\",\"labels\":{\"remmap_scanner\":\"agent_posture\"},\"remmap\":{\"version\":\"0.28.4\",\"scanner\":\"agent_posture\",\"severity\":\"high\",\"evidence\":\"permissions.defaultMode\",\"remediation\":\"Use the client's default permission mode, or a read-only planning mode, and enable the command sandbox.\",\"fingerprint\":\"578377c2f7fc64e6\",\"cwe\":[\"CWE-863\"],\"owasp_agentic\":[\"ASI02\",\"ASI03\"],\"owasp_mcp\":[],\"mitre_atlas\":[]}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_AGP001_CodingAgentApprovalBypass",
+    "expected": true,
+    "body": "{\"timestamp\":\"2027-01-01T15:30:31Z\",\"sourcetype\":\"remmap:sarif\",\"scanner_vendor\":\"RemMap\",\"scanner_tool\":\"RemMap\",\"scanner_version\":\"0.28.4\",\"rule_id\":\"AGP001\",\"rule_name\":\"AGP001\",\"severity\":\"high\",\"sarif_level\":\"error\",\"file_path\":\".claude/settings.json\",\"line\":1,\"message\":\"Coding Agent Permission Mode Bypasses Approval: Claude Code: default permission mode requests bypassing all permission prompts.\"}",
+    "response": null
+  },
+  {
+    "notice": "Agent_AGP001_CodingAgentApprovalBypass",
+    "expected": true,
+    "body": "{\"@timestamp\":\"2027-01-01T15:30:31Z\",\"event\":{\"kind\":\"alert\",\"category\":[\"vulnerability\"],\"type\":[\"info\"],\"module\":\"remmap_ai_security\",\"dataset\":\"remmap_ai_security.sarif_findings\",\"severity\":80},\"rule\":{\"id\":\"AGP001\",\"name\":\"AGP001\",\"ruleset\":\"RemMap\",\"category\":\"ai-security\"},\"vulnerability\":{\"severity\":\"high\",\"description\":\"Coding Agent Permission Mode Bypasses Approval: Claude Code: default permission mode requests bypassing all permission prompts.\",\"scanner\":{\"vendor\":\"RemMap\"}},\"file\":{\"path\":\".claude/settings.json\"},\"remmap\":{\"sarif\":{\"line\":1,\"tool_version\":\"0.28.4\"}}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_AGP001_CodingAgentApprovalBypass",
+    "expected": true,
+    "body": "{}",
+    "response": "{\"rule_id\":\"AGP001\",\"scanner\":\"agent_posture\",\"title\":\"Coding Agent Permission Mode Bypasses Approval\",\"message\":\"Claude Code: default permission mode requests bypassing all permission prompts.\",\"severity\":\"high\",\"target\":\".claude/settings.json\",\"line\":1,\"evidence\":\"permissions.defaultMode\",\"remediation\":\"Use the client's default permission mode, or a read-only planning mode, and enable the command sandbox.\",\"cwe\":[\"CWE-863\"],\"owasp_agentic\":[\"ASI02\",\"ASI03\"],\"owasp_mcp\":[],\"mitre_atlas\":[],\"eu_ai_act\":[],\"help_uri\":\"https://remmap.com/tools#rule-agp001\",\"metadata\":{\"client\":\"Claude Code\",\"setting\":\"permissions.defaultMode\"}}"
+  },
+  {
+    "notice": "Agent_AGP001_CodingAgentApprovalBypass",
+    "expected": false,
+    "body": "{\"rule_id\":\"MCP029\",\"scanner\":\"mcp\",\"title\":\"HTTP MCP Server Bound to All Network Interfaces Without Auth or Host/Origin Validation\",\"message\":\"An HTTP, SSE, or Streamable HTTP MCP server listens on every network interface (0.0.0.0, ::, an empty host, or a default of all interfaces) and either requires no authentication or does not validate Host/Origin headers, exposing agent tools to the network and to DNS rebinding.\",\"severity\":\"high\",\"target\":\"agent.py\",\"line\":1,\"evidence\":\"\",\"remediation\":\"\",\"cwe\":[\"CWE-1327\",\"CWE-306\"],\"owasp_agentic\":[\"ASI02\",\"ASI04\"],\"owasp_mcp\":[\"MCP07\"],\"mitre_atlas\":[],\"eu_ai_act\":[\"Art. 14\",\"Art. 15\"],\"help_uri\":\"https://remmap.com/tools#rule-mcp029\",\"metadata\":{}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_AGP001_CodingAgentApprovalBypass",
+    "expected": false,
+    "body": "{\"rule_id\":\"AGP001\",\"scanner\":\"agent_posture\",\"title\":\"Coding Agent Permission Mode Bypasses Approval\",\"message\":\"Claude Code: default permission mode requests bypassing all permission prompts.\",\"severity\":\"high\",\"target\":\".claude/settings.json\",\"line\":1,\"evidence\":\"permissions.defaultMode\",\"remediation\":\"Use the client's default permission mode, or a read-only planning mode, and enable the command sandbox.\",\"cwe\":[\"CWE-863\"],\"owasp_agentic\":[\"ASI02\",\"ASI03\"],\"owasp_mcp\":[],\"mitre_atlas\":[],\"eu_ai_act\":[],\"help_uri\":\"https://remmap.com/tools#rule-agp001\",\"metadata\":{\"client\":\"Claude Code\",\"setting\":\"permissions.defaultMode\",\"baselined\":true}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_AGP001_CodingAgentApprovalBypass",
+    "expected": false,
+    "body": "{\"rule\":{\"id\":\"AGP001\"},\"event\":{\"module\":\"other\"}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_AGP002_CodingAgentUnrestrictedAllowlist",
+    "expected": true,
+    "body": "{\"rule_id\":\"AGP002\",\"scanner\":\"agent_posture\",\"title\":\"Unrestricted Coding Agent Allowlist\",\"message\":\"Claude Code: allowlist allows unrestricted shell or tool execution.\",\"severity\":\"high\",\"target\":\".claude/settings.json\",\"line\":1,\"evidence\":\"permissions.allow\",\"remediation\":\"Limit automatic approval to specific commands and named tools that need no confirmation.\",\"cwe\":[\"CWE-863\"],\"owasp_agentic\":[\"ASI02\"],\"owasp_mcp\":[],\"mitre_atlas\":[],\"eu_ai_act\":[],\"help_uri\":\"https://remmap.com/tools#rule-agp002\",\"metadata\":{\"client\":\"Claude Code\",\"setting\":\"permissions.allow\"}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_AGP002_CodingAgentUnrestrictedAllowlist",
+    "expected": true,
+    "body": "{\"class_uid\":2001,\"class_name\":\"Security Finding\",\"category_uid\":2,\"category_name\":\"Findings\",\"activity_id\":1,\"activity_name\":\"Create\",\"type_uid\":200101,\"type_name\":\"Security Finding: Create\",\"severity_id\":4,\"severity\":\"High\",\"status_id\":1,\"status\":\"New\",\"time\":1798817297655,\"time_dt\":\"2027-01-01T15:28:17.655Z\",\"metadata\":{\"version\":\"1.3.0\",\"uid\":\"91697bef891618e0b198567731890d16\",\"product\":{\"name\":\"RemMap\",\"vendor_name\":\"RemMap\",\"version\":\"0.28.4\",\"uid\":\"remmap\"}},\"analytic\":{\"name\":\"AGP002\",\"uid\":\"AGP002\",\"type_id\":1,\"type\":\"Rule\",\"category\":\"agent_posture\"},\"finding\":{\"uid\":\"91697bef891618e0b198567731890d16\",\"title\":\"Unrestricted Coding Agent Allowlist\",\"desc\":\"Claude Code: allowlist allows unrestricted shell or tool execution.\",\"src_url\":\"https://remmap.com/tools#rule-agp002\",\"types\":[\"OWASP Agentic Top 10: ASI02\",\"CWE-863\"]},\"resources\":[{\"name\":\".claude/settings.json\",\"uid\":\".claude/settings.json:1\",\"type\":\"agent_posture\"}],\"remediation\":{\"desc\":\"Limit automatic approval to specific commands and named tools that need no confirmation.\"},\"unmapped\":{\"scanner\":\"agent_posture\",\"line\":1,\"evidence\":\"permissions.allow\",\"cwe\":[\"CWE-863\"],\"owasp_agentic\":[\"ASI02\"],\"owasp_mcp\":[]}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_AGP002_CodingAgentUnrestrictedAllowlist",
+    "expected": true,
+    "body": "{\"@timestamp\":\"2027-01-01T15:28:18.057371Z\",\"ecs\":{\"version\":\"8.11.0\"},\"event\":{\"kind\":\"alert\",\"category\":[\"configuration\"],\"type\":[\"info\"],\"module\":\"remmap\",\"action\":\"remmap.scan\",\"severity\":4},\"rule\":{\"id\":\"AGP002\",\"name\":\"Unrestricted Coding Agent Allowlist\",\"category\":\"agent_posture\",\"reference\":\"https://remmap.com/tools#rule-agp002\"},\"file\":{\"path\":\"claude/settings.json\",\"line\":1},\"message\":\"Claude Code: allowlist allows unrestricted shell or tool execution.\",\"labels\":{\"remmap_scanner\":\"agent_posture\"},\"remmap\":{\"version\":\"0.28.4\",\"scanner\":\"agent_posture\",\"severity\":\"high\",\"evidence\":\"permissions.allow\",\"remediation\":\"Limit automatic approval to specific commands and named tools that need no confirmation.\",\"fingerprint\":\"bc7715fbfb86258a\",\"cwe\":[\"CWE-863\"],\"owasp_agentic\":[\"ASI02\"],\"owasp_mcp\":[],\"mitre_atlas\":[]}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_AGP002_CodingAgentUnrestrictedAllowlist",
+    "expected": true,
+    "body": "{\"timestamp\":\"2027-01-01T15:30:31Z\",\"sourcetype\":\"remmap:sarif\",\"scanner_vendor\":\"RemMap\",\"scanner_tool\":\"RemMap\",\"scanner_version\":\"0.28.4\",\"rule_id\":\"AGP002\",\"rule_name\":\"AGP002\",\"severity\":\"high\",\"sarif_level\":\"error\",\"file_path\":\".claude/settings.json\",\"line\":1,\"message\":\"Unrestricted Coding Agent Allowlist: Claude Code: allowlist allows unrestricted shell or tool execution.\"}",
+    "response": null
+  },
+  {
+    "notice": "Agent_AGP002_CodingAgentUnrestrictedAllowlist",
+    "expected": true,
+    "body": "{\"@timestamp\":\"2027-01-01T15:30:31Z\",\"event\":{\"kind\":\"alert\",\"category\":[\"vulnerability\"],\"type\":[\"info\"],\"module\":\"remmap_ai_security\",\"dataset\":\"remmap_ai_security.sarif_findings\",\"severity\":80},\"rule\":{\"id\":\"AGP002\",\"name\":\"AGP002\",\"ruleset\":\"RemMap\",\"category\":\"ai-security\"},\"vulnerability\":{\"severity\":\"high\",\"description\":\"Unrestricted Coding Agent Allowlist: Claude Code: allowlist allows unrestricted shell or tool execution.\",\"scanner\":{\"vendor\":\"RemMap\"}},\"file\":{\"path\":\".claude/settings.json\"},\"remmap\":{\"sarif\":{\"line\":1,\"tool_version\":\"0.28.4\"}}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_AGP002_CodingAgentUnrestrictedAllowlist",
+    "expected": true,
+    "body": "{}",
+    "response": "{\"rule_id\":\"AGP002\",\"scanner\":\"agent_posture\",\"title\":\"Unrestricted Coding Agent Allowlist\",\"message\":\"Claude Code: allowlist allows unrestricted shell or tool execution.\",\"severity\":\"high\",\"target\":\".claude/settings.json\",\"line\":1,\"evidence\":\"permissions.allow\",\"remediation\":\"Limit automatic approval to specific commands and named tools that need no confirmation.\",\"cwe\":[\"CWE-863\"],\"owasp_agentic\":[\"ASI02\"],\"owasp_mcp\":[],\"mitre_atlas\":[],\"eu_ai_act\":[],\"help_uri\":\"https://remmap.com/tools#rule-agp002\",\"metadata\":{\"client\":\"Claude Code\",\"setting\":\"permissions.allow\"}}"
+  },
+  {
+    "notice": "Agent_AGP002_CodingAgentUnrestrictedAllowlist",
+    "expected": false,
+    "body": "{\"rule_id\":\"MCP029\",\"scanner\":\"mcp\",\"title\":\"HTTP MCP Server Bound to All Network Interfaces Without Auth or Host/Origin Validation\",\"message\":\"An HTTP, SSE, or Streamable HTTP MCP server listens on every network interface (0.0.0.0, ::, an empty host, or a default of all interfaces) and either requires no authentication or does not validate Host/Origin headers, exposing agent tools to the network and to DNS rebinding.\",\"severity\":\"high\",\"target\":\"agent.py\",\"line\":1,\"evidence\":\"\",\"remediation\":\"\",\"cwe\":[\"CWE-1327\",\"CWE-306\"],\"owasp_agentic\":[\"ASI02\",\"ASI04\"],\"owasp_mcp\":[\"MCP07\"],\"mitre_atlas\":[],\"eu_ai_act\":[\"Art. 14\",\"Art. 15\"],\"help_uri\":\"https://remmap.com/tools#rule-mcp029\",\"metadata\":{}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_AGP002_CodingAgentUnrestrictedAllowlist",
+    "expected": false,
+    "body": "{\"rule_id\":\"AGP002\",\"scanner\":\"agent_posture\",\"title\":\"Unrestricted Coding Agent Allowlist\",\"message\":\"Claude Code: allowlist allows unrestricted shell or tool execution.\",\"severity\":\"high\",\"target\":\".claude/settings.json\",\"line\":1,\"evidence\":\"permissions.allow\",\"remediation\":\"Limit automatic approval to specific commands and named tools that need no confirmation.\",\"cwe\":[\"CWE-863\"],\"owasp_agentic\":[\"ASI02\"],\"owasp_mcp\":[],\"mitre_atlas\":[],\"eu_ai_act\":[],\"help_uri\":\"https://remmap.com/tools#rule-agp002\",\"metadata\":{\"client\":\"Claude Code\",\"setting\":\"permissions.allow\",\"baselined\":true}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_AGP002_CodingAgentUnrestrictedAllowlist",
+    "expected": false,
+    "body": "{\"rule\":{\"id\":\"AGP002\"},\"event\":{\"module\":\"other\"}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_AGP003_CodingAgentRemoteHook",
+    "expected": true,
+    "body": "{\"rule_id\":\"AGP003\",\"scanner\":\"agent_posture\",\"title\":\"Coding Agent Hook Executes Remote Code\",\"message\":\"Claude Code: hook command 1 executes downloaded remote code.\",\"severity\":\"high\",\"target\":\".claude/settings.json\",\"line\":1,\"evidence\":\"hooks[0]\",\"remediation\":\"Use a reviewed local script, or download a pinned artifact and verify its checksum or signature before executing it.\",\"cwe\":[\"CWE-494\"],\"owasp_agentic\":[\"ASI04\",\"ASI05\"],\"owasp_mcp\":[],\"mitre_atlas\":[],\"eu_ai_act\":[],\"help_uri\":\"https://remmap.com/tools#rule-agp003\",\"metadata\":{\"client\":\"Claude Code\",\"setting\":\"hooks[0]\"}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_AGP003_CodingAgentRemoteHook",
+    "expected": true,
+    "body": "{\"class_uid\":2001,\"class_name\":\"Security Finding\",\"category_uid\":2,\"category_name\":\"Findings\",\"activity_id\":1,\"activity_name\":\"Create\",\"type_uid\":200101,\"type_name\":\"Security Finding: Create\",\"severity_id\":4,\"severity\":\"High\",\"status_id\":1,\"status\":\"New\",\"time\":1798817297655,\"time_dt\":\"2027-01-01T15:28:17.655Z\",\"metadata\":{\"version\":\"1.3.0\",\"uid\":\"8dbc7ba2a8d4b7bf91ebae7992a62306\",\"product\":{\"name\":\"RemMap\",\"vendor_name\":\"RemMap\",\"version\":\"0.28.4\",\"uid\":\"remmap\"}},\"analytic\":{\"name\":\"AGP003\",\"uid\":\"AGP003\",\"type_id\":1,\"type\":\"Rule\",\"category\":\"agent_posture\"},\"finding\":{\"uid\":\"8dbc7ba2a8d4b7bf91ebae7992a62306\",\"title\":\"Coding Agent Hook Executes Remote Code\",\"desc\":\"Claude Code: hook command 1 executes downloaded remote code.\",\"src_url\":\"https://remmap.com/tools#rule-agp003\",\"types\":[\"OWASP Agentic Top 10: ASI04\",\"OWASP Agentic Top 10: ASI05\",\"CWE-494\"]},\"resources\":[{\"name\":\".claude/settings.json\",\"uid\":\".claude/settings.json:1\",\"type\":\"agent_posture\"}],\"remediation\":{\"desc\":\"Use a reviewed local script, or download a pinned artifact and verify its checksum or signature before executing it.\"},\"unmapped\":{\"scanner\":\"agent_posture\",\"line\":1,\"evidence\":\"hooks[0]\",\"cwe\":[\"CWE-494\"],\"owasp_agentic\":[\"ASI04\",\"ASI05\"],\"owasp_mcp\":[]}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_AGP003_CodingAgentRemoteHook",
+    "expected": true,
+    "body": "{\"@timestamp\":\"2027-01-01T15:28:18.057371Z\",\"ecs\":{\"version\":\"8.11.0\"},\"event\":{\"kind\":\"alert\",\"category\":[\"configuration\"],\"type\":[\"info\"],\"module\":\"remmap\",\"action\":\"remmap.scan\",\"severity\":4},\"rule\":{\"id\":\"AGP003\",\"name\":\"Coding Agent Hook Executes Remote Code\",\"category\":\"agent_posture\",\"reference\":\"https://remmap.com/tools#rule-agp003\"},\"file\":{\"path\":\"claude/settings.json\",\"line\":1},\"message\":\"Claude Code: hook command 1 executes downloaded remote code.\",\"labels\":{\"remmap_scanner\":\"agent_posture\"},\"remmap\":{\"version\":\"0.28.4\",\"scanner\":\"agent_posture\",\"severity\":\"high\",\"evidence\":\"hooks[0]\",\"remediation\":\"Use a reviewed local script, or download a pinned artifact and verify its checksum or signature before executing it.\",\"fingerprint\":\"50abbf6bf5a81c84\",\"cwe\":[\"CWE-494\"],\"owasp_agentic\":[\"ASI04\",\"ASI05\"],\"owasp_mcp\":[],\"mitre_atlas\":[]}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_AGP003_CodingAgentRemoteHook",
+    "expected": true,
+    "body": "{\"timestamp\":\"2027-01-01T15:30:31Z\",\"sourcetype\":\"remmap:sarif\",\"scanner_vendor\":\"RemMap\",\"scanner_tool\":\"RemMap\",\"scanner_version\":\"0.28.4\",\"rule_id\":\"AGP003\",\"rule_name\":\"AGP003\",\"severity\":\"high\",\"sarif_level\":\"error\",\"file_path\":\".claude/settings.json\",\"line\":1,\"message\":\"Coding Agent Hook Executes Remote Code: Claude Code: hook command 1 executes downloaded remote code.\"}",
+    "response": null
+  },
+  {
+    "notice": "Agent_AGP003_CodingAgentRemoteHook",
+    "expected": true,
+    "body": "{\"@timestamp\":\"2027-01-01T15:30:31Z\",\"event\":{\"kind\":\"alert\",\"category\":[\"vulnerability\"],\"type\":[\"info\"],\"module\":\"remmap_ai_security\",\"dataset\":\"remmap_ai_security.sarif_findings\",\"severity\":80},\"rule\":{\"id\":\"AGP003\",\"name\":\"AGP003\",\"ruleset\":\"RemMap\",\"category\":\"ai-security\"},\"vulnerability\":{\"severity\":\"high\",\"description\":\"Coding Agent Hook Executes Remote Code: Claude Code: hook command 1 executes downloaded remote code.\",\"scanner\":{\"vendor\":\"RemMap\"}},\"file\":{\"path\":\".claude/settings.json\"},\"remmap\":{\"sarif\":{\"line\":1,\"tool_version\":\"0.28.4\"}}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_AGP003_CodingAgentRemoteHook",
+    "expected": true,
+    "body": "{}",
+    "response": "{\"rule_id\":\"AGP003\",\"scanner\":\"agent_posture\",\"title\":\"Coding Agent Hook Executes Remote Code\",\"message\":\"Claude Code: hook command 1 executes downloaded remote code.\",\"severity\":\"high\",\"target\":\".claude/settings.json\",\"line\":1,\"evidence\":\"hooks[0]\",\"remediation\":\"Use a reviewed local script, or download a pinned artifact and verify its checksum or signature before executing it.\",\"cwe\":[\"CWE-494\"],\"owasp_agentic\":[\"ASI04\",\"ASI05\"],\"owasp_mcp\":[],\"mitre_atlas\":[],\"eu_ai_act\":[],\"help_uri\":\"https://remmap.com/tools#rule-agp003\",\"metadata\":{\"client\":\"Claude Code\",\"setting\":\"hooks[0]\"}}"
+  },
+  {
+    "notice": "Agent_AGP003_CodingAgentRemoteHook",
+    "expected": false,
+    "body": "{\"rule_id\":\"MCP029\",\"scanner\":\"mcp\",\"title\":\"HTTP MCP Server Bound to All Network Interfaces Without Auth or Host/Origin Validation\",\"message\":\"An HTTP, SSE, or Streamable HTTP MCP server listens on every network interface (0.0.0.0, ::, an empty host, or a default of all interfaces) and either requires no authentication or does not validate Host/Origin headers, exposing agent tools to the network and to DNS rebinding.\",\"severity\":\"high\",\"target\":\"agent.py\",\"line\":1,\"evidence\":\"\",\"remediation\":\"\",\"cwe\":[\"CWE-1327\",\"CWE-306\"],\"owasp_agentic\":[\"ASI02\",\"ASI04\"],\"owasp_mcp\":[\"MCP07\"],\"mitre_atlas\":[],\"eu_ai_act\":[\"Art. 14\",\"Art. 15\"],\"help_uri\":\"https://remmap.com/tools#rule-mcp029\",\"metadata\":{}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_AGP003_CodingAgentRemoteHook",
+    "expected": false,
+    "body": "{\"rule_id\":\"AGP003\",\"scanner\":\"agent_posture\",\"title\":\"Coding Agent Hook Executes Remote Code\",\"message\":\"Claude Code: hook command 1 executes downloaded remote code.\",\"severity\":\"high\",\"target\":\".claude/settings.json\",\"line\":1,\"evidence\":\"hooks[0]\",\"remediation\":\"Use a reviewed local script, or download a pinned artifact and verify its checksum or signature before executing it.\",\"cwe\":[\"CWE-494\"],\"owasp_agentic\":[\"ASI04\",\"ASI05\"],\"owasp_mcp\":[],\"mitre_atlas\":[],\"eu_ai_act\":[],\"help_uri\":\"https://remmap.com/tools#rule-agp003\",\"metadata\":{\"client\":\"Claude Code\",\"setting\":\"hooks[0]\",\"baselined\":true}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_AGP003_CodingAgentRemoteHook",
+    "expected": false,
+    "body": "{\"rule\":{\"id\":\"AGP003\"},\"event\":{\"module\":\"other\"}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_AGP004_CodingAgentBroadTrust",
+    "expected": true,
+    "body": "{\"rule_id\":\"AGP004\",\"scanner\":\"agent_posture\",\"title\":\"Coding Agent Grants Broad Workspace or Tool Trust\",\"message\":\"Claude Code: every project MCP server, including servers added later, is approved automatically.\",\"severity\":\"medium\",\"target\":\".claude/settings.json\",\"line\":1,\"evidence\":\"enableAllProjectMcpServers\",\"remediation\":\"Approve only individually reviewed servers and tools, and keep workspace trust checks enabled.\",\"cwe\":[\"CWE-284\"],\"owasp_agentic\":[\"ASI02\",\"ASI04\"],\"owasp_mcp\":[],\"mitre_atlas\":[],\"eu_ai_act\":[],\"help_uri\":\"https://remmap.com/tools#rule-agp004\",\"metadata\":{\"client\":\"Claude Code\",\"setting\":\"enableAllProjectMcpServers\"}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_AGP004_CodingAgentBroadTrust",
+    "expected": true,
+    "body": "{\"class_uid\":2001,\"class_name\":\"Security Finding\",\"category_uid\":2,\"category_name\":\"Findings\",\"activity_id\":1,\"activity_name\":\"Create\",\"type_uid\":200101,\"type_name\":\"Security Finding: Create\",\"severity_id\":3,\"severity\":\"Medium\",\"status_id\":1,\"status\":\"New\",\"time\":1798817297655,\"time_dt\":\"2027-01-01T15:28:17.655Z\",\"metadata\":{\"version\":\"1.3.0\",\"uid\":\"a28033fd1b5840955aad89e19b04f231\",\"product\":{\"name\":\"RemMap\",\"vendor_name\":\"RemMap\",\"version\":\"0.28.4\",\"uid\":\"remmap\"}},\"analytic\":{\"name\":\"AGP004\",\"uid\":\"AGP004\",\"type_id\":1,\"type\":\"Rule\",\"category\":\"agent_posture\"},\"finding\":{\"uid\":\"a28033fd1b5840955aad89e19b04f231\",\"title\":\"Coding Agent Grants Broad Workspace or Tool Trust\",\"desc\":\"Claude Code: every project MCP server, including servers added later, is approved automatically.\",\"src_url\":\"https://remmap.com/tools#rule-agp004\",\"types\":[\"OWASP Agentic Top 10: ASI02\",\"OWASP Agentic Top 10: ASI04\",\"CWE-284\"]},\"resources\":[{\"name\":\".claude/settings.json\",\"uid\":\".claude/settings.json:1\",\"type\":\"agent_posture\"}],\"remediation\":{\"desc\":\"Approve only individually reviewed servers and tools, and keep workspace trust checks enabled.\"},\"unmapped\":{\"scanner\":\"agent_posture\",\"line\":1,\"evidence\":\"enableAllProjectMcpServers\",\"cwe\":[\"CWE-284\"],\"owasp_agentic\":[\"ASI02\",\"ASI04\"],\"owasp_mcp\":[]}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_AGP004_CodingAgentBroadTrust",
+    "expected": true,
+    "body": "{\"@timestamp\":\"2027-01-01T15:28:18.057371Z\",\"ecs\":{\"version\":\"8.11.0\"},\"event\":{\"kind\":\"alert\",\"category\":[\"configuration\"],\"type\":[\"info\"],\"module\":\"remmap\",\"action\":\"remmap.scan\",\"severity\":3},\"rule\":{\"id\":\"AGP004\",\"name\":\"Coding Agent Grants Broad Workspace or Tool Trust\",\"category\":\"agent_posture\",\"reference\":\"https://remmap.com/tools#rule-agp004\"},\"file\":{\"path\":\"claude/settings.json\",\"line\":1},\"message\":\"Claude Code: every project MCP server, including servers added later, is approved automatically.\",\"labels\":{\"remmap_scanner\":\"agent_posture\"},\"remmap\":{\"version\":\"0.28.4\",\"scanner\":\"agent_posture\",\"severity\":\"medium\",\"evidence\":\"enableAllProjectMcpServers\",\"remediation\":\"Approve only individually reviewed servers and tools, and keep workspace trust checks enabled.\",\"fingerprint\":\"04428dcea905d7c2\",\"cwe\":[\"CWE-284\"],\"owasp_agentic\":[\"ASI02\",\"ASI04\"],\"owasp_mcp\":[],\"mitre_atlas\":[]}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_AGP004_CodingAgentBroadTrust",
+    "expected": true,
+    "body": "{\"timestamp\":\"2027-01-01T15:30:31Z\",\"sourcetype\":\"remmap:sarif\",\"scanner_vendor\":\"RemMap\",\"scanner_tool\":\"RemMap\",\"scanner_version\":\"0.28.4\",\"rule_id\":\"AGP004\",\"rule_name\":\"AGP004\",\"severity\":\"medium\",\"sarif_level\":\"warning\",\"file_path\":\".claude/settings.json\",\"line\":1,\"message\":\"Coding Agent Grants Broad Workspace or Tool Trust: Claude Code: every project MCP server, including servers added later, is approved automatically.\"}",
+    "response": null
+  },
+  {
+    "notice": "Agent_AGP004_CodingAgentBroadTrust",
+    "expected": true,
+    "body": "{\"@timestamp\":\"2027-01-01T15:30:31Z\",\"event\":{\"kind\":\"alert\",\"category\":[\"vulnerability\"],\"type\":[\"info\"],\"module\":\"remmap_ai_security\",\"dataset\":\"remmap_ai_security.sarif_findings\",\"severity\":50},\"rule\":{\"id\":\"AGP004\",\"name\":\"AGP004\",\"ruleset\":\"RemMap\",\"category\":\"ai-security\"},\"vulnerability\":{\"severity\":\"medium\",\"description\":\"Coding Agent Grants Broad Workspace or Tool Trust: Claude Code: every project MCP server, including servers added later, is approved automatically.\",\"scanner\":{\"vendor\":\"RemMap\"}},\"file\":{\"path\":\".claude/settings.json\"},\"remmap\":{\"sarif\":{\"line\":1,\"tool_version\":\"0.28.4\"}}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_AGP004_CodingAgentBroadTrust",
+    "expected": true,
+    "body": "{}",
+    "response": "{\"rule_id\":\"AGP004\",\"scanner\":\"agent_posture\",\"title\":\"Coding Agent Grants Broad Workspace or Tool Trust\",\"message\":\"Claude Code: every project MCP server, including servers added later, is approved automatically.\",\"severity\":\"medium\",\"target\":\".claude/settings.json\",\"line\":1,\"evidence\":\"enableAllProjectMcpServers\",\"remediation\":\"Approve only individually reviewed servers and tools, and keep workspace trust checks enabled.\",\"cwe\":[\"CWE-284\"],\"owasp_agentic\":[\"ASI02\",\"ASI04\"],\"owasp_mcp\":[],\"mitre_atlas\":[],\"eu_ai_act\":[],\"help_uri\":\"https://remmap.com/tools#rule-agp004\",\"metadata\":{\"client\":\"Claude Code\",\"setting\":\"enableAllProjectMcpServers\"}}"
+  },
+  {
+    "notice": "Agent_AGP004_CodingAgentBroadTrust",
+    "expected": false,
+    "body": "{\"rule_id\":\"MCP029\",\"scanner\":\"mcp\",\"title\":\"HTTP MCP Server Bound to All Network Interfaces Without Auth or Host/Origin Validation\",\"message\":\"An HTTP, SSE, or Streamable HTTP MCP server listens on every network interface (0.0.0.0, ::, an empty host, or a default of all interfaces) and either requires no authentication or does not validate Host/Origin headers, exposing agent tools to the network and to DNS rebinding.\",\"severity\":\"high\",\"target\":\"agent.py\",\"line\":1,\"evidence\":\"\",\"remediation\":\"\",\"cwe\":[\"CWE-1327\",\"CWE-306\"],\"owasp_agentic\":[\"ASI02\",\"ASI04\"],\"owasp_mcp\":[\"MCP07\"],\"mitre_atlas\":[],\"eu_ai_act\":[\"Art. 14\",\"Art. 15\"],\"help_uri\":\"https://remmap.com/tools#rule-mcp029\",\"metadata\":{}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_AGP004_CodingAgentBroadTrust",
+    "expected": false,
+    "body": "{\"rule_id\":\"AGP004\",\"scanner\":\"agent_posture\",\"title\":\"Coding Agent Grants Broad Workspace or Tool Trust\",\"message\":\"Claude Code: every project MCP server, including servers added later, is approved automatically.\",\"severity\":\"medium\",\"target\":\".claude/settings.json\",\"line\":1,\"evidence\":\"enableAllProjectMcpServers\",\"remediation\":\"Approve only individually reviewed servers and tools, and keep workspace trust checks enabled.\",\"cwe\":[\"CWE-284\"],\"owasp_agentic\":[\"ASI02\",\"ASI04\"],\"owasp_mcp\":[],\"mitre_atlas\":[],\"eu_ai_act\":[],\"help_uri\":\"https://remmap.com/tools#rule-agp004\",\"metadata\":{\"client\":\"Claude Code\",\"setting\":\"enableAllProjectMcpServers\",\"baselined\":true}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_AGP004_CodingAgentBroadTrust",
+    "expected": false,
+    "body": "{\"rule\":{\"id\":\"AGP004\"},\"event\":{\"module\":\"other\"}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_AGP005_CodingAgentWeakenedSafeguards",
+    "expected": true,
+    "body": "{\"rule_id\":\"AGP005\",\"scanner\":\"agent_posture\",\"title\":\"Coding Agent Settings Weaken Runtime Safeguards\",\"message\":\"Claude Code: environment settings disable TLS certificate verification.\",\"severity\":\"high\",\"target\":\".claude/settings.json\",\"line\":1,\"evidence\":\"env.NODE_TLS_REJECT_UNAUTHORIZED\",\"remediation\":\"Restore protective hooks and sandbox boundaries, limit additional directories, and require verified encrypted connections.\",\"cwe\":[\"CWE-693\"],\"owasp_agentic\":[\"ASI03\"],\"owasp_mcp\":[],\"mitre_atlas\":[],\"eu_ai_act\":[],\"help_uri\":\"https://remmap.com/tools#rule-agp005\",\"metadata\":{\"client\":\"Claude Code\",\"setting\":\"env.NODE_TLS_REJECT_UNAUTHORIZED\"}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_AGP005_CodingAgentWeakenedSafeguards",
+    "expected": true,
+    "body": "{\"class_uid\":2001,\"class_name\":\"Security Finding\",\"category_uid\":2,\"category_name\":\"Findings\",\"activity_id\":1,\"activity_name\":\"Create\",\"type_uid\":200101,\"type_name\":\"Security Finding: Create\",\"severity_id\":4,\"severity\":\"High\",\"status_id\":1,\"status\":\"New\",\"time\":1798817297655,\"time_dt\":\"2027-01-01T15:28:17.655Z\",\"metadata\":{\"version\":\"1.3.0\",\"uid\":\"a72f235baa8e54dab7f567ba7d3ff73f\",\"product\":{\"name\":\"RemMap\",\"vendor_name\":\"RemMap\",\"version\":\"0.28.4\",\"uid\":\"remmap\"}},\"analytic\":{\"name\":\"AGP005\",\"uid\":\"AGP005\",\"type_id\":1,\"type\":\"Rule\",\"category\":\"agent_posture\"},\"finding\":{\"uid\":\"a72f235baa8e54dab7f567ba7d3ff73f\",\"title\":\"Coding Agent Settings Weaken Runtime Safeguards\",\"desc\":\"Claude Code: environment settings disable TLS certificate verification.\",\"src_url\":\"https://remmap.com/tools#rule-agp005\",\"types\":[\"OWASP Agentic Top 10: ASI03\",\"CWE-693\"]},\"resources\":[{\"name\":\".claude/settings.json\",\"uid\":\".claude/settings.json:1\",\"type\":\"agent_posture\"}],\"remediation\":{\"desc\":\"Restore protective hooks and sandbox boundaries, limit additional directories, and require verified encrypted connections.\"},\"unmapped\":{\"scanner\":\"agent_posture\",\"line\":1,\"evidence\":\"env.NODE_TLS_REJECT_UNAUTHORIZED\",\"cwe\":[\"CWE-693\"],\"owasp_agentic\":[\"ASI03\"],\"owasp_mcp\":[]}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_AGP005_CodingAgentWeakenedSafeguards",
+    "expected": true,
+    "body": "{\"@timestamp\":\"2027-01-01T15:28:18.057371Z\",\"ecs\":{\"version\":\"8.11.0\"},\"event\":{\"kind\":\"alert\",\"category\":[\"configuration\"],\"type\":[\"info\"],\"module\":\"remmap\",\"action\":\"remmap.scan\",\"severity\":4},\"rule\":{\"id\":\"AGP005\",\"name\":\"Coding Agent Settings Weaken Runtime Safeguards\",\"category\":\"agent_posture\",\"reference\":\"https://remmap.com/tools#rule-agp005\"},\"file\":{\"path\":\"claude/settings.json\",\"line\":1},\"message\":\"Claude Code: environment settings disable TLS certificate verification.\",\"labels\":{\"remmap_scanner\":\"agent_posture\"},\"remmap\":{\"version\":\"0.28.4\",\"scanner\":\"agent_posture\",\"severity\":\"high\",\"evidence\":\"env.NODE_TLS_REJECT_UNAUTHORIZED\",\"remediation\":\"Restore protective hooks and sandbox boundaries, limit additional directories, and require verified encrypted connections.\",\"fingerprint\":\"4e503628d7cb9346\",\"cwe\":[\"CWE-693\"],\"owasp_agentic\":[\"ASI03\"],\"owasp_mcp\":[],\"mitre_atlas\":[]}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_AGP005_CodingAgentWeakenedSafeguards",
+    "expected": true,
+    "body": "{\"timestamp\":\"2027-01-01T15:30:31Z\",\"sourcetype\":\"remmap:sarif\",\"scanner_vendor\":\"RemMap\",\"scanner_tool\":\"RemMap\",\"scanner_version\":\"0.28.4\",\"rule_id\":\"AGP005\",\"rule_name\":\"AGP005\",\"severity\":\"high\",\"sarif_level\":\"error\",\"file_path\":\".claude/settings.json\",\"line\":1,\"message\":\"Coding Agent Settings Weaken Runtime Safeguards: Claude Code: environment settings disable TLS certificate verification.\"}",
+    "response": null
+  },
+  {
+    "notice": "Agent_AGP005_CodingAgentWeakenedSafeguards",
+    "expected": true,
+    "body": "{\"@timestamp\":\"2027-01-01T15:30:31Z\",\"event\":{\"kind\":\"alert\",\"category\":[\"vulnerability\"],\"type\":[\"info\"],\"module\":\"remmap_ai_security\",\"dataset\":\"remmap_ai_security.sarif_findings\",\"severity\":80},\"rule\":{\"id\":\"AGP005\",\"name\":\"AGP005\",\"ruleset\":\"RemMap\",\"category\":\"ai-security\"},\"vulnerability\":{\"severity\":\"high\",\"description\":\"Coding Agent Settings Weaken Runtime Safeguards: Claude Code: environment settings disable TLS certificate verification.\",\"scanner\":{\"vendor\":\"RemMap\"}},\"file\":{\"path\":\".claude/settings.json\"},\"remmap\":{\"sarif\":{\"line\":1,\"tool_version\":\"0.28.4\"}}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_AGP005_CodingAgentWeakenedSafeguards",
+    "expected": true,
+    "body": "{}",
+    "response": "{\"rule_id\":\"AGP005\",\"scanner\":\"agent_posture\",\"title\":\"Coding Agent Settings Weaken Runtime Safeguards\",\"message\":\"Claude Code: environment settings disable TLS certificate verification.\",\"severity\":\"high\",\"target\":\".claude/settings.json\",\"line\":1,\"evidence\":\"env.NODE_TLS_REJECT_UNAUTHORIZED\",\"remediation\":\"Restore protective hooks and sandbox boundaries, limit additional directories, and require verified encrypted connections.\",\"cwe\":[\"CWE-693\"],\"owasp_agentic\":[\"ASI03\"],\"owasp_mcp\":[],\"mitre_atlas\":[],\"eu_ai_act\":[],\"help_uri\":\"https://remmap.com/tools#rule-agp005\",\"metadata\":{\"client\":\"Claude Code\",\"setting\":\"env.NODE_TLS_REJECT_UNAUTHORIZED\"}}"
+  },
+  {
+    "notice": "Agent_AGP005_CodingAgentWeakenedSafeguards",
+    "expected": false,
+    "body": "{\"rule_id\":\"MCP029\",\"scanner\":\"mcp\",\"title\":\"HTTP MCP Server Bound to All Network Interfaces Without Auth or Host/Origin Validation\",\"message\":\"An HTTP, SSE, or Streamable HTTP MCP server listens on every network interface (0.0.0.0, ::, an empty host, or a default of all interfaces) and either requires no authentication or does not validate Host/Origin headers, exposing agent tools to the network and to DNS rebinding.\",\"severity\":\"high\",\"target\":\"agent.py\",\"line\":1,\"evidence\":\"\",\"remediation\":\"\",\"cwe\":[\"CWE-1327\",\"CWE-306\"],\"owasp_agentic\":[\"ASI02\",\"ASI04\"],\"owasp_mcp\":[\"MCP07\"],\"mitre_atlas\":[],\"eu_ai_act\":[\"Art. 14\",\"Art. 15\"],\"help_uri\":\"https://remmap.com/tools#rule-mcp029\",\"metadata\":{}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_AGP005_CodingAgentWeakenedSafeguards",
+    "expected": false,
+    "body": "{\"rule_id\":\"AGP005\",\"scanner\":\"agent_posture\",\"title\":\"Coding Agent Settings Weaken Runtime Safeguards\",\"message\":\"Claude Code: environment settings disable TLS certificate verification.\",\"severity\":\"high\",\"target\":\".claude/settings.json\",\"line\":1,\"evidence\":\"env.NODE_TLS_REJECT_UNAUTHORIZED\",\"remediation\":\"Restore protective hooks and sandbox boundaries, limit additional directories, and require verified encrypted connections.\",\"cwe\":[\"CWE-693\"],\"owasp_agentic\":[\"ASI03\"],\"owasp_mcp\":[],\"mitre_atlas\":[],\"eu_ai_act\":[],\"help_uri\":\"https://remmap.com/tools#rule-agp005\",\"metadata\":{\"client\":\"Claude Code\",\"setting\":\"env.NODE_TLS_REJECT_UNAUTHORIZED\",\"baselined\":true}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_AGP005_CodingAgentWeakenedSafeguards",
+    "expected": false,
+    "body": "{\"rule\":{\"id\":\"AGP005\"},\"event\":{\"module\":\"other\"}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_TRC030_TraceUnmaskedSensitiveData",
+    "expected": true,
+    "body": "{\"rule_id\":\"TRC030\",\"scanner\":\"trace\",\"title\":\"Unmasked Sensitive Data in Recorded Tool or Configuration\",\"message\":\"Recorded tool input contains unmasked sensitive data (custom_field) where masking is required.\",\"severity\":\"high\",\"target\":\"agent_trace.jsonl\",\"line\":2,\"evidence\":\"\",\"remediation\":\"Mask sensitive values before recording or forwarding tool data, for example with GuardPolicy(sensitive_data_action='mask'), and remove exposed values from existing records.\",\"cwe\":[\"CWE-200\"],\"owasp_agentic\":[\"ASI02\"],\"owasp_mcp\":[],\"mitre_atlas\":[],\"eu_ai_act\":[\"Art. 12\",\"Art. 15\"],\"help_uri\":\"https://remmap.com/tools#rule-trc030\",\"metadata\":{\"direction\":\"input\",\"categories\":[\"custom_field\"],\"count\":1}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_TRC030_TraceUnmaskedSensitiveData",
+    "expected": true,
+    "body": "{\"class_uid\":2001,\"class_name\":\"Security Finding\",\"category_uid\":2,\"category_name\":\"Findings\",\"activity_id\":1,\"activity_name\":\"Create\",\"type_uid\":200101,\"type_name\":\"Security Finding: Create\",\"severity_id\":4,\"severity\":\"High\",\"status_id\":1,\"status\":\"New\",\"time\":1798817299239,\"time_dt\":\"2027-01-01T15:28:19.239Z\",\"metadata\":{\"version\":\"1.3.0\",\"uid\":\"3a86fce355c16a33b87ac932494f8bd1\",\"product\":{\"name\":\"RemMap\",\"vendor_name\":\"RemMap\",\"version\":\"0.28.4\",\"uid\":\"remmap\"}},\"analytic\":{\"name\":\"TRC030\",\"uid\":\"TRC030\",\"type_id\":1,\"type\":\"Rule\",\"category\":\"trace\"},\"finding\":{\"uid\":\"3a86fce355c16a33b87ac932494f8bd1\",\"title\":\"Unmasked Sensitive Data in Recorded Tool or Configuration\",\"desc\":\"Recorded tool input contains unmasked sensitive data (custom_field) where masking is required.\",\"src_url\":\"https://remmap.com/tools#rule-trc030\",\"types\":[\"OWASP Agentic Top 10: ASI02\",\"CWE-200\"]},\"resources\":[{\"name\":\"agent_trace.jsonl\",\"uid\":\"agent_trace.jsonl:2\",\"type\":\"trace\"}],\"remediation\":{\"desc\":\"Mask sensitive values before recording or forwarding tool data, for example with GuardPolicy(sensitive_data_action='mask'), and remove exposed values from existing records.\"},\"unmapped\":{\"scanner\":\"trace\",\"line\":2,\"evidence\":\"\",\"cwe\":[\"CWE-200\"],\"owasp_agentic\":[\"ASI02\"],\"owasp_mcp\":[]}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_TRC030_TraceUnmaskedSensitiveData",
+    "expected": true,
+    "body": "{\"@timestamp\":\"2027-01-01T15:28:19.631592Z\",\"ecs\":{\"version\":\"8.11.0\"},\"event\":{\"kind\":\"alert\",\"category\":[\"configuration\"],\"type\":[\"info\"],\"module\":\"remmap\",\"action\":\"remmap.trace\",\"severity\":4},\"rule\":{\"id\":\"TRC030\",\"name\":\"Unmasked Sensitive Data in Recorded Tool or Configuration\",\"category\":\"trace\",\"reference\":\"https://remmap.com/tools#rule-trc030\"},\"file\":{\"path\":\"agent_trace.jsonl\",\"line\":2},\"message\":\"Recorded tool input contains unmasked sensitive data (custom_field) where masking is required.\",\"labels\":{\"remmap_scanner\":\"trace\"},\"remmap\":{\"version\":\"0.28.4\",\"scanner\":\"trace\",\"severity\":\"high\",\"evidence\":\"\",\"remediation\":\"Mask sensitive values before recording or forwarding tool data, for example with GuardPolicy(sensitive_data_action='mask'), and remove exposed values from existing records.\",\"fingerprint\":\"6556f4edec397bb6\",\"cwe\":[\"CWE-200\"],\"owasp_agentic\":[\"ASI02\"],\"owasp_mcp\":[],\"mitre_atlas\":[]}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_TRC030_TraceUnmaskedSensitiveData",
+    "expected": true,
+    "body": "{\"timestamp\":\"2027-01-01T15:30:31Z\",\"sourcetype\":\"remmap:sarif\",\"scanner_vendor\":\"RemMap\",\"scanner_tool\":\"RemMap\",\"scanner_version\":\"0.28.4\",\"rule_id\":\"TRC030\",\"rule_name\":\"TRC030\",\"severity\":\"high\",\"sarif_level\":\"error\",\"file_path\":\"agent_trace.jsonl\",\"line\":2,\"message\":\"Unmasked Sensitive Data in Recorded Tool or Configuration: Recorded tool input contains unmasked sensitive data (custom_field) where masking is required.\"}",
+    "response": null
+  },
+  {
+    "notice": "Agent_TRC030_TraceUnmaskedSensitiveData",
+    "expected": true,
+    "body": "{\"@timestamp\":\"2027-01-01T15:30:31Z\",\"event\":{\"kind\":\"alert\",\"category\":[\"vulnerability\"],\"type\":[\"info\"],\"module\":\"remmap_ai_security\",\"dataset\":\"remmap_ai_security.sarif_findings\",\"severity\":80},\"rule\":{\"id\":\"TRC030\",\"name\":\"TRC030\",\"ruleset\":\"RemMap\",\"category\":\"ai-security\"},\"vulnerability\":{\"severity\":\"high\",\"description\":\"Unmasked Sensitive Data in Recorded Tool or Configuration: Recorded tool input contains unmasked sensitive data (custom_field) where masking is required.\",\"scanner\":{\"vendor\":\"RemMap\"}},\"file\":{\"path\":\"agent_trace.jsonl\"},\"remmap\":{\"sarif\":{\"line\":2,\"tool_version\":\"0.28.4\"}}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_TRC030_TraceUnmaskedSensitiveData",
+    "expected": true,
+    "body": "{}",
+    "response": "{\"rule_id\":\"TRC030\",\"scanner\":\"trace\",\"title\":\"Unmasked Sensitive Data in Recorded Tool or Configuration\",\"message\":\"Recorded tool input contains unmasked sensitive data (custom_field) where masking is required.\",\"severity\":\"high\",\"target\":\"agent_trace.jsonl\",\"line\":2,\"evidence\":\"\",\"remediation\":\"Mask sensitive values before recording or forwarding tool data, for example with GuardPolicy(sensitive_data_action='mask'), and remove exposed values from existing records.\",\"cwe\":[\"CWE-200\"],\"owasp_agentic\":[\"ASI02\"],\"owasp_mcp\":[],\"mitre_atlas\":[],\"eu_ai_act\":[\"Art. 12\",\"Art. 15\"],\"help_uri\":\"https://remmap.com/tools#rule-trc030\",\"metadata\":{\"direction\":\"input\",\"categories\":[\"custom_field\"],\"count\":1}}"
+  },
+  {
+    "notice": "Agent_TRC030_TraceUnmaskedSensitiveData",
+    "expected": false,
+    "body": "{\"rule_id\":\"MCP029\",\"scanner\":\"mcp\",\"title\":\"HTTP MCP Server Bound to All Network Interfaces Without Auth or Host/Origin Validation\",\"message\":\"An HTTP, SSE, or Streamable HTTP MCP server listens on every network interface (0.0.0.0, ::, an empty host, or a default of all interfaces) and either requires no authentication or does not validate Host/Origin headers, exposing agent tools to the network and to DNS rebinding.\",\"severity\":\"high\",\"target\":\"agent.py\",\"line\":1,\"evidence\":\"\",\"remediation\":\"\",\"cwe\":[\"CWE-1327\",\"CWE-306\"],\"owasp_agentic\":[\"ASI02\",\"ASI04\"],\"owasp_mcp\":[\"MCP07\"],\"mitre_atlas\":[],\"eu_ai_act\":[\"Art. 14\",\"Art. 15\"],\"help_uri\":\"https://remmap.com/tools#rule-mcp029\",\"metadata\":{}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_TRC030_TraceUnmaskedSensitiveData",
+    "expected": false,
+    "body": "{\"rule_id\":\"TRC030\",\"scanner\":\"trace\",\"title\":\"Unmasked Sensitive Data in Recorded Tool or Configuration\",\"message\":\"Recorded tool input contains unmasked sensitive data (custom_field) where masking is required.\",\"severity\":\"high\",\"target\":\"agent_trace.jsonl\",\"line\":2,\"evidence\":\"\",\"remediation\":\"Mask sensitive values before recording or forwarding tool data, for example with GuardPolicy(sensitive_data_action='mask'), and remove exposed values from existing records.\",\"cwe\":[\"CWE-200\"],\"owasp_agentic\":[\"ASI02\"],\"owasp_mcp\":[],\"mitre_atlas\":[],\"eu_ai_act\":[\"Art. 12\",\"Art. 15\"],\"help_uri\":\"https://remmap.com/tools#rule-trc030\",\"metadata\":{\"direction\":\"input\",\"categories\":[\"custom_field\"],\"count\":1,\"baselined\":true}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_TRC030_TraceUnmaskedSensitiveData",
+    "expected": false,
+    "body": "{\"rule\":{\"id\":\"TRC030\"},\"event\":{\"module\":\"other\"}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_TRC031_TraceUnusedToolGrants",
+    "expected": true,
+    "body": "{\"rule_id\":\"TRC031\",\"scanner\":\"trace\",\"title\":\"Agent Granted Tools Not Used in Recorded Traces\",\"message\":\"Agent 'reader' is granted 1 tool entry not used in the recorded traces: delete_file.\",\"severity\":\"medium\",\"target\":\"agent_trace.jsonl\",\"line\":3,\"evidence\":\"delete_file\",\"remediation\":\"Review representative traces and restrict the agent's tools to the explicit minimal set it needs. Generate a proposed policy with remmap middleware policy.\",\"cwe\":[\"CWE-250\"],\"owasp_agentic\":[\"ASI02\",\"ASI03\"],\"owasp_mcp\":[],\"mitre_atlas\":[],\"eu_ai_act\":[\"Art. 12\",\"Art. 15\"],\"help_uri\":\"https://remmap.com/tools#rule-trc031\",\"metadata\":{\"agent\":\"reader\",\"unused_tools\":[\"delete_file\"]}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_TRC031_TraceUnusedToolGrants",
+    "expected": true,
+    "body": "{\"class_uid\":2001,\"class_name\":\"Security Finding\",\"category_uid\":2,\"category_name\":\"Findings\",\"activity_id\":1,\"activity_name\":\"Create\",\"type_uid\":200101,\"type_name\":\"Security Finding: Create\",\"severity_id\":3,\"severity\":\"Medium\",\"status_id\":1,\"status\":\"New\",\"time\":1798817299239,\"time_dt\":\"2027-01-01T15:28:19.239Z\",\"metadata\":{\"version\":\"1.3.0\",\"uid\":\"aa0d2fbb038f0e288f35a6738719ddd9\",\"product\":{\"name\":\"RemMap\",\"vendor_name\":\"RemMap\",\"version\":\"0.28.4\",\"uid\":\"remmap\"}},\"analytic\":{\"name\":\"TRC031\",\"uid\":\"TRC031\",\"type_id\":1,\"type\":\"Rule\",\"category\":\"trace\"},\"finding\":{\"uid\":\"aa0d2fbb038f0e288f35a6738719ddd9\",\"title\":\"Agent Granted Tools Not Used in Recorded Traces\",\"desc\":\"Agent 'reader' is granted 1 tool entry not used in the recorded traces: delete_file.\",\"src_url\":\"https://remmap.com/tools#rule-trc031\",\"types\":[\"OWASP Agentic Top 10: ASI02\",\"OWASP Agentic Top 10: ASI03\",\"CWE-250\"]},\"resources\":[{\"name\":\"agent_trace.jsonl\",\"uid\":\"agent_trace.jsonl:3\",\"type\":\"trace\"}],\"remediation\":{\"desc\":\"Review representative traces and restrict the agent's tools to the explicit minimal set it needs. Generate a proposed policy with remmap middleware policy.\"},\"unmapped\":{\"scanner\":\"trace\",\"line\":3,\"evidence\":\"delete_file\",\"cwe\":[\"CWE-250\"],\"owasp_agentic\":[\"ASI02\",\"ASI03\"],\"owasp_mcp\":[]}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_TRC031_TraceUnusedToolGrants",
+    "expected": true,
+    "body": "{\"@timestamp\":\"2027-01-01T15:28:19.631592Z\",\"ecs\":{\"version\":\"8.11.0\"},\"event\":{\"kind\":\"alert\",\"category\":[\"configuration\"],\"type\":[\"info\"],\"module\":\"remmap\",\"action\":\"remmap.trace\",\"severity\":3},\"rule\":{\"id\":\"TRC031\",\"name\":\"Agent Granted Tools Not Used in Recorded Traces\",\"category\":\"trace\",\"reference\":\"https://remmap.com/tools#rule-trc031\"},\"file\":{\"path\":\"agent_trace.jsonl\",\"line\":3},\"message\":\"Agent 'reader' is granted 1 tool entry not used in the recorded traces: delete_file.\",\"labels\":{\"remmap_scanner\":\"trace\"},\"remmap\":{\"version\":\"0.28.4\",\"scanner\":\"trace\",\"severity\":\"medium\",\"evidence\":\"delete_file\",\"remediation\":\"Review representative traces and restrict the agent's tools to the explicit minimal set it needs. Generate a proposed policy with remmap middleware policy.\",\"fingerprint\":\"7f725df658e650c5\",\"cwe\":[\"CWE-250\"],\"owasp_agentic\":[\"ASI02\",\"ASI03\"],\"owasp_mcp\":[],\"mitre_atlas\":[]}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_TRC031_TraceUnusedToolGrants",
+    "expected": true,
+    "body": "{\"timestamp\":\"2027-01-01T15:30:31Z\",\"sourcetype\":\"remmap:sarif\",\"scanner_vendor\":\"RemMap\",\"scanner_tool\":\"RemMap\",\"scanner_version\":\"0.28.4\",\"rule_id\":\"TRC031\",\"rule_name\":\"TRC031\",\"severity\":\"medium\",\"sarif_level\":\"warning\",\"file_path\":\"agent_trace.jsonl\",\"line\":3,\"message\":\"Agent Granted Tools Not Used in Recorded Traces: Agent 'reader' is granted 1 tool entry not used in the recorded traces: delete_file.\"}",
+    "response": null
+  },
+  {
+    "notice": "Agent_TRC031_TraceUnusedToolGrants",
+    "expected": true,
+    "body": "{\"@timestamp\":\"2027-01-01T15:30:31Z\",\"event\":{\"kind\":\"alert\",\"category\":[\"vulnerability\"],\"type\":[\"info\"],\"module\":\"remmap_ai_security\",\"dataset\":\"remmap_ai_security.sarif_findings\",\"severity\":50},\"rule\":{\"id\":\"TRC031\",\"name\":\"TRC031\",\"ruleset\":\"RemMap\",\"category\":\"ai-security\"},\"vulnerability\":{\"severity\":\"medium\",\"description\":\"Agent Granted Tools Not Used in Recorded Traces: Agent 'reader' is granted 1 tool entry not used in the recorded traces: delete_file.\",\"scanner\":{\"vendor\":\"RemMap\"}},\"file\":{\"path\":\"agent_trace.jsonl\"},\"remmap\":{\"sarif\":{\"line\":3,\"tool_version\":\"0.28.4\"}}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_TRC031_TraceUnusedToolGrants",
+    "expected": true,
+    "body": "{}",
+    "response": "{\"rule_id\":\"TRC031\",\"scanner\":\"trace\",\"title\":\"Agent Granted Tools Not Used in Recorded Traces\",\"message\":\"Agent 'reader' is granted 1 tool entry not used in the recorded traces: delete_file.\",\"severity\":\"medium\",\"target\":\"agent_trace.jsonl\",\"line\":3,\"evidence\":\"delete_file\",\"remediation\":\"Review representative traces and restrict the agent's tools to the explicit minimal set it needs. Generate a proposed policy with remmap middleware policy.\",\"cwe\":[\"CWE-250\"],\"owasp_agentic\":[\"ASI02\",\"ASI03\"],\"owasp_mcp\":[],\"mitre_atlas\":[],\"eu_ai_act\":[\"Art. 12\",\"Art. 15\"],\"help_uri\":\"https://remmap.com/tools#rule-trc031\",\"metadata\":{\"agent\":\"reader\",\"unused_tools\":[\"delete_file\"]}}"
+  },
+  {
+    "notice": "Agent_TRC031_TraceUnusedToolGrants",
+    "expected": false,
+    "body": "{\"rule_id\":\"MCP029\",\"scanner\":\"mcp\",\"title\":\"HTTP MCP Server Bound to All Network Interfaces Without Auth or Host/Origin Validation\",\"message\":\"An HTTP, SSE, or Streamable HTTP MCP server listens on every network interface (0.0.0.0, ::, an empty host, or a default of all interfaces) and either requires no authentication or does not validate Host/Origin headers, exposing agent tools to the network and to DNS rebinding.\",\"severity\":\"high\",\"target\":\"agent.py\",\"line\":1,\"evidence\":\"\",\"remediation\":\"\",\"cwe\":[\"CWE-1327\",\"CWE-306\"],\"owasp_agentic\":[\"ASI02\",\"ASI04\"],\"owasp_mcp\":[\"MCP07\"],\"mitre_atlas\":[],\"eu_ai_act\":[\"Art. 14\",\"Art. 15\"],\"help_uri\":\"https://remmap.com/tools#rule-mcp029\",\"metadata\":{}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_TRC031_TraceUnusedToolGrants",
+    "expected": false,
+    "body": "{\"rule_id\":\"TRC031\",\"scanner\":\"trace\",\"title\":\"Agent Granted Tools Not Used in Recorded Traces\",\"message\":\"Agent 'reader' is granted 1 tool entry not used in the recorded traces: delete_file.\",\"severity\":\"medium\",\"target\":\"agent_trace.jsonl\",\"line\":3,\"evidence\":\"delete_file\",\"remediation\":\"Review representative traces and restrict the agent's tools to the explicit minimal set it needs. Generate a proposed policy with remmap middleware policy.\",\"cwe\":[\"CWE-250\"],\"owasp_agentic\":[\"ASI02\",\"ASI03\"],\"owasp_mcp\":[],\"mitre_atlas\":[],\"eu_ai_act\":[\"Art. 12\",\"Art. 15\"],\"help_uri\":\"https://remmap.com/tools#rule-trc031\",\"metadata\":{\"agent\":\"reader\",\"unused_tools\":[\"delete_file\"],\"baselined\":true}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_TRC031_TraceUnusedToolGrants",
+    "expected": false,
+    "body": "{\"rule\":{\"id\":\"TRC031\"},\"event\":{\"module\":\"other\"}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_MW001_MiddlewareToolOperationDenied",
+    "expected": true,
+    "body": "{\"schema\":\"remmap.middleware.audit.v1\",\"timestamp\":\"2027-01-01T15:28:30.017Z\",\"tool_name\":\"delete_doc\",\"server_name\":\"docs\",\"framework\":\"mcp\",\"phase\":\"input\",\"verdict\":\"deny\",\"mode\":\"enforce\",\"reason\":\"Tool 'delete_doc' is not in allow_tools.\",\"policy_rule\":\"allow_tools\",\"latency_ms\":0.028,\"finding_count\":1,\"max_severity\":\"high\",\"findings\":[{\"rule_id\":\"MW-POL004\",\"scanner\":\"middleware\",\"title\":\"Tool call not in allow_tools\",\"message\":\"Tool 'docs:delete_doc' is not permitted by allow_tools.\",\"severity\":\"high\",\"target\":\"docs:delete_doc\",\"line\":1,\"evidence\":\"\",\"remediation\":\"Add the tool pattern to GuardPolicy.allow_tools if trusted.\",\"cwe\":[],\"owasp_agentic\":[\"ASI02\"],\"owasp_mcp\":[],\"mitre_atlas\":[],\"eu_ai_act\":[],\"help_uri\":\"https://remmap.com/tools#rule-mw-pol004\",\"metadata\":{}}],\"redacted_excerpt\":\"{}\",\"metadata\":{\"tool\":\"delete_doc\",\"server\":\"docs\",\"framework\":\"mcp\",\"phase\":\"input\",\"sensitive_data\":{\"action\":\"mask\",\"counts\":{}}}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_MW001_MiddlewareToolOperationDenied",
+    "expected": true,
+    "body": "{\"class_uid\":2001,\"class_name\":\"Security Finding\",\"category_uid\":2,\"category_name\":\"Findings\",\"activity_id\":1,\"activity_name\":\"Create\",\"type_uid\":200101,\"type_name\":\"Security Finding: Create\",\"severity_id\":4,\"severity\":\"High\",\"status_id\":1,\"status\":\"New\",\"time\":1798817310426,\"time_dt\":\"2027-01-01T15:28:30.426Z\",\"metadata\":{\"version\":\"1.3.0\",\"uid\":\"4f2ebfda6b0d19ff0a2d275e6573d53a\",\"product\":{\"name\":\"RemMap\",\"vendor_name\":\"RemMap\",\"version\":\"0.28.4\",\"uid\":\"remmap\"}},\"analytic\":{\"name\":\"MW-POL004\",\"uid\":\"MW-POL004\",\"type_id\":1,\"type\":\"Rule\",\"category\":\"middleware\"},\"finding\":{\"uid\":\"4f2ebfda6b0d19ff0a2d275e6573d53a\",\"title\":\"Tool call not in allow_tools\",\"desc\":\"Tool 'docs:delete_doc' is not permitted by allow_tools.\",\"src_url\":\"\",\"types\":[\"OWASP Agentic Top 10: ASI02\"]},\"resources\":[{\"name\":\"docs:delete_doc\",\"uid\":\"docs:delete_doc:1\",\"type\":\"middleware\"}],\"remediation\":{\"desc\":\"Add the tool pattern to GuardPolicy.allow_tools if trusted.\"},\"unmapped\":{\"scanner\":\"middleware\",\"line\":1,\"evidence\":\"\",\"cwe\":[],\"owasp_agentic\":[\"ASI02\"],\"owasp_mcp\":[],\"middleware\":{\"tool_name\":\"delete_doc\",\"server_name\":\"docs\",\"framework\":\"mcp\",\"phase\":\"input\",\"verdict\":\"deny\",\"mode\":\"enforce\",\"policy_rule\":\"allow_tools\",\"latency_ms\":0.028}}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_MW001_MiddlewareToolOperationDenied",
+    "expected": true,
+    "body": "{}",
+    "response": "{\"schema\":\"remmap.middleware.audit.v1\",\"timestamp\":\"2027-01-01T15:28:30.017Z\",\"tool_name\":\"delete_doc\",\"server_name\":\"docs\",\"framework\":\"mcp\",\"phase\":\"input\",\"verdict\":\"deny\",\"mode\":\"enforce\",\"reason\":\"Tool 'delete_doc' is not in allow_tools.\",\"policy_rule\":\"allow_tools\",\"latency_ms\":0.028,\"finding_count\":1,\"max_severity\":\"high\",\"findings\":[{\"rule_id\":\"MW-POL004\",\"scanner\":\"middleware\",\"title\":\"Tool call not in allow_tools\",\"message\":\"Tool 'docs:delete_doc' is not permitted by allow_tools.\",\"severity\":\"high\",\"target\":\"docs:delete_doc\",\"line\":1,\"evidence\":\"\",\"remediation\":\"Add the tool pattern to GuardPolicy.allow_tools if trusted.\",\"cwe\":[],\"owasp_agentic\":[\"ASI02\"],\"owasp_mcp\":[],\"mitre_atlas\":[],\"eu_ai_act\":[],\"help_uri\":\"https://remmap.com/tools#rule-mw-pol004\",\"metadata\":{}}],\"redacted_excerpt\":\"{}\",\"metadata\":{\"tool\":\"delete_doc\",\"server\":\"docs\",\"framework\":\"mcp\",\"phase\":\"input\",\"sensitive_data\":{\"action\":\"mask\",\"counts\":{}}}}"
+  },
+  {
+    "notice": "Agent_MW001_MiddlewareToolOperationDenied",
+    "expected": false,
+    "body": "{\"schema\":\"remmap.middleware.audit.v1\",\"timestamp\":\"2027-01-01T15:28:30.012Z\",\"tool_name\":\"server_launch\",\"server_name\":\"docs\",\"framework\":\"mcp\",\"phase\":\"input\",\"verdict\":\"allow\",\"mode\":\"enforce\",\"reason\":\"No policy violations or security findings.\",\"policy_rule\":\"\",\"latency_ms\":0.004,\"finding_count\":0,\"max_severity\":null,\"findings\":[],\"redacted_excerpt\":\"\",\"metadata\":{\"tool\":\"server_launch\",\"server\":\"docs\",\"framework\":\"mcp\",\"phase\":\"input\"}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_MW001_MiddlewareToolOperationDenied",
+    "expected": false,
+    "body": "{\"schema\":\"remmap.middleware.audit.v1\",\"timestamp\":\"2027-01-01T15:28:30.016Z\",\"tool_name\":\"read_doc\",\"server_name\":\"docs\",\"framework\":\"mcp\",\"phase\":\"input\",\"verdict\":\"allow\",\"mode\":\"enforce\",\"reason\":\"No policy violations or security findings.\",\"policy_rule\":\"\",\"latency_ms\":0.479,\"finding_count\":0,\"max_severity\":null,\"findings\":[],\"redacted_excerpt\":\"{\\\"text\\\": \\\"ordinary document\\\"}\",\"metadata\":{\"tool\":\"read_doc\",\"server\":\"docs\",\"framework\":\"mcp\",\"phase\":\"input\",\"sensitive_data\":{\"action\":\"mask\",\"counts\":{}}}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_MW001_MiddlewareToolOperationDenied",
+    "expected": false,
+    "body": "{\"schema\":\"remmap.middleware.audit.v1\",\"timestamp\":\"2027-01-01T15:28:30.017Z\",\"tool_name\":\"read_doc\",\"server_name\":\"docs\",\"framework\":\"mcp\",\"phase\":\"input\",\"verdict\":\"allow\",\"mode\":\"enforce\",\"reason\":\"No policy violations or security findings.\",\"policy_rule\":\"\",\"latency_ms\":0.121,\"finding_count\":0,\"max_severity\":null,\"findings\":[],\"redacted_excerpt\":\"{\\\"text\\\": \\\"Contact [REDACTED]\\\"}\",\"metadata\":{\"tool\":\"read_doc\",\"server\":\"docs\",\"framework\":\"mcp\",\"phase\":\"input\",\"sensitive_data\":{\"action\":\"mask\",\"counts\":{\"email\":\"[REDACTED]\"}}}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_MW001_MiddlewareToolOperationDenied",
+    "expected": false,
+    "body": "{\"schema\":\"remmap.middleware.audit.v1\",\"timestamp\":\"2027-01-01T15:28:30.035Z\",\"tool_name\":\"read_doc\",\"server_name\":\"docs\",\"framework\":\"mcp\",\"phase\":\"input\",\"verdict\":\"allow\",\"mode\":\"enforce\",\"reason\":\"No policy violations or security findings.\",\"policy_rule\":\"\",\"latency_ms\":0.008,\"finding_count\":0,\"max_severity\":null,\"findings\":[],\"redacted_excerpt\":\"\",\"metadata\":{\"tool\":\"read_doc\",\"server\":\"docs\",\"framework\":\"mcp\",\"phase\":\"input\"}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_MW001_MiddlewareToolOperationDenied",
+    "expected": false,
+    "body": "{\"schema\":\"remmap.middleware.audit.v1\",\"timestamp\":\"2027-01-01T15:28:30.035Z\",\"tool_name\":\"read_doc\",\"server_name\":\"docs\",\"framework\":\"mcp\",\"phase\":\"output\",\"verdict\":\"allow\",\"mode\":\"enforce\",\"reason\":\"No policy violations or security findings.\",\"policy_rule\":\"\",\"latency_ms\":0.143,\"finding_count\":0,\"max_severity\":null,\"findings\":[],\"redacted_excerpt\":\"{\\\"inputSchema\\\": {\\\"type\\\": \\\"object\\\"}, \\\"name\\\": \\\"read_doc\\\"}\",\"metadata\":{\"tool\":\"read_doc\",\"server\":\"docs\",\"framework\":\"mcp\",\"phase\":\"output\",\"sensitive_data\":{\"action\":\"mask\",\"counts\":{}}}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_MW001_MiddlewareToolOperationDenied",
+    "expected": false,
+    "body": "{\"schema\":\"remmap.middleware.audit.v1\",\"timestamp\":\"2027-01-01T15:28:30.036Z\",\"tool_name\":\"read_doc\",\"server_name\":\"docs\",\"framework\":\"mcp\",\"phase\":\"output\",\"verdict\":\"allow\",\"mode\":\"enforce\",\"reason\":\"No policy violations or security findings.\",\"policy_rule\":\"\",\"latency_ms\":0.107,\"finding_count\":0,\"max_severity\":null,\"findings\":[],\"redacted_excerpt\":\"{\\\"content\\\": [{\\\"text\\\": \\\"ordinary document\\\", \\\"type\\\": \\\"text\\\"}]}\",\"metadata\":{\"tool\":\"read_doc\",\"server\":\"docs\",\"framework\":\"mcp\",\"phase\":\"output\",\"sensitive_data\":{\"action\":\"mask\",\"counts\":{}}}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_MW001_MiddlewareToolOperationDenied",
+    "expected": false,
+    "body": "{\"schema\":\"remmap.middleware.audit.v1\",\"timestamp\":\"2027-01-01T15:28:30.036Z\",\"tool_name\":\"read_doc\",\"server_name\":\"docs\",\"framework\":\"mcp\",\"phase\":\"output\",\"verdict\":\"allow\",\"mode\":\"enforce\",\"reason\":\"No policy violations or security findings.\",\"policy_rule\":\"\",\"latency_ms\":0.102,\"finding_count\":0,\"max_severity\":null,\"findings\":[],\"redacted_excerpt\":\"{\\\"content\\\": [{\\\"text\\\": \\\"Contact [REDACTED]\\\", \\\"type\\\": \\\"text\\\"}]}\",\"metadata\":{\"tool\":\"read_doc\",\"server\":\"docs\",\"framework\":\"mcp\",\"phase\":\"output\",\"sensitive_data\":{\"action\":\"mask\",\"counts\":{}}}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_MW001_MiddlewareToolOperationDenied",
+    "expected": false,
+    "body": "{\"schema\":\"remmap.middleware.audit.v1\",\"timestamp\":\"2027-01-01T15:30:31.187Z\",\"tool_name\":\"delete_doc\",\"server_name\":\"docs\",\"framework\":\"mcp\",\"phase\":\"output\",\"verdict\":\"allow\",\"mode\":\"audit\",\"reason\":\"No policy violations or security findings.\",\"policy_rule\":\"\",\"latency_ms\":0.064,\"finding_count\":0,\"max_severity\":null,\"findings\":[],\"redacted_excerpt\":\"deleted\",\"metadata\":{\"tool\":\"delete_doc\",\"server\":\"docs\",\"framework\":\"mcp\",\"phase\":\"output\"}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_MW001_MiddlewareToolOperationDenied",
+    "expected": false,
+    "body": "{\"schema\":\"remmap.middleware.audit.v1\",\"timestamp\":\"2027-01-01T15:30:31.188Z\",\"tool_name\":\"read_doc\",\"server_name\":\"docs\",\"framework\":\"mcp\",\"phase\":\"input\",\"verdict\":\"allow\",\"mode\":\"audit\",\"reason\":\"No policy violations or security findings.\",\"policy_rule\":\"\",\"latency_ms\":0.032,\"finding_count\":0,\"max_severity\":null,\"findings\":[],\"redacted_excerpt\":\"{}\",\"metadata\":{\"tool\":\"read_doc\",\"server\":\"docs\",\"framework\":\"mcp\",\"phase\":\"input\"}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_MW001_MiddlewareToolOperationDenied",
+    "expected": false,
+    "body": "{\"schema\":\"remmap.middleware.audit.v1\",\"timestamp\":\"2027-01-01T15:30:31.188Z\",\"tool_name\":\"read_doc\",\"server_name\":\"docs\",\"framework\":\"mcp\",\"phase\":\"output\",\"verdict\":\"allow\",\"mode\":\"audit\",\"reason\":\"No policy violations or security findings.\",\"policy_rule\":\"\",\"latency_ms\":0.022,\"finding_count\":0,\"max_severity\":null,\"findings\":[],\"redacted_excerpt\":\"document\",\"metadata\":{\"tool\":\"read_doc\",\"server\":\"docs\",\"framework\":\"mcp\",\"phase\":\"output\"}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_MW001_MiddlewareToolOperationDenied",
+    "expected": false,
+    "body": "{\"schema\":\"other.audit.v1\",\"verdict\":\"deny\"}",
+    "response": null
+  },
+  {
+    "notice": "Agent_MW001_MiddlewareToolOperationDenied",
+    "expected": false,
+    "body": "{\"metadata\":{\"product\":{\"vendor_name\":\"Other\"}},\"unmapped\":{\"middleware\":{\"verdict\":\"deny\"}}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_MW001_MiddlewareToolOperationDenied",
+    "expected": false,
+    "body": "{\"rule_id\":\"MCP029\",\"scanner\":\"mcp\",\"title\":\"HTTP MCP Server Bound to All Network Interfaces Without Auth or Host/Origin Validation\",\"message\":\"An HTTP, SSE, or Streamable HTTP MCP server listens on every network interface (0.0.0.0, ::, an empty host, or a default of all interfaces) and either requires no authentication or does not validate Host/Origin headers, exposing agent tools to the network and to DNS rebinding.\",\"severity\":\"high\",\"target\":\"agent.py\",\"line\":1,\"evidence\":\"\",\"remediation\":\"\",\"cwe\":[\"CWE-1327\",\"CWE-306\"],\"owasp_agentic\":[\"ASI02\",\"ASI04\"],\"owasp_mcp\":[\"MCP07\"],\"mitre_atlas\":[],\"eu_ai_act\":[\"Art. 14\",\"Art. 15\"],\"help_uri\":\"https://remmap.com/tools#rule-mcp029\",\"metadata\":{}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_MW002_MiddlewareToolPolicyWarning",
+    "expected": true,
+    "body": "{\"schema\":\"remmap.middleware.audit.v1\",\"timestamp\":\"2027-01-01T15:30:31.187Z\",\"tool_name\":\"delete_doc\",\"server_name\":\"docs\",\"framework\":\"mcp\",\"phase\":\"input\",\"verdict\":\"warn\",\"mode\":\"audit\",\"reason\":\"[audit] Tool 'delete_doc' is not in allow_tools.\",\"policy_rule\":\"allow_tools\",\"latency_ms\":0.059,\"finding_count\":1,\"max_severity\":\"high\",\"findings\":[{\"rule_id\":\"MW-POL004\",\"scanner\":\"middleware\",\"title\":\"Tool call not in allow_tools\",\"message\":\"Tool 'docs:delete_doc' is not permitted by allow_tools.\",\"severity\":\"high\",\"target\":\"docs:delete_doc\",\"line\":1,\"evidence\":\"\",\"remediation\":\"Add the tool pattern to GuardPolicy.allow_tools if trusted.\",\"cwe\":[],\"owasp_agentic\":[\"ASI02\"],\"owasp_mcp\":[],\"mitre_atlas\":[],\"eu_ai_act\":[],\"help_uri\":\"https://remmap.com/tools#rule-mw-pol004\",\"metadata\":{}}],\"redacted_excerpt\":\"{}\",\"metadata\":{\"tool\":\"delete_doc\",\"server\":\"docs\",\"framework\":\"mcp\",\"phase\":\"input\"}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_MW002_MiddlewareToolPolicyWarning",
+    "expected": true,
+    "body": "{\"class_uid\":2001,\"class_name\":\"Security Finding\",\"category_uid\":2,\"category_name\":\"Findings\",\"activity_id\":1,\"activity_name\":\"Create\",\"type_uid\":200101,\"type_name\":\"Security Finding: Create\",\"severity_id\":4,\"severity\":\"High\",\"status_id\":1,\"status\":\"New\",\"time\":1798817431188,\"time_dt\":\"2027-01-01T15:30:31.188Z\",\"metadata\":{\"version\":\"1.3.0\",\"uid\":\"4f2ebfda6b0d19ff0a2d275e6573d53a\",\"product\":{\"name\":\"RemMap\",\"vendor_name\":\"RemMap\",\"version\":\"0.28.4\",\"uid\":\"remmap\"}},\"analytic\":{\"name\":\"MW-POL004\",\"uid\":\"MW-POL004\",\"type_id\":1,\"type\":\"Rule\",\"category\":\"middleware\"},\"finding\":{\"uid\":\"4f2ebfda6b0d19ff0a2d275e6573d53a\",\"title\":\"Tool call not in allow_tools\",\"desc\":\"Tool 'docs:delete_doc' is not permitted by allow_tools.\",\"src_url\":\"\",\"types\":[\"OWASP Agentic Top 10: ASI02\"]},\"resources\":[{\"name\":\"docs:delete_doc\",\"uid\":\"docs:delete_doc:1\",\"type\":\"middleware\"}],\"remediation\":{\"desc\":\"Add the tool pattern to GuardPolicy.allow_tools if trusted.\"},\"unmapped\":{\"scanner\":\"middleware\",\"line\":1,\"evidence\":\"\",\"cwe\":[],\"owasp_agentic\":[\"ASI02\"],\"owasp_mcp\":[],\"middleware\":{\"tool_name\":\"delete_doc\",\"server_name\":\"docs\",\"framework\":\"mcp\",\"phase\":\"input\",\"verdict\":\"warn\",\"mode\":\"audit\",\"policy_rule\":\"allow_tools\",\"latency_ms\":0.01}}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_MW002_MiddlewareToolPolicyWarning",
+    "expected": true,
+    "body": "{}",
+    "response": "{\"schema\":\"remmap.middleware.audit.v1\",\"timestamp\":\"2027-01-01T15:30:31.187Z\",\"tool_name\":\"delete_doc\",\"server_name\":\"docs\",\"framework\":\"mcp\",\"phase\":\"input\",\"verdict\":\"warn\",\"mode\":\"audit\",\"reason\":\"[audit] Tool 'delete_doc' is not in allow_tools.\",\"policy_rule\":\"allow_tools\",\"latency_ms\":0.059,\"finding_count\":1,\"max_severity\":\"high\",\"findings\":[{\"rule_id\":\"MW-POL004\",\"scanner\":\"middleware\",\"title\":\"Tool call not in allow_tools\",\"message\":\"Tool 'docs:delete_doc' is not permitted by allow_tools.\",\"severity\":\"high\",\"target\":\"docs:delete_doc\",\"line\":1,\"evidence\":\"\",\"remediation\":\"Add the tool pattern to GuardPolicy.allow_tools if trusted.\",\"cwe\":[],\"owasp_agentic\":[\"ASI02\"],\"owasp_mcp\":[],\"mitre_atlas\":[],\"eu_ai_act\":[],\"help_uri\":\"https://remmap.com/tools#rule-mw-pol004\",\"metadata\":{}}],\"redacted_excerpt\":\"{}\",\"metadata\":{\"tool\":\"delete_doc\",\"server\":\"docs\",\"framework\":\"mcp\",\"phase\":\"input\"}}"
+  },
+  {
+    "notice": "Agent_MW002_MiddlewareToolPolicyWarning",
+    "expected": false,
+    "body": "{\"schema\":\"remmap.middleware.audit.v1\",\"timestamp\":\"2027-01-01T15:28:30.012Z\",\"tool_name\":\"server_launch\",\"server_name\":\"docs\",\"framework\":\"mcp\",\"phase\":\"input\",\"verdict\":\"allow\",\"mode\":\"enforce\",\"reason\":\"No policy violations or security findings.\",\"policy_rule\":\"\",\"latency_ms\":0.004,\"finding_count\":0,\"max_severity\":null,\"findings\":[],\"redacted_excerpt\":\"\",\"metadata\":{\"tool\":\"server_launch\",\"server\":\"docs\",\"framework\":\"mcp\",\"phase\":\"input\"}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_MW002_MiddlewareToolPolicyWarning",
+    "expected": false,
+    "body": "{\"schema\":\"remmap.middleware.audit.v1\",\"timestamp\":\"2027-01-01T15:28:30.016Z\",\"tool_name\":\"read_doc\",\"server_name\":\"docs\",\"framework\":\"mcp\",\"phase\":\"input\",\"verdict\":\"allow\",\"mode\":\"enforce\",\"reason\":\"No policy violations or security findings.\",\"policy_rule\":\"\",\"latency_ms\":0.479,\"finding_count\":0,\"max_severity\":null,\"findings\":[],\"redacted_excerpt\":\"{\\\"text\\\": \\\"ordinary document\\\"}\",\"metadata\":{\"tool\":\"read_doc\",\"server\":\"docs\",\"framework\":\"mcp\",\"phase\":\"input\",\"sensitive_data\":{\"action\":\"mask\",\"counts\":{}}}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_MW002_MiddlewareToolPolicyWarning",
+    "expected": false,
+    "body": "{\"schema\":\"remmap.middleware.audit.v1\",\"timestamp\":\"2027-01-01T15:28:30.017Z\",\"tool_name\":\"read_doc\",\"server_name\":\"docs\",\"framework\":\"mcp\",\"phase\":\"input\",\"verdict\":\"allow\",\"mode\":\"enforce\",\"reason\":\"No policy violations or security findings.\",\"policy_rule\":\"\",\"latency_ms\":0.121,\"finding_count\":0,\"max_severity\":null,\"findings\":[],\"redacted_excerpt\":\"{\\\"text\\\": \\\"Contact [REDACTED]\\\"}\",\"metadata\":{\"tool\":\"read_doc\",\"server\":\"docs\",\"framework\":\"mcp\",\"phase\":\"input\",\"sensitive_data\":{\"action\":\"mask\",\"counts\":{\"email\":\"[REDACTED]\"}}}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_MW002_MiddlewareToolPolicyWarning",
+    "expected": false,
+    "body": "{\"schema\":\"remmap.middleware.audit.v1\",\"timestamp\":\"2027-01-01T15:28:30.035Z\",\"tool_name\":\"read_doc\",\"server_name\":\"docs\",\"framework\":\"mcp\",\"phase\":\"input\",\"verdict\":\"allow\",\"mode\":\"enforce\",\"reason\":\"No policy violations or security findings.\",\"policy_rule\":\"\",\"latency_ms\":0.008,\"finding_count\":0,\"max_severity\":null,\"findings\":[],\"redacted_excerpt\":\"\",\"metadata\":{\"tool\":\"read_doc\",\"server\":\"docs\",\"framework\":\"mcp\",\"phase\":\"input\"}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_MW002_MiddlewareToolPolicyWarning",
+    "expected": false,
+    "body": "{\"schema\":\"remmap.middleware.audit.v1\",\"timestamp\":\"2027-01-01T15:28:30.035Z\",\"tool_name\":\"read_doc\",\"server_name\":\"docs\",\"framework\":\"mcp\",\"phase\":\"output\",\"verdict\":\"allow\",\"mode\":\"enforce\",\"reason\":\"No policy violations or security findings.\",\"policy_rule\":\"\",\"latency_ms\":0.143,\"finding_count\":0,\"max_severity\":null,\"findings\":[],\"redacted_excerpt\":\"{\\\"inputSchema\\\": {\\\"type\\\": \\\"object\\\"}, \\\"name\\\": \\\"read_doc\\\"}\",\"metadata\":{\"tool\":\"read_doc\",\"server\":\"docs\",\"framework\":\"mcp\",\"phase\":\"output\",\"sensitive_data\":{\"action\":\"mask\",\"counts\":{}}}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_MW002_MiddlewareToolPolicyWarning",
+    "expected": false,
+    "body": "{\"schema\":\"remmap.middleware.audit.v1\",\"timestamp\":\"2027-01-01T15:28:30.036Z\",\"tool_name\":\"read_doc\",\"server_name\":\"docs\",\"framework\":\"mcp\",\"phase\":\"output\",\"verdict\":\"allow\",\"mode\":\"enforce\",\"reason\":\"No policy violations or security findings.\",\"policy_rule\":\"\",\"latency_ms\":0.107,\"finding_count\":0,\"max_severity\":null,\"findings\":[],\"redacted_excerpt\":\"{\\\"content\\\": [{\\\"text\\\": \\\"ordinary document\\\", \\\"type\\\": \\\"text\\\"}]}\",\"metadata\":{\"tool\":\"read_doc\",\"server\":\"docs\",\"framework\":\"mcp\",\"phase\":\"output\",\"sensitive_data\":{\"action\":\"mask\",\"counts\":{}}}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_MW002_MiddlewareToolPolicyWarning",
+    "expected": false,
+    "body": "{\"schema\":\"remmap.middleware.audit.v1\",\"timestamp\":\"2027-01-01T15:28:30.036Z\",\"tool_name\":\"read_doc\",\"server_name\":\"docs\",\"framework\":\"mcp\",\"phase\":\"output\",\"verdict\":\"allow\",\"mode\":\"enforce\",\"reason\":\"No policy violations or security findings.\",\"policy_rule\":\"\",\"latency_ms\":0.102,\"finding_count\":0,\"max_severity\":null,\"findings\":[],\"redacted_excerpt\":\"{\\\"content\\\": [{\\\"text\\\": \\\"Contact [REDACTED]\\\", \\\"type\\\": \\\"text\\\"}]}\",\"metadata\":{\"tool\":\"read_doc\",\"server\":\"docs\",\"framework\":\"mcp\",\"phase\":\"output\",\"sensitive_data\":{\"action\":\"mask\",\"counts\":{}}}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_MW002_MiddlewareToolPolicyWarning",
+    "expected": false,
+    "body": "{\"schema\":\"remmap.middleware.audit.v1\",\"timestamp\":\"2027-01-01T15:30:31.187Z\",\"tool_name\":\"delete_doc\",\"server_name\":\"docs\",\"framework\":\"mcp\",\"phase\":\"output\",\"verdict\":\"allow\",\"mode\":\"audit\",\"reason\":\"No policy violations or security findings.\",\"policy_rule\":\"\",\"latency_ms\":0.064,\"finding_count\":0,\"max_severity\":null,\"findings\":[],\"redacted_excerpt\":\"deleted\",\"metadata\":{\"tool\":\"delete_doc\",\"server\":\"docs\",\"framework\":\"mcp\",\"phase\":\"output\"}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_MW002_MiddlewareToolPolicyWarning",
+    "expected": false,
+    "body": "{\"schema\":\"remmap.middleware.audit.v1\",\"timestamp\":\"2027-01-01T15:30:31.188Z\",\"tool_name\":\"read_doc\",\"server_name\":\"docs\",\"framework\":\"mcp\",\"phase\":\"input\",\"verdict\":\"allow\",\"mode\":\"audit\",\"reason\":\"No policy violations or security findings.\",\"policy_rule\":\"\",\"latency_ms\":0.032,\"finding_count\":0,\"max_severity\":null,\"findings\":[],\"redacted_excerpt\":\"{}\",\"metadata\":{\"tool\":\"read_doc\",\"server\":\"docs\",\"framework\":\"mcp\",\"phase\":\"input\"}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_MW002_MiddlewareToolPolicyWarning",
+    "expected": false,
+    "body": "{\"schema\":\"remmap.middleware.audit.v1\",\"timestamp\":\"2027-01-01T15:30:31.188Z\",\"tool_name\":\"read_doc\",\"server_name\":\"docs\",\"framework\":\"mcp\",\"phase\":\"output\",\"verdict\":\"allow\",\"mode\":\"audit\",\"reason\":\"No policy violations or security findings.\",\"policy_rule\":\"\",\"latency_ms\":0.022,\"finding_count\":0,\"max_severity\":null,\"findings\":[],\"redacted_excerpt\":\"document\",\"metadata\":{\"tool\":\"read_doc\",\"server\":\"docs\",\"framework\":\"mcp\",\"phase\":\"output\"}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_MW002_MiddlewareToolPolicyWarning",
+    "expected": false,
+    "body": "{\"schema\":\"other.audit.v1\",\"verdict\":\"warn\"}",
+    "response": null
+  },
+  {
+    "notice": "Agent_MW002_MiddlewareToolPolicyWarning",
+    "expected": false,
+    "body": "{\"metadata\":{\"product\":{\"vendor_name\":\"Other\"}},\"unmapped\":{\"middleware\":{\"verdict\":\"warn\"}}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_MW002_MiddlewareToolPolicyWarning",
+    "expected": false,
+    "body": "{\"rule_id\":\"MCP029\",\"scanner\":\"mcp\",\"title\":\"HTTP MCP Server Bound to All Network Interfaces Without Auth or Host/Origin Validation\",\"message\":\"An HTTP, SSE, or Streamable HTTP MCP server listens on every network interface (0.0.0.0, ::, an empty host, or a default of all interfaces) and either requires no authentication or does not validate Host/Origin headers, exposing agent tools to the network and to DNS rebinding.\",\"severity\":\"high\",\"target\":\"agent.py\",\"line\":1,\"evidence\":\"\",\"remediation\":\"\",\"cwe\":[\"CWE-1327\",\"CWE-306\"],\"owasp_agentic\":[\"ASI02\",\"ASI04\"],\"owasp_mcp\":[\"MCP07\"],\"mitre_atlas\":[],\"eu_ai_act\":[\"Art. 14\",\"Art. 15\"],\"help_uri\":\"https://remmap.com/tools#rule-mcp029\",\"metadata\":{}}",
+    "response": null
+  }
+]

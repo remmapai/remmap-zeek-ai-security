@@ -12,3 +12,4 @@
 @load ./serving-runtime
 @load ./deployment-findings
 @load ./session-findings
+@load ./posture-findings
