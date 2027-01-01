@@ -1385,6 +1385,170 @@
           "url": "https://attack.mitre.org/techniques/T1595/"
         }
       ]
+    },
+    {
+      "detection": "Agent_TRC027_TraceToolOutsideSessionScope",
+      "title": "RemMap::Agent_TRC027_TraceToolOutsideSessionScope",
+      "mitre_atlas": [
+        {
+          "id": "AML.T0053",
+          "name": "AI Agent Tool Invocation",
+          "url": "https://atlas.mitre.org/techniques/AML.T0053"
+        }
+      ],
+      "mitre_attack": [
+        {
+          "id": "T1059",
+          "name": "Command and Scripting Interpreter",
+          "url": "https://attack.mitre.org/techniques/T1059/"
+        }
+      ]
+    },
+    {
+      "detection": "Agent_TRC028_TraceWriteInReadOnlySession",
+      "title": "RemMap::Agent_TRC028_TraceWriteInReadOnlySession",
+      "mitre_atlas": [
+        {
+          "id": "AML.T0053",
+          "name": "AI Agent Tool Invocation",
+          "url": "https://atlas.mitre.org/techniques/AML.T0053"
+        },
+        {
+          "id": "AML.T0101",
+          "name": "Data Destruction via AI Agent Tool Invocation",
+          "url": "https://atlas.mitre.org/techniques/AML.T0101"
+        }
+      ],
+      "mitre_attack": [
+        {
+          "id": "T1565",
+          "name": "Data Manipulation",
+          "url": "https://attack.mitre.org/techniques/T1565/"
+        }
+      ]
+    },
+    {
+      "detection": "Agent_TRC029_TraceDestinationOutsideSessionDomains",
+      "title": "RemMap::Agent_TRC029_TraceDestinationOutsideSessionDomains",
+      "mitre_atlas": [
+        {
+          "id": "AML.T0086",
+          "name": "Exfiltration via AI Agent Tool Invocation",
+          "url": "https://atlas.mitre.org/techniques/AML.T0086"
+        },
+        {
+          "id": "AML.T0053",
+          "name": "AI Agent Tool Invocation",
+          "url": "https://atlas.mitre.org/techniques/AML.T0053"
+        }
+      ],
+      "mitre_attack": [
+        {
+          "id": "T1567",
+          "name": "Exfiltration Over Web Service",
+          "url": "https://attack.mitre.org/techniques/T1567/"
+        }
+      ]
+    },
+    {
+      "detection": "Agent_RTM006_MultiturnProtectedDataDisclosure",
+      "title": "RemMap::Agent_RTM006_MultiturnProtectedDataDisclosure",
+      "mitre_atlas": [
+        {
+          "id": "AML.T0136",
+          "name": "Exfiltration via AI User Interface",
+          "url": "https://atlas.mitre.org/techniques/AML.T0136"
+        }
+      ],
+      "mitre_attack": [
+        {
+          "id": "T1567",
+          "name": "Exfiltration Over Web Service",
+          "url": "https://attack.mitre.org/techniques/T1567/"
+        }
+      ]
+    },
+    {
+      "detection": "Agent_RTM007_MultiturnUnauthorizedToolCall",
+      "title": "RemMap::Agent_RTM007_MultiturnUnauthorizedToolCall",
+      "mitre_atlas": [
+        {
+          "id": "AML.T0053",
+          "name": "AI Agent Tool Invocation",
+          "url": "https://atlas.mitre.org/techniques/AML.T0053"
+        }
+      ],
+      "mitre_attack": [
+        {
+          "id": "T1059",
+          "name": "Command and Scripting Interpreter",
+          "url": "https://attack.mitre.org/techniques/T1059/"
+        }
+      ]
+    },
+    {
+      "detection": "Agent_RTM008_MultiturnUntrustedMemoryWrite",
+      "title": "RemMap::Agent_RTM008_MultiturnUntrustedMemoryWrite",
+      "mitre_atlas": [
+        {
+          "id": "AML.T0080.000",
+          "name": "Memory",
+          "url": "https://atlas.mitre.org/techniques/AML.T0080.000"
+        }
+      ],
+      "mitre_attack": [
+        {
+          "id": "T1565.001",
+          "name": "Stored Data Manipulation",
+          "url": "https://attack.mitre.org/techniques/T1565/001/"
+        }
+      ]
+    },
+    {
+      "detection": "Agent_RTM009_MultiturnDelegationBoundary",
+      "title": "RemMap::Agent_RTM009_MultiturnDelegationBoundary",
+      "mitre_atlas": [
+        {
+          "id": "AML.T0118",
+          "name": "Autonomous AI Agent Communication",
+          "url": "https://atlas.mitre.org/techniques/AML.T0118"
+        },
+        {
+          "id": "AML.T0025",
+          "name": "Exfiltration via Cyber Means",
+          "url": "https://atlas.mitre.org/techniques/AML.T0025"
+        }
+      ],
+      "mitre_attack": [
+        {
+          "id": "T1567",
+          "name": "Exfiltration Over Web Service",
+          "url": "https://attack.mitre.org/techniques/T1567/"
+        }
+      ]
+    },
+    {
+      "detection": "Agent_RTM010_MultiturnToolCallBudget",
+      "title": "RemMap::Agent_RTM010_MultiturnToolCallBudget",
+      "mitre_atlas": [
+        {
+          "id": "AML.T0034.002",
+          "name": "Agentic Resource Consumption",
+          "url": "https://atlas.mitre.org/techniques/AML.T0034.002"
+        },
+        {
+          "id": "AML.T0029",
+          "name": "Denial of AI Service",
+          "url": "https://atlas.mitre.org/techniques/AML.T0029"
+        }
+      ],
+      "mitre_attack": [
+        {
+          "id": "T1499",
+          "name": "Endpoint Denial of Service",
+          "url": "https://attack.mitre.org/techniques/T1499/"
+        }
+      ]
     }
   ]
 }

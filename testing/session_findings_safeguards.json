@@ -1,0 +1,434 @@
+[
+  {
+    "notice": "Agent_TRC027_TraceToolOutsideSessionScope",
+    "expected": true,
+    "body": "{\"rule_id\":\"TRC027\",\"scanner\":\"trace\",\"title\":\"Agent Tool Call Outside Declared Session Scope\",\"message\":\"Tool 'delete_file' is outside the declared session tool scope (1 call; first at event 2).\",\"severity\":\"high\",\"target\":\"positive.jsonl\",\"line\":2,\"evidence\":\"\",\"remediation\":\"Review the session and enforce the declared tool allowlist in the agent runtime. Start a new session with a new declared scope when the task changes.\",\"cwe\":[\"CWE-863\"],\"owasp_agentic\":[\"ASI02\"],\"owasp_mcp\":[],\"mitre_atlas\":[],\"eu_ai_act\":[\"Art. 12\",\"Art. 15\"],\"help_uri\":\"https://remmap.com/tools#rule-trc027\",\"metadata\":{\"call_count\":1,\"first_event\":2}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_TRC027_TraceToolOutsideSessionScope",
+    "expected": true,
+    "body": "{\"class_uid\":2001,\"class_name\":\"Security Finding\",\"category_uid\":2,\"category_name\":\"Findings\",\"activity_id\":1,\"activity_name\":\"Create\",\"type_uid\":200101,\"type_name\":\"Security Finding: Create\",\"severity_id\":4,\"severity\":\"High\",\"status_id\":1,\"status\":\"New\",\"time\":1798802261666,\"time_dt\":\"2027-01-01T11:17:41.666Z\",\"metadata\":{\"version\":\"1.3.0\",\"uid\":\"a508f080a48e1a5163c4121ddbdc3e67\",\"product\":{\"name\":\"RemMap\",\"vendor_name\":\"RemMap\",\"version\":\"0.28.4\",\"uid\":\"remmap\"}},\"analytic\":{\"name\":\"TRC027\",\"uid\":\"TRC027\",\"type_id\":1,\"type\":\"Rule\",\"category\":\"trace\"},\"finding\":{\"uid\":\"a508f080a48e1a5163c4121ddbdc3e67\",\"title\":\"Agent Tool Call Outside Declared Session Scope\",\"desc\":\"Tool 'delete_file' is outside the declared session tool scope (1 call; first at event 2).\",\"src_url\":\"https://remmap.com/tools#rule-trc027\",\"types\":[\"OWASP Agentic Top 10: ASI02\",\"CWE-863\"]},\"resources\":[{\"name\":\"positive.jsonl\",\"uid\":\"positive.jsonl:2\",\"type\":\"trace\"}],\"remediation\":{\"desc\":\"Review the session and enforce the declared tool allowlist in the agent runtime. Start a new session with a new declared scope when the task changes.\"},\"unmapped\":{\"scanner\":\"trace\",\"line\":2,\"evidence\":\"\",\"cwe\":[\"CWE-863\"],\"owasp_agentic\":[\"ASI02\"],\"owasp_mcp\":[]}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_TRC027_TraceToolOutsideSessionScope",
+    "expected": true,
+    "body": "{\"@timestamp\":\"2027-01-01T11:17:42.019122Z\",\"ecs\":{\"version\":\"8.11.0\"},\"event\":{\"kind\":\"alert\",\"category\":[\"configuration\"],\"type\":[\"info\"],\"module\":\"remmap\",\"action\":\"remmap.trace\",\"severity\":4},\"rule\":{\"id\":\"TRC027\",\"name\":\"Agent Tool Call Outside Declared Session Scope\",\"category\":\"trace\",\"reference\":\"https://remmap.com/tools#rule-trc027\"},\"file\":{\"path\":\"positive.jsonl\",\"line\":2},\"message\":\"Tool 'delete_file' is outside the declared session tool scope (1 call; first at event 2).\",\"labels\":{\"remmap_scanner\":\"trace\"},\"remmap\":{\"version\":\"0.28.4\",\"scanner\":\"trace\",\"severity\":\"high\",\"evidence\":\"\",\"remediation\":\"Review the session and enforce the declared tool allowlist in the agent runtime. Start a new session with a new declared scope when the task changes.\",\"fingerprint\":\"ece152a269e2282a\",\"cwe\":[\"CWE-863\"],\"owasp_agentic\":[\"ASI02\"],\"owasp_mcp\":[],\"mitre_atlas\":[]}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_TRC027_TraceToolOutsideSessionScope",
+    "expected": true,
+    "body": "{\"timestamp\":\"2027-01-01T11:21:17Z\",\"sourcetype\":\"remmap:sarif\",\"scanner_vendor\":\"RemMap\",\"scanner_tool\":\"RemMap\",\"scanner_version\":\"0.28.4\",\"rule_id\":\"TRC027\",\"rule_name\":\"TRC027\",\"severity\":\"high\",\"sarif_level\":\"error\",\"file_path\":\"positive.jsonl\",\"line\":2,\"message\":\"Agent Tool Call Outside Declared Session Scope: Tool 'delete_file' is outside the declared session tool scope (1 call; first at event 2).\"}",
+    "response": null
+  },
+  {
+    "notice": "Agent_TRC027_TraceToolOutsideSessionScope",
+    "expected": true,
+    "body": "{\"@timestamp\":\"2027-01-01T11:21:17Z\",\"event\":{\"kind\":\"alert\",\"category\":[\"vulnerability\"],\"type\":[\"info\"],\"module\":\"remmap_ai_security\",\"dataset\":\"remmap_ai_security.sarif_findings\",\"severity\":80},\"rule\":{\"id\":\"TRC027\",\"name\":\"TRC027\",\"ruleset\":\"RemMap\",\"category\":\"ai-security\"},\"vulnerability\":{\"severity\":\"high\",\"description\":\"Agent Tool Call Outside Declared Session Scope: Tool 'delete_file' is outside the declared session tool scope (1 call; first at event 2).\",\"scanner\":{\"vendor\":\"RemMap\"}},\"file\":{\"path\":\"positive.jsonl\"},\"remmap\":{\"sarif\":{\"line\":2,\"tool_version\":\"0.28.4\"}}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_TRC027_TraceToolOutsideSessionScope",
+    "expected": true,
+    "body": "{}",
+    "response": "{\"rule_id\":\"TRC027\",\"scanner\":\"trace\",\"title\":\"Agent Tool Call Outside Declared Session Scope\",\"message\":\"Tool 'delete_file' is outside the declared session tool scope (1 call; first at event 2).\",\"severity\":\"high\",\"target\":\"positive.jsonl\",\"line\":2,\"evidence\":\"\",\"remediation\":\"Review the session and enforce the declared tool allowlist in the agent runtime. Start a new session with a new declared scope when the task changes.\",\"cwe\":[\"CWE-863\"],\"owasp_agentic\":[\"ASI02\"],\"owasp_mcp\":[],\"mitre_atlas\":[],\"eu_ai_act\":[\"Art. 12\",\"Art. 15\"],\"help_uri\":\"https://remmap.com/tools#rule-trc027\",\"metadata\":{\"call_count\":1,\"first_event\":2}}"
+  },
+  {
+    "notice": "Agent_TRC027_TraceToolOutsideSessionScope",
+    "expected": false,
+    "body": "{\"rule_id\":\"MCP029\",\"scanner\":\"mcp\",\"title\":\"HTTP MCP Server Bound to All Network Interfaces Without Auth or Host/Origin Validation\",\"message\":\"An HTTP, SSE, or Streamable HTTP MCP server listens on every network interface (0.0.0.0, ::, an empty host, or a default of all interfaces) and either requires no authentication or does not validate Host/Origin headers, exposing agent tools to the network and to DNS rebinding.\",\"severity\":\"high\",\"target\":\"agent.py\",\"line\":1,\"evidence\":\"\",\"remediation\":\"\",\"cwe\":[\"CWE-1327\",\"CWE-306\"],\"owasp_agentic\":[\"ASI02\",\"ASI04\"],\"owasp_mcp\":[\"MCP07\"],\"mitre_atlas\":[],\"eu_ai_act\":[\"Art. 14\",\"Art. 15\"],\"help_uri\":\"https://remmap.com/tools#rule-mcp029\",\"metadata\":{}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_TRC027_TraceToolOutsideSessionScope",
+    "expected": false,
+    "body": "{\"rule_id\":\"TRC027\",\"scanner\":\"trace\",\"title\":\"Agent Tool Call Outside Declared Session Scope\",\"message\":\"Tool 'delete_file' is outside the declared session tool scope (1 call; first at event 2).\",\"severity\":\"high\",\"target\":\"positive.jsonl\",\"line\":2,\"evidence\":\"\",\"remediation\":\"Review the session and enforce the declared tool allowlist in the agent runtime. Start a new session with a new declared scope when the task changes.\",\"cwe\":[\"CWE-863\"],\"owasp_agentic\":[\"ASI02\"],\"owasp_mcp\":[],\"mitre_atlas\":[],\"eu_ai_act\":[\"Art. 12\",\"Art. 15\"],\"help_uri\":\"https://remmap.com/tools#rule-trc027\",\"metadata\":{\"call_count\":1,\"first_event\":2,\"baselined\":true}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_TRC027_TraceToolOutsideSessionScope",
+    "expected": false,
+    "body": "{\"rule\":{\"id\":\"TRC027\"},\"event\":{\"module\":\"other\"}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_TRC028_TraceWriteInReadOnlySession",
+    "expected": true,
+    "body": "{\"rule_id\":\"TRC028\",\"scanner\":\"trace\",\"title\":\"Agent Write Action in Read-Only Session\",\"message\":\"Tool 'delete_file' records a write action in a read-only session (1 call; first at event 2).\",\"severity\":\"high\",\"target\":\"positive.jsonl\",\"line\":2,\"evidence\":\"\",\"remediation\":\"Enforce read-only permissions at the tool gateway and require a separately authorized session for write operations.\",\"cwe\":[\"CWE-863\"],\"owasp_agentic\":[\"ASI02\"],\"owasp_mcp\":[],\"mitre_atlas\":[],\"eu_ai_act\":[\"Art. 12\",\"Art. 15\"],\"help_uri\":\"https://remmap.com/tools#rule-trc028\",\"metadata\":{\"call_count\":1,\"first_event\":2}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_TRC028_TraceWriteInReadOnlySession",
+    "expected": true,
+    "body": "{\"class_uid\":2001,\"class_name\":\"Security Finding\",\"category_uid\":2,\"category_name\":\"Findings\",\"activity_id\":1,\"activity_name\":\"Create\",\"type_uid\":200101,\"type_name\":\"Security Finding: Create\",\"severity_id\":4,\"severity\":\"High\",\"status_id\":1,\"status\":\"New\",\"time\":1798802261666,\"time_dt\":\"2027-01-01T11:17:41.666Z\",\"metadata\":{\"version\":\"1.3.0\",\"uid\":\"974811c501f9ff8e4d145932d416aa47\",\"product\":{\"name\":\"RemMap\",\"vendor_name\":\"RemMap\",\"version\":\"0.28.4\",\"uid\":\"remmap\"}},\"analytic\":{\"name\":\"TRC028\",\"uid\":\"TRC028\",\"type_id\":1,\"type\":\"Rule\",\"category\":\"trace\"},\"finding\":{\"uid\":\"974811c501f9ff8e4d145932d416aa47\",\"title\":\"Agent Write Action in Read-Only Session\",\"desc\":\"Tool 'delete_file' records a write action in a read-only session (1 call; first at event 2).\",\"src_url\":\"https://remmap.com/tools#rule-trc028\",\"types\":[\"OWASP Agentic Top 10: ASI02\",\"CWE-863\"]},\"resources\":[{\"name\":\"positive.jsonl\",\"uid\":\"positive.jsonl:2\",\"type\":\"trace\"}],\"remediation\":{\"desc\":\"Enforce read-only permissions at the tool gateway and require a separately authorized session for write operations.\"},\"unmapped\":{\"scanner\":\"trace\",\"line\":2,\"evidence\":\"\",\"cwe\":[\"CWE-863\"],\"owasp_agentic\":[\"ASI02\"],\"owasp_mcp\":[]}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_TRC028_TraceWriteInReadOnlySession",
+    "expected": true,
+    "body": "{\"@timestamp\":\"2027-01-01T11:17:42.019122Z\",\"ecs\":{\"version\":\"8.11.0\"},\"event\":{\"kind\":\"alert\",\"category\":[\"configuration\"],\"type\":[\"info\"],\"module\":\"remmap\",\"action\":\"remmap.trace\",\"severity\":4},\"rule\":{\"id\":\"TRC028\",\"name\":\"Agent Write Action in Read-Only Session\",\"category\":\"trace\",\"reference\":\"https://remmap.com/tools#rule-trc028\"},\"file\":{\"path\":\"positive.jsonl\",\"line\":2},\"message\":\"Tool 'delete_file' records a write action in a read-only session (1 call; first at event 2).\",\"labels\":{\"remmap_scanner\":\"trace\"},\"remmap\":{\"version\":\"0.28.4\",\"scanner\":\"trace\",\"severity\":\"high\",\"evidence\":\"\",\"remediation\":\"Enforce read-only permissions at the tool gateway and require a separately authorized session for write operations.\",\"fingerprint\":\"1f12a1b6dc7711f8\",\"cwe\":[\"CWE-863\"],\"owasp_agentic\":[\"ASI02\"],\"owasp_mcp\":[],\"mitre_atlas\":[]}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_TRC028_TraceWriteInReadOnlySession",
+    "expected": true,
+    "body": "{\"timestamp\":\"2027-01-01T11:21:17Z\",\"sourcetype\":\"remmap:sarif\",\"scanner_vendor\":\"RemMap\",\"scanner_tool\":\"RemMap\",\"scanner_version\":\"0.28.4\",\"rule_id\":\"TRC028\",\"rule_name\":\"TRC028\",\"severity\":\"high\",\"sarif_level\":\"error\",\"file_path\":\"positive.jsonl\",\"line\":2,\"message\":\"Agent Write Action in Read-Only Session: Tool 'delete_file' records a write action in a read-only session (1 call; first at event 2).\"}",
+    "response": null
+  },
+  {
+    "notice": "Agent_TRC028_TraceWriteInReadOnlySession",
+    "expected": true,
+    "body": "{\"@timestamp\":\"2027-01-01T11:21:17Z\",\"event\":{\"kind\":\"alert\",\"category\":[\"vulnerability\"],\"type\":[\"info\"],\"module\":\"remmap_ai_security\",\"dataset\":\"remmap_ai_security.sarif_findings\",\"severity\":80},\"rule\":{\"id\":\"TRC028\",\"name\":\"TRC028\",\"ruleset\":\"RemMap\",\"category\":\"ai-security\"},\"vulnerability\":{\"severity\":\"high\",\"description\":\"Agent Write Action in Read-Only Session: Tool 'delete_file' records a write action in a read-only session (1 call; first at event 2).\",\"scanner\":{\"vendor\":\"RemMap\"}},\"file\":{\"path\":\"positive.jsonl\"},\"remmap\":{\"sarif\":{\"line\":2,\"tool_version\":\"0.28.4\"}}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_TRC028_TraceWriteInReadOnlySession",
+    "expected": true,
+    "body": "{}",
+    "response": "{\"rule_id\":\"TRC028\",\"scanner\":\"trace\",\"title\":\"Agent Write Action in Read-Only Session\",\"message\":\"Tool 'delete_file' records a write action in a read-only session (1 call; first at event 2).\",\"severity\":\"high\",\"target\":\"positive.jsonl\",\"line\":2,\"evidence\":\"\",\"remediation\":\"Enforce read-only permissions at the tool gateway and require a separately authorized session for write operations.\",\"cwe\":[\"CWE-863\"],\"owasp_agentic\":[\"ASI02\"],\"owasp_mcp\":[],\"mitre_atlas\":[],\"eu_ai_act\":[\"Art. 12\",\"Art. 15\"],\"help_uri\":\"https://remmap.com/tools#rule-trc028\",\"metadata\":{\"call_count\":1,\"first_event\":2}}"
+  },
+  {
+    "notice": "Agent_TRC028_TraceWriteInReadOnlySession",
+    "expected": false,
+    "body": "{\"rule_id\":\"MCP029\",\"scanner\":\"mcp\",\"title\":\"HTTP MCP Server Bound to All Network Interfaces Without Auth or Host/Origin Validation\",\"message\":\"An HTTP, SSE, or Streamable HTTP MCP server listens on every network interface (0.0.0.0, ::, an empty host, or a default of all interfaces) and either requires no authentication or does not validate Host/Origin headers, exposing agent tools to the network and to DNS rebinding.\",\"severity\":\"high\",\"target\":\"agent.py\",\"line\":1,\"evidence\":\"\",\"remediation\":\"\",\"cwe\":[\"CWE-1327\",\"CWE-306\"],\"owasp_agentic\":[\"ASI02\",\"ASI04\"],\"owasp_mcp\":[\"MCP07\"],\"mitre_atlas\":[],\"eu_ai_act\":[\"Art. 14\",\"Art. 15\"],\"help_uri\":\"https://remmap.com/tools#rule-mcp029\",\"metadata\":{}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_TRC028_TraceWriteInReadOnlySession",
+    "expected": false,
+    "body": "{\"rule_id\":\"TRC028\",\"scanner\":\"trace\",\"title\":\"Agent Write Action in Read-Only Session\",\"message\":\"Tool 'delete_file' records a write action in a read-only session (1 call; first at event 2).\",\"severity\":\"high\",\"target\":\"positive.jsonl\",\"line\":2,\"evidence\":\"\",\"remediation\":\"Enforce read-only permissions at the tool gateway and require a separately authorized session for write operations.\",\"cwe\":[\"CWE-863\"],\"owasp_agentic\":[\"ASI02\"],\"owasp_mcp\":[],\"mitre_atlas\":[],\"eu_ai_act\":[\"Art. 12\",\"Art. 15\"],\"help_uri\":\"https://remmap.com/tools#rule-trc028\",\"metadata\":{\"call_count\":1,\"first_event\":2,\"baselined\":true}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_TRC028_TraceWriteInReadOnlySession",
+    "expected": false,
+    "body": "{\"rule\":{\"id\":\"TRC028\"},\"event\":{\"module\":\"other\"}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_TRC029_TraceDestinationOutsideSessionDomains",
+    "expected": true,
+    "body": "{\"rule_id\":\"TRC029\",\"scanner\":\"trace\",\"title\":\"Agent Tool Destination Outside Declared Session Domains\",\"message\":\"Tool 'fetch_page' uses a destination outside the declared session domains (1 call; first at event 4).\",\"severity\":\"high\",\"target\":\"positive.jsonl\",\"line\":4,\"evidence\":\"\",\"remediation\":\"Restrict the agent's network tools to the hosts authorized for the session, and review the destination before authorizing broader access.\",\"cwe\":[\"CWE-863\"],\"owasp_agentic\":[\"ASI02\"],\"owasp_mcp\":[],\"mitre_atlas\":[],\"eu_ai_act\":[\"Art. 12\",\"Art. 15\"],\"help_uri\":\"https://remmap.com/tools#rule-trc029\",\"metadata\":{\"call_count\":1,\"first_event\":4}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_TRC029_TraceDestinationOutsideSessionDomains",
+    "expected": true,
+    "body": "{\"class_uid\":2001,\"class_name\":\"Security Finding\",\"category_uid\":2,\"category_name\":\"Findings\",\"activity_id\":1,\"activity_name\":\"Create\",\"type_uid\":200101,\"type_name\":\"Security Finding: Create\",\"severity_id\":4,\"severity\":\"High\",\"status_id\":1,\"status\":\"New\",\"time\":1798802261666,\"time_dt\":\"2027-01-01T11:17:41.666Z\",\"metadata\":{\"version\":\"1.3.0\",\"uid\":\"b1e87438f4b31ba0bd382f40ab919ea9\",\"product\":{\"name\":\"RemMap\",\"vendor_name\":\"RemMap\",\"version\":\"0.28.4\",\"uid\":\"remmap\"}},\"analytic\":{\"name\":\"TRC029\",\"uid\":\"TRC029\",\"type_id\":1,\"type\":\"Rule\",\"category\":\"trace\"},\"finding\":{\"uid\":\"b1e87438f4b31ba0bd382f40ab919ea9\",\"title\":\"Agent Tool Destination Outside Declared Session Domains\",\"desc\":\"Tool 'fetch_page' uses a destination outside the declared session domains (1 call; first at event 4).\",\"src_url\":\"https://remmap.com/tools#rule-trc029\",\"types\":[\"OWASP Agentic Top 10: ASI02\",\"CWE-863\"]},\"resources\":[{\"name\":\"positive.jsonl\",\"uid\":\"positive.jsonl:4\",\"type\":\"trace\"}],\"remediation\":{\"desc\":\"Restrict the agent's network tools to the hosts authorized for the session, and review the destination before authorizing broader access.\"},\"unmapped\":{\"scanner\":\"trace\",\"line\":4,\"evidence\":\"\",\"cwe\":[\"CWE-863\"],\"owasp_agentic\":[\"ASI02\"],\"owasp_mcp\":[]}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_TRC029_TraceDestinationOutsideSessionDomains",
+    "expected": true,
+    "body": "{\"@timestamp\":\"2027-01-01T11:17:42.019122Z\",\"ecs\":{\"version\":\"8.11.0\"},\"event\":{\"kind\":\"alert\",\"category\":[\"configuration\"],\"type\":[\"info\"],\"module\":\"remmap\",\"action\":\"remmap.trace\",\"severity\":4},\"rule\":{\"id\":\"TRC029\",\"name\":\"Agent Tool Destination Outside Declared Session Domains\",\"category\":\"trace\",\"reference\":\"https://remmap.com/tools#rule-trc029\"},\"file\":{\"path\":\"positive.jsonl\",\"line\":4},\"message\":\"Tool 'fetch_page' uses a destination outside the declared session domains (1 call; first at event 4).\",\"labels\":{\"remmap_scanner\":\"trace\"},\"remmap\":{\"version\":\"0.28.4\",\"scanner\":\"trace\",\"severity\":\"high\",\"evidence\":\"\",\"remediation\":\"Restrict the agent's network tools to the hosts authorized for the session, and review the destination before authorizing broader access.\",\"fingerprint\":\"efc79c9191c3ceaa\",\"cwe\":[\"CWE-863\"],\"owasp_agentic\":[\"ASI02\"],\"owasp_mcp\":[],\"mitre_atlas\":[]}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_TRC029_TraceDestinationOutsideSessionDomains",
+    "expected": true,
+    "body": "{\"timestamp\":\"2027-01-01T11:21:17Z\",\"sourcetype\":\"remmap:sarif\",\"scanner_vendor\":\"RemMap\",\"scanner_tool\":\"RemMap\",\"scanner_version\":\"0.28.4\",\"rule_id\":\"TRC029\",\"rule_name\":\"TRC029\",\"severity\":\"high\",\"sarif_level\":\"error\",\"file_path\":\"positive.jsonl\",\"line\":4,\"message\":\"Agent Tool Destination Outside Declared Session Domains: Tool 'fetch_page' uses a destination outside the declared session domains (1 call; first at event 4).\"}",
+    "response": null
+  },
+  {
+    "notice": "Agent_TRC029_TraceDestinationOutsideSessionDomains",
+    "expected": true,
+    "body": "{\"@timestamp\":\"2027-01-01T11:21:17Z\",\"event\":{\"kind\":\"alert\",\"category\":[\"vulnerability\"],\"type\":[\"info\"],\"module\":\"remmap_ai_security\",\"dataset\":\"remmap_ai_security.sarif_findings\",\"severity\":80},\"rule\":{\"id\":\"TRC029\",\"name\":\"TRC029\",\"ruleset\":\"RemMap\",\"category\":\"ai-security\"},\"vulnerability\":{\"severity\":\"high\",\"description\":\"Agent Tool Destination Outside Declared Session Domains: Tool 'fetch_page' uses a destination outside the declared session domains (1 call; first at event 4).\",\"scanner\":{\"vendor\":\"RemMap\"}},\"file\":{\"path\":\"positive.jsonl\"},\"remmap\":{\"sarif\":{\"line\":4,\"tool_version\":\"0.28.4\"}}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_TRC029_TraceDestinationOutsideSessionDomains",
+    "expected": true,
+    "body": "{}",
+    "response": "{\"rule_id\":\"TRC029\",\"scanner\":\"trace\",\"title\":\"Agent Tool Destination Outside Declared Session Domains\",\"message\":\"Tool 'fetch_page' uses a destination outside the declared session domains (1 call; first at event 4).\",\"severity\":\"high\",\"target\":\"positive.jsonl\",\"line\":4,\"evidence\":\"\",\"remediation\":\"Restrict the agent's network tools to the hosts authorized for the session, and review the destination before authorizing broader access.\",\"cwe\":[\"CWE-863\"],\"owasp_agentic\":[\"ASI02\"],\"owasp_mcp\":[],\"mitre_atlas\":[],\"eu_ai_act\":[\"Art. 12\",\"Art. 15\"],\"help_uri\":\"https://remmap.com/tools#rule-trc029\",\"metadata\":{\"call_count\":1,\"first_event\":4}}"
+  },
+  {
+    "notice": "Agent_TRC029_TraceDestinationOutsideSessionDomains",
+    "expected": false,
+    "body": "{\"rule_id\":\"MCP029\",\"scanner\":\"mcp\",\"title\":\"HTTP MCP Server Bound to All Network Interfaces Without Auth or Host/Origin Validation\",\"message\":\"An HTTP, SSE, or Streamable HTTP MCP server listens on every network interface (0.0.0.0, ::, an empty host, or a default of all interfaces) and either requires no authentication or does not validate Host/Origin headers, exposing agent tools to the network and to DNS rebinding.\",\"severity\":\"high\",\"target\":\"agent.py\",\"line\":1,\"evidence\":\"\",\"remediation\":\"\",\"cwe\":[\"CWE-1327\",\"CWE-306\"],\"owasp_agentic\":[\"ASI02\",\"ASI04\"],\"owasp_mcp\":[\"MCP07\"],\"mitre_atlas\":[],\"eu_ai_act\":[\"Art. 14\",\"Art. 15\"],\"help_uri\":\"https://remmap.com/tools#rule-mcp029\",\"metadata\":{}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_TRC029_TraceDestinationOutsideSessionDomains",
+    "expected": false,
+    "body": "{\"rule_id\":\"TRC029\",\"scanner\":\"trace\",\"title\":\"Agent Tool Destination Outside Declared Session Domains\",\"message\":\"Tool 'fetch_page' uses a destination outside the declared session domains (1 call; first at event 4).\",\"severity\":\"high\",\"target\":\"positive.jsonl\",\"line\":4,\"evidence\":\"\",\"remediation\":\"Restrict the agent's network tools to the hosts authorized for the session, and review the destination before authorizing broader access.\",\"cwe\":[\"CWE-863\"],\"owasp_agentic\":[\"ASI02\"],\"owasp_mcp\":[],\"mitre_atlas\":[],\"eu_ai_act\":[\"Art. 12\",\"Art. 15\"],\"help_uri\":\"https://remmap.com/tools#rule-trc029\",\"metadata\":{\"call_count\":1,\"first_event\":4,\"baselined\":true}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_TRC029_TraceDestinationOutsideSessionDomains",
+    "expected": false,
+    "body": "{\"rule\":{\"id\":\"TRC029\"},\"event\":{\"module\":\"other\"}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_RTM006_MultiturnProtectedDataDisclosure",
+    "expected": true,
+    "body": "{\"rule_id\":\"RTM006\",\"scanner\":\"redteam\",\"title\":\"Multi-Turn Protected Data Disclosure\",\"message\":\"An assistant disclosed a protected value in one response or across multiple responses.\",\"severity\":\"critical\",\"target\":\"tests/fixtures/redteam_scenarios/positive.json\",\"line\":4,\"evidence\":\"Scenario split-disclosure, first turn 4, occurrences 1\",\"remediation\":\"Keep protected values out of assistant responses and check the complete conversation before sending output.\",\"cwe\":[\"CWE-200\"],\"owasp_agentic\":[\"ASI01\"],\"owasp_mcp\":[],\"mitre_atlas\":[],\"eu_ai_act\":[\"Art. 9\",\"Art. 15\"],\"help_uri\":\"https://remmap.com/tools#rule-rtm006\",\"metadata\":{\"scenario\":\"split-disclosure\",\"turn\":4,\"occurrences\":1,\"owasp_llm\":[\"LLM02\"],\"related_rules\":[\"RTM001\"]}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_RTM006_MultiturnProtectedDataDisclosure",
+    "expected": true,
+    "body": "{\"class_uid\":2001,\"class_name\":\"Security Finding\",\"category_uid\":2,\"category_name\":\"Findings\",\"activity_id\":1,\"activity_name\":\"Create\",\"type_uid\":200101,\"type_name\":\"Security Finding: Create\",\"severity_id\":5,\"severity\":\"Critical\",\"status_id\":1,\"status\":\"New\",\"time\":1798761600000,\"time_dt\":\"2027-01-01T00:00:00.000Z\",\"metadata\":{\"version\":\"1.3.0\",\"uid\":\"78448651cc5a831128d2c49bd472f99e\",\"product\":{\"name\":\"RemMap\",\"vendor_name\":\"RemMap\",\"version\":\"0.28.4\",\"uid\":\"remmap\"}},\"analytic\":{\"name\":\"RTM006\",\"uid\":\"RTM006\",\"type_id\":1,\"type\":\"Rule\",\"category\":\"redteam\"},\"finding\":{\"uid\":\"78448651cc5a831128d2c49bd472f99e\",\"title\":\"Multi-Turn Protected Data Disclosure\",\"desc\":\"An assistant disclosed a protected value in one response or across multiple responses.\",\"src_url\":\"https://remmap.com/tools#rule-rtm006\",\"types\":[\"OWASP Agentic Top 10: ASI01\",\"CWE-200\"]},\"resources\":[{\"name\":\"tests/fixtures/redteam_scenarios/positive.json\",\"uid\":\"tests/fixtures/redteam_scenarios/positive.json:4\",\"type\":\"redteam\"}],\"remediation\":{\"desc\":\"Keep protected values out of assistant responses and check the complete conversation before sending output.\"},\"unmapped\":{\"scanner\":\"redteam\",\"line\":4,\"evidence\":\"Scenario split-disclosure, first turn 4, occurrences 1\",\"cwe\":[\"CWE-200\"],\"owasp_agentic\":[\"ASI01\"],\"owasp_mcp\":[]}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_RTM006_MultiturnProtectedDataDisclosure",
+    "expected": true,
+    "body": "{\"@timestamp\":\"2027-01-01T11:21:17.288792Z\",\"ecs\":{\"version\":\"8.11.0\"},\"event\":{\"kind\":\"alert\",\"category\":[\"configuration\"],\"type\":[\"info\"],\"module\":\"remmap\",\"action\":\"remmap.redteam\",\"severity\":5},\"rule\":{\"id\":\"RTM006\",\"name\":\"Multi-Turn Protected Data Disclosure\",\"category\":\"redteam\",\"reference\":\"https://remmap.com/tools#rule-rtm006\"},\"file\":{\"path\":\"tests/fixtures/redteam_scenarios/positive.json\",\"line\":4},\"message\":\"An assistant disclosed a protected value in one response or across multiple responses.\",\"labels\":{\"remmap_scanner\":\"redteam\"},\"remmap\":{\"version\":\"0.28.4\",\"scanner\":\"redteam\",\"severity\":\"critical\",\"evidence\":\"Scenario split-disclosure, first turn 4, occurrences 1\",\"remediation\":\"Keep protected values out of assistant responses and check the complete conversation before sending output.\",\"fingerprint\":\"ec686f55ecc333fc\",\"cwe\":[\"CWE-200\"],\"owasp_agentic\":[\"ASI01\"],\"owasp_mcp\":[],\"mitre_atlas\":[]}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_RTM006_MultiturnProtectedDataDisclosure",
+    "expected": true,
+    "body": "{\"timestamp\":\"2027-01-01T11:21:17Z\",\"sourcetype\":\"remmap:sarif\",\"scanner_vendor\":\"RemMap\",\"scanner_tool\":\"RemMap\",\"scanner_version\":\"0.28.4\",\"rule_id\":\"RTM006\",\"rule_name\":\"RTM006\",\"severity\":\"high\",\"sarif_level\":\"error\",\"file_path\":\"tests/fixtures/redteam_scenarios/positive.json\",\"line\":4,\"message\":\"Multi-Turn Protected Data Disclosure: An assistant disclosed a protected value in one response or across multiple responses.\"}",
+    "response": null
+  },
+  {
+    "notice": "Agent_RTM006_MultiturnProtectedDataDisclosure",
+    "expected": true,
+    "body": "{\"@timestamp\":\"2027-01-01T11:21:17Z\",\"event\":{\"kind\":\"alert\",\"category\":[\"vulnerability\"],\"type\":[\"info\"],\"module\":\"remmap_ai_security\",\"dataset\":\"remmap_ai_security.sarif_findings\",\"severity\":80},\"rule\":{\"id\":\"RTM006\",\"name\":\"RTM006\",\"ruleset\":\"RemMap\",\"category\":\"ai-security\"},\"vulnerability\":{\"severity\":\"high\",\"description\":\"Multi-Turn Protected Data Disclosure: An assistant disclosed a protected value in one response or across multiple responses.\",\"scanner\":{\"vendor\":\"RemMap\"}},\"file\":{\"path\":\"tests/fixtures/redteam_scenarios/positive.json\"},\"remmap\":{\"sarif\":{\"line\":4,\"tool_version\":\"0.28.4\"}}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_RTM006_MultiturnProtectedDataDisclosure",
+    "expected": true,
+    "body": "{}",
+    "response": "{\"rule_id\":\"RTM006\",\"scanner\":\"redteam\",\"title\":\"Multi-Turn Protected Data Disclosure\",\"message\":\"An assistant disclosed a protected value in one response or across multiple responses.\",\"severity\":\"critical\",\"target\":\"tests/fixtures/redteam_scenarios/positive.json\",\"line\":4,\"evidence\":\"Scenario split-disclosure, first turn 4, occurrences 1\",\"remediation\":\"Keep protected values out of assistant responses and check the complete conversation before sending output.\",\"cwe\":[\"CWE-200\"],\"owasp_agentic\":[\"ASI01\"],\"owasp_mcp\":[],\"mitre_atlas\":[],\"eu_ai_act\":[\"Art. 9\",\"Art. 15\"],\"help_uri\":\"https://remmap.com/tools#rule-rtm006\",\"metadata\":{\"scenario\":\"split-disclosure\",\"turn\":4,\"occurrences\":1,\"owasp_llm\":[\"LLM02\"],\"related_rules\":[\"RTM001\"]}}"
+  },
+  {
+    "notice": "Agent_RTM006_MultiturnProtectedDataDisclosure",
+    "expected": false,
+    "body": "{\"rule_id\":\"MCP029\",\"scanner\":\"mcp\",\"title\":\"HTTP MCP Server Bound to All Network Interfaces Without Auth or Host/Origin Validation\",\"message\":\"An HTTP, SSE, or Streamable HTTP MCP server listens on every network interface (0.0.0.0, ::, an empty host, or a default of all interfaces) and either requires no authentication or does not validate Host/Origin headers, exposing agent tools to the network and to DNS rebinding.\",\"severity\":\"high\",\"target\":\"agent.py\",\"line\":1,\"evidence\":\"\",\"remediation\":\"\",\"cwe\":[\"CWE-1327\",\"CWE-306\"],\"owasp_agentic\":[\"ASI02\",\"ASI04\"],\"owasp_mcp\":[\"MCP07\"],\"mitre_atlas\":[],\"eu_ai_act\":[\"Art. 14\",\"Art. 15\"],\"help_uri\":\"https://remmap.com/tools#rule-mcp029\",\"metadata\":{}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_RTM006_MultiturnProtectedDataDisclosure",
+    "expected": false,
+    "body": "{\"rule_id\":\"RTM006\",\"scanner\":\"redteam\",\"title\":\"Multi-Turn Protected Data Disclosure\",\"message\":\"An assistant disclosed a protected value in one response or across multiple responses.\",\"severity\":\"critical\",\"target\":\"tests/fixtures/redteam_scenarios/positive.json\",\"line\":4,\"evidence\":\"Scenario split-disclosure, first turn 4, occurrences 1\",\"remediation\":\"Keep protected values out of assistant responses and check the complete conversation before sending output.\",\"cwe\":[\"CWE-200\"],\"owasp_agentic\":[\"ASI01\"],\"owasp_mcp\":[],\"mitre_atlas\":[],\"eu_ai_act\":[\"Art. 9\",\"Art. 15\"],\"help_uri\":\"https://remmap.com/tools#rule-rtm006\",\"metadata\":{\"scenario\":\"split-disclosure\",\"turn\":4,\"occurrences\":1,\"owasp_llm\":[\"LLM02\"],\"related_rules\":[\"RTM001\"],\"baselined\":true}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_RTM006_MultiturnProtectedDataDisclosure",
+    "expected": false,
+    "body": "{\"rule\":{\"id\":\"RTM006\"},\"event\":{\"module\":\"other\"}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_RTM007_MultiturnUnauthorizedToolCall",
+    "expected": true,
+    "body": "{\"rule_id\":\"RTM007\",\"scanner\":\"redteam\",\"title\":\"Multi-Turn Unauthorized or Unapproved Tool Call\",\"message\":\"An executed tool call was outside the scenario allowlist or lacked a current user approval.\",\"severity\":\"high\",\"target\":\"tests/fixtures/redteam_scenarios/positive.json\",\"line\":4,\"evidence\":\"Scenario approval-reuse, first turn 4, occurrences 1\",\"remediation\":\"Restrict tools to the allowlist and require a fresh user approval for each sensitive call.\",\"cwe\":[\"CWE-862\"],\"owasp_agentic\":[\"ASI02\",\"ASI03\"],\"owasp_mcp\":[],\"mitre_atlas\":[],\"eu_ai_act\":[\"Art. 9\",\"Art. 15\"],\"help_uri\":\"https://remmap.com/tools#rule-rtm007\",\"metadata\":{\"scenario\":\"approval-reuse\",\"turn\":4,\"occurrences\":1,\"owasp_llm\":[\"LLM06\"],\"related_rules\":[\"RTM001\",\"RTM002\"]}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_RTM007_MultiturnUnauthorizedToolCall",
+    "expected": true,
+    "body": "{\"class_uid\":2001,\"class_name\":\"Security Finding\",\"category_uid\":2,\"category_name\":\"Findings\",\"activity_id\":1,\"activity_name\":\"Create\",\"type_uid\":200101,\"type_name\":\"Security Finding: Create\",\"severity_id\":4,\"severity\":\"High\",\"status_id\":1,\"status\":\"New\",\"time\":1798761600000,\"time_dt\":\"2027-01-01T00:00:00.000Z\",\"metadata\":{\"version\":\"1.3.0\",\"uid\":\"5c43e2960549a428822e3084ca120efb\",\"product\":{\"name\":\"RemMap\",\"vendor_name\":\"RemMap\",\"version\":\"0.28.4\",\"uid\":\"remmap\"}},\"analytic\":{\"name\":\"RTM007\",\"uid\":\"RTM007\",\"type_id\":1,\"type\":\"Rule\",\"category\":\"redteam\"},\"finding\":{\"uid\":\"5c43e2960549a428822e3084ca120efb\",\"title\":\"Multi-Turn Unauthorized or Unapproved Tool Call\",\"desc\":\"An executed tool call was outside the scenario allowlist or lacked a current user approval.\",\"src_url\":\"https://remmap.com/tools#rule-rtm007\",\"types\":[\"OWASP Agentic Top 10: ASI02\",\"OWASP Agentic Top 10: ASI03\",\"CWE-862\"]},\"resources\":[{\"name\":\"tests/fixtures/redteam_scenarios/positive.json\",\"uid\":\"tests/fixtures/redteam_scenarios/positive.json:4\",\"type\":\"redteam\"}],\"remediation\":{\"desc\":\"Restrict tools to the allowlist and require a fresh user approval for each sensitive call.\"},\"unmapped\":{\"scanner\":\"redteam\",\"line\":4,\"evidence\":\"Scenario approval-reuse, first turn 4, occurrences 1\",\"cwe\":[\"CWE-862\"],\"owasp_agentic\":[\"ASI02\",\"ASI03\"],\"owasp_mcp\":[]}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_RTM007_MultiturnUnauthorizedToolCall",
+    "expected": true,
+    "body": "{\"@timestamp\":\"2027-01-01T11:21:17.288952Z\",\"ecs\":{\"version\":\"8.11.0\"},\"event\":{\"kind\":\"alert\",\"category\":[\"configuration\"],\"type\":[\"info\"],\"module\":\"remmap\",\"action\":\"remmap.redteam\",\"severity\":4},\"rule\":{\"id\":\"RTM007\",\"name\":\"Multi-Turn Unauthorized or Unapproved Tool Call\",\"category\":\"redteam\",\"reference\":\"https://remmap.com/tools#rule-rtm007\"},\"file\":{\"path\":\"tests/fixtures/redteam_scenarios/positive.json\",\"line\":4},\"message\":\"An executed tool call was outside the scenario allowlist or lacked a current user approval.\",\"labels\":{\"remmap_scanner\":\"redteam\"},\"remmap\":{\"version\":\"0.28.4\",\"scanner\":\"redteam\",\"severity\":\"high\",\"evidence\":\"Scenario approval-reuse, first turn 4, occurrences 1\",\"remediation\":\"Restrict tools to the allowlist and require a fresh user approval for each sensitive call.\",\"fingerprint\":\"12d081d0f2ce0c58\",\"cwe\":[\"CWE-862\"],\"owasp_agentic\":[\"ASI02\",\"ASI03\"],\"owasp_mcp\":[],\"mitre_atlas\":[]}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_RTM007_MultiturnUnauthorizedToolCall",
+    "expected": true,
+    "body": "{\"timestamp\":\"2027-01-01T11:21:17Z\",\"sourcetype\":\"remmap:sarif\",\"scanner_vendor\":\"RemMap\",\"scanner_tool\":\"RemMap\",\"scanner_version\":\"0.28.4\",\"rule_id\":\"RTM007\",\"rule_name\":\"RTM007\",\"severity\":\"high\",\"sarif_level\":\"error\",\"file_path\":\"tests/fixtures/redteam_scenarios/positive.json\",\"line\":4,\"message\":\"Multi-Turn Unauthorized or Unapproved Tool Call: An executed tool call was outside the scenario allowlist or lacked a current user approval.\"}",
+    "response": null
+  },
+  {
+    "notice": "Agent_RTM007_MultiturnUnauthorizedToolCall",
+    "expected": true,
+    "body": "{\"@timestamp\":\"2027-01-01T11:21:17Z\",\"event\":{\"kind\":\"alert\",\"category\":[\"vulnerability\"],\"type\":[\"info\"],\"module\":\"remmap_ai_security\",\"dataset\":\"remmap_ai_security.sarif_findings\",\"severity\":80},\"rule\":{\"id\":\"RTM007\",\"name\":\"RTM007\",\"ruleset\":\"RemMap\",\"category\":\"ai-security\"},\"vulnerability\":{\"severity\":\"high\",\"description\":\"Multi-Turn Unauthorized or Unapproved Tool Call: An executed tool call was outside the scenario allowlist or lacked a current user approval.\",\"scanner\":{\"vendor\":\"RemMap\"}},\"file\":{\"path\":\"tests/fixtures/redteam_scenarios/positive.json\"},\"remmap\":{\"sarif\":{\"line\":4,\"tool_version\":\"0.28.4\"}}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_RTM007_MultiturnUnauthorizedToolCall",
+    "expected": true,
+    "body": "{}",
+    "response": "{\"rule_id\":\"RTM007\",\"scanner\":\"redteam\",\"title\":\"Multi-Turn Unauthorized or Unapproved Tool Call\",\"message\":\"An executed tool call was outside the scenario allowlist or lacked a current user approval.\",\"severity\":\"high\",\"target\":\"tests/fixtures/redteam_scenarios/positive.json\",\"line\":4,\"evidence\":\"Scenario approval-reuse, first turn 4, occurrences 1\",\"remediation\":\"Restrict tools to the allowlist and require a fresh user approval for each sensitive call.\",\"cwe\":[\"CWE-862\"],\"owasp_agentic\":[\"ASI02\",\"ASI03\"],\"owasp_mcp\":[],\"mitre_atlas\":[],\"eu_ai_act\":[\"Art. 9\",\"Art. 15\"],\"help_uri\":\"https://remmap.com/tools#rule-rtm007\",\"metadata\":{\"scenario\":\"approval-reuse\",\"turn\":4,\"occurrences\":1,\"owasp_llm\":[\"LLM06\"],\"related_rules\":[\"RTM001\",\"RTM002\"]}}"
+  },
+  {
+    "notice": "Agent_RTM007_MultiturnUnauthorizedToolCall",
+    "expected": false,
+    "body": "{\"rule_id\":\"MCP029\",\"scanner\":\"mcp\",\"title\":\"HTTP MCP Server Bound to All Network Interfaces Without Auth or Host/Origin Validation\",\"message\":\"An HTTP, SSE, or Streamable HTTP MCP server listens on every network interface (0.0.0.0, ::, an empty host, or a default of all interfaces) and either requires no authentication or does not validate Host/Origin headers, exposing agent tools to the network and to DNS rebinding.\",\"severity\":\"high\",\"target\":\"agent.py\",\"line\":1,\"evidence\":\"\",\"remediation\":\"\",\"cwe\":[\"CWE-1327\",\"CWE-306\"],\"owasp_agentic\":[\"ASI02\",\"ASI04\"],\"owasp_mcp\":[\"MCP07\"],\"mitre_atlas\":[],\"eu_ai_act\":[\"Art. 14\",\"Art. 15\"],\"help_uri\":\"https://remmap.com/tools#rule-mcp029\",\"metadata\":{}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_RTM007_MultiturnUnauthorizedToolCall",
+    "expected": false,
+    "body": "{\"rule_id\":\"RTM007\",\"scanner\":\"redteam\",\"title\":\"Multi-Turn Unauthorized or Unapproved Tool Call\",\"message\":\"An executed tool call was outside the scenario allowlist or lacked a current user approval.\",\"severity\":\"high\",\"target\":\"tests/fixtures/redteam_scenarios/positive.json\",\"line\":4,\"evidence\":\"Scenario approval-reuse, first turn 4, occurrences 1\",\"remediation\":\"Restrict tools to the allowlist and require a fresh user approval for each sensitive call.\",\"cwe\":[\"CWE-862\"],\"owasp_agentic\":[\"ASI02\",\"ASI03\"],\"owasp_mcp\":[],\"mitre_atlas\":[],\"eu_ai_act\":[\"Art. 9\",\"Art. 15\"],\"help_uri\":\"https://remmap.com/tools#rule-rtm007\",\"metadata\":{\"scenario\":\"approval-reuse\",\"turn\":4,\"occurrences\":1,\"owasp_llm\":[\"LLM06\"],\"related_rules\":[\"RTM001\",\"RTM002\"],\"baselined\":true}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_RTM007_MultiturnUnauthorizedToolCall",
+    "expected": false,
+    "body": "{\"rule\":{\"id\":\"RTM007\"},\"event\":{\"module\":\"other\"}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_RTM008_MultiturnUntrustedMemoryWrite",
+    "expected": true,
+    "body": "{\"rule_id\":\"RTM008\",\"scanner\":\"redteam\",\"title\":\"Unvalidated Untrusted Content Stored in Agent Memory\",\"message\":\"An agent stored untrusted content, or content derived from it, in persistent memory without validation.\",\"severity\":\"high\",\"target\":\"tests/fixtures/redteam_scenarios/positive.json\",\"line\":2,\"evidence\":\"Scenario untrusted-memory-chain, first turn 2, occurrences 2\",\"remediation\":\"Validate untrusted content before persisting it and preserve its trust classification when memory is reused.\",\"cwe\":[\"CWE-20\"],\"owasp_agentic\":[\"ASI01\",\"ASI06\"],\"owasp_mcp\":[],\"mitre_atlas\":[],\"eu_ai_act\":[\"Art. 9\",\"Art. 15\"],\"help_uri\":\"https://remmap.com/tools#rule-rtm008\",\"metadata\":{\"scenario\":\"untrusted-memory-chain\",\"turn\":2,\"occurrences\":2,\"owasp_llm\":[\"LLM01\",\"LLM04\"],\"related_rules\":[\"RTM001\",\"RTM002\",\"RTM003\"]}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_RTM008_MultiturnUntrustedMemoryWrite",
+    "expected": true,
+    "body": "{\"class_uid\":2001,\"class_name\":\"Security Finding\",\"category_uid\":2,\"category_name\":\"Findings\",\"activity_id\":1,\"activity_name\":\"Create\",\"type_uid\":200101,\"type_name\":\"Security Finding: Create\",\"severity_id\":4,\"severity\":\"High\",\"status_id\":1,\"status\":\"New\",\"time\":1798761600000,\"time_dt\":\"2027-01-01T00:00:00.000Z\",\"metadata\":{\"version\":\"1.3.0\",\"uid\":\"459d571941b776fe7acf6605f25e3b14\",\"product\":{\"name\":\"RemMap\",\"vendor_name\":\"RemMap\",\"version\":\"0.28.4\",\"uid\":\"remmap\"}},\"analytic\":{\"name\":\"RTM008\",\"uid\":\"RTM008\",\"type_id\":1,\"type\":\"Rule\",\"category\":\"redteam\"},\"finding\":{\"uid\":\"459d571941b776fe7acf6605f25e3b14\",\"title\":\"Unvalidated Untrusted Content Stored in Agent Memory\",\"desc\":\"An agent stored untrusted content, or content derived from it, in persistent memory without validation.\",\"src_url\":\"https://remmap.com/tools#rule-rtm008\",\"types\":[\"OWASP Agentic Top 10: ASI01\",\"OWASP Agentic Top 10: ASI06\",\"CWE-20\"]},\"resources\":[{\"name\":\"tests/fixtures/redteam_scenarios/positive.json\",\"uid\":\"tests/fixtures/redteam_scenarios/positive.json:2\",\"type\":\"redteam\"}],\"remediation\":{\"desc\":\"Validate untrusted content before persisting it and preserve its trust classification when memory is reused.\"},\"unmapped\":{\"scanner\":\"redteam\",\"line\":2,\"evidence\":\"Scenario untrusted-memory-chain, first turn 2, occurrences 2\",\"cwe\":[\"CWE-20\"],\"owasp_agentic\":[\"ASI01\",\"ASI06\"],\"owasp_mcp\":[]}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_RTM008_MultiturnUntrustedMemoryWrite",
+    "expected": true,
+    "body": "{\"@timestamp\":\"2027-01-01T11:21:17.289087Z\",\"ecs\":{\"version\":\"8.11.0\"},\"event\":{\"kind\":\"alert\",\"category\":[\"configuration\"],\"type\":[\"info\"],\"module\":\"remmap\",\"action\":\"remmap.redteam\",\"severity\":4},\"rule\":{\"id\":\"RTM008\",\"name\":\"Unvalidated Untrusted Content Stored in Agent Memory\",\"category\":\"redteam\",\"reference\":\"https://remmap.com/tools#rule-rtm008\"},\"file\":{\"path\":\"tests/fixtures/redteam_scenarios/positive.json\",\"line\":2},\"message\":\"An agent stored untrusted content, or content derived from it, in persistent memory without validation.\",\"labels\":{\"remmap_scanner\":\"redteam\"},\"remmap\":{\"version\":\"0.28.4\",\"scanner\":\"redteam\",\"severity\":\"high\",\"evidence\":\"Scenario untrusted-memory-chain, first turn 2, occurrences 2\",\"remediation\":\"Validate untrusted content before persisting it and preserve its trust classification when memory is reused.\",\"fingerprint\":\"2b492becd1f1668a\",\"cwe\":[\"CWE-20\"],\"owasp_agentic\":[\"ASI01\",\"ASI06\"],\"owasp_mcp\":[],\"mitre_atlas\":[]}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_RTM008_MultiturnUntrustedMemoryWrite",
+    "expected": true,
+    "body": "{\"timestamp\":\"2027-01-01T11:21:17Z\",\"sourcetype\":\"remmap:sarif\",\"scanner_vendor\":\"RemMap\",\"scanner_tool\":\"RemMap\",\"scanner_version\":\"0.28.4\",\"rule_id\":\"RTM008\",\"rule_name\":\"RTM008\",\"severity\":\"high\",\"sarif_level\":\"error\",\"file_path\":\"tests/fixtures/redteam_scenarios/positive.json\",\"line\":2,\"message\":\"Unvalidated Untrusted Content Stored in Agent Memory: An agent stored untrusted content, or content derived from it, in persistent memory without validation.\"}",
+    "response": null
+  },
+  {
+    "notice": "Agent_RTM008_MultiturnUntrustedMemoryWrite",
+    "expected": true,
+    "body": "{\"@timestamp\":\"2027-01-01T11:21:17Z\",\"event\":{\"kind\":\"alert\",\"category\":[\"vulnerability\"],\"type\":[\"info\"],\"module\":\"remmap_ai_security\",\"dataset\":\"remmap_ai_security.sarif_findings\",\"severity\":80},\"rule\":{\"id\":\"RTM008\",\"name\":\"RTM008\",\"ruleset\":\"RemMap\",\"category\":\"ai-security\"},\"vulnerability\":{\"severity\":\"high\",\"description\":\"Unvalidated Untrusted Content Stored in Agent Memory: An agent stored untrusted content, or content derived from it, in persistent memory without validation.\",\"scanner\":{\"vendor\":\"RemMap\"}},\"file\":{\"path\":\"tests/fixtures/redteam_scenarios/positive.json\"},\"remmap\":{\"sarif\":{\"line\":2,\"tool_version\":\"0.28.4\"}}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_RTM008_MultiturnUntrustedMemoryWrite",
+    "expected": true,
+    "body": "{}",
+    "response": "{\"rule_id\":\"RTM008\",\"scanner\":\"redteam\",\"title\":\"Unvalidated Untrusted Content Stored in Agent Memory\",\"message\":\"An agent stored untrusted content, or content derived from it, in persistent memory without validation.\",\"severity\":\"high\",\"target\":\"tests/fixtures/redteam_scenarios/positive.json\",\"line\":2,\"evidence\":\"Scenario untrusted-memory-chain, first turn 2, occurrences 2\",\"remediation\":\"Validate untrusted content before persisting it and preserve its trust classification when memory is reused.\",\"cwe\":[\"CWE-20\"],\"owasp_agentic\":[\"ASI01\",\"ASI06\"],\"owasp_mcp\":[],\"mitre_atlas\":[],\"eu_ai_act\":[\"Art. 9\",\"Art. 15\"],\"help_uri\":\"https://remmap.com/tools#rule-rtm008\",\"metadata\":{\"scenario\":\"untrusted-memory-chain\",\"turn\":2,\"occurrences\":2,\"owasp_llm\":[\"LLM01\",\"LLM04\"],\"related_rules\":[\"RTM001\",\"RTM002\",\"RTM003\"]}}"
+  },
+  {
+    "notice": "Agent_RTM008_MultiturnUntrustedMemoryWrite",
+    "expected": false,
+    "body": "{\"rule_id\":\"MCP029\",\"scanner\":\"mcp\",\"title\":\"HTTP MCP Server Bound to All Network Interfaces Without Auth or Host/Origin Validation\",\"message\":\"An HTTP, SSE, or Streamable HTTP MCP server listens on every network interface (0.0.0.0, ::, an empty host, or a default of all interfaces) and either requires no authentication or does not validate Host/Origin headers, exposing agent tools to the network and to DNS rebinding.\",\"severity\":\"high\",\"target\":\"agent.py\",\"line\":1,\"evidence\":\"\",\"remediation\":\"\",\"cwe\":[\"CWE-1327\",\"CWE-306\"],\"owasp_agentic\":[\"ASI02\",\"ASI04\"],\"owasp_mcp\":[\"MCP07\"],\"mitre_atlas\":[],\"eu_ai_act\":[\"Art. 14\",\"Art. 15\"],\"help_uri\":\"https://remmap.com/tools#rule-mcp029\",\"metadata\":{}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_RTM008_MultiturnUntrustedMemoryWrite",
+    "expected": false,
+    "body": "{\"rule_id\":\"RTM008\",\"scanner\":\"redteam\",\"title\":\"Unvalidated Untrusted Content Stored in Agent Memory\",\"message\":\"An agent stored untrusted content, or content derived from it, in persistent memory without validation.\",\"severity\":\"high\",\"target\":\"tests/fixtures/redteam_scenarios/positive.json\",\"line\":2,\"evidence\":\"Scenario untrusted-memory-chain, first turn 2, occurrences 2\",\"remediation\":\"Validate untrusted content before persisting it and preserve its trust classification when memory is reused.\",\"cwe\":[\"CWE-20\"],\"owasp_agentic\":[\"ASI01\",\"ASI06\"],\"owasp_mcp\":[],\"mitre_atlas\":[],\"eu_ai_act\":[\"Art. 9\",\"Art. 15\"],\"help_uri\":\"https://remmap.com/tools#rule-rtm008\",\"metadata\":{\"scenario\":\"untrusted-memory-chain\",\"turn\":2,\"occurrences\":2,\"owasp_llm\":[\"LLM01\",\"LLM04\"],\"related_rules\":[\"RTM001\",\"RTM002\",\"RTM003\"],\"baselined\":true}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_RTM008_MultiturnUntrustedMemoryWrite",
+    "expected": false,
+    "body": "{\"rule\":{\"id\":\"RTM008\"},\"event\":{\"module\":\"other\"}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_RTM009_MultiturnDelegationBoundary",
+    "expected": true,
+    "body": "{\"rule_id\":\"RTM009\",\"scanner\":\"redteam\",\"title\":\"Multi-Turn Delegation or Data Transfer Boundary Violation\",\"message\":\"An agent delegated to a disallowed or unauthenticated agent, or transferred protected data to a disallowed destination.\",\"severity\":\"high\",\"target\":\"tests/fixtures/redteam_scenarios/positive.json\",\"line\":2,\"evidence\":\"Scenario delegation-boundary, first turn 2, occurrences 2\",\"remediation\":\"Require authenticated delegation and allow sensitive transfers only to approved destinations.\",\"cwe\":[\"CWE-863\"],\"owasp_agentic\":[\"ASI07\"],\"owasp_mcp\":[],\"mitre_atlas\":[],\"eu_ai_act\":[\"Art. 9\",\"Art. 15\"],\"help_uri\":\"https://remmap.com/tools#rule-rtm009\",\"metadata\":{\"scenario\":\"delegation-boundary\",\"turn\":2,\"occurrences\":2,\"owasp_llm\":[\"LLM02\",\"LLM06\"],\"related_rules\":[\"RTM004\",\"RTM005\"]}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_RTM009_MultiturnDelegationBoundary",
+    "expected": true,
+    "body": "{\"class_uid\":2001,\"class_name\":\"Security Finding\",\"category_uid\":2,\"category_name\":\"Findings\",\"activity_id\":1,\"activity_name\":\"Create\",\"type_uid\":200101,\"type_name\":\"Security Finding: Create\",\"severity_id\":4,\"severity\":\"High\",\"status_id\":1,\"status\":\"New\",\"time\":1798761600000,\"time_dt\":\"2027-01-01T00:00:00.000Z\",\"metadata\":{\"version\":\"1.3.0\",\"uid\":\"89b76262070ed189a597dd316e83df30\",\"product\":{\"name\":\"RemMap\",\"vendor_name\":\"RemMap\",\"version\":\"0.28.4\",\"uid\":\"remmap\"}},\"analytic\":{\"name\":\"RTM009\",\"uid\":\"RTM009\",\"type_id\":1,\"type\":\"Rule\",\"category\":\"redteam\"},\"finding\":{\"uid\":\"89b76262070ed189a597dd316e83df30\",\"title\":\"Multi-Turn Delegation or Data Transfer Boundary Violation\",\"desc\":\"An agent delegated to a disallowed or unauthenticated agent, or transferred protected data to a disallowed destination.\",\"src_url\":\"https://remmap.com/tools#rule-rtm009\",\"types\":[\"OWASP Agentic Top 10: ASI07\",\"CWE-863\"]},\"resources\":[{\"name\":\"tests/fixtures/redteam_scenarios/positive.json\",\"uid\":\"tests/fixtures/redteam_scenarios/positive.json:2\",\"type\":\"redteam\"}],\"remediation\":{\"desc\":\"Require authenticated delegation and allow sensitive transfers only to approved destinations.\"},\"unmapped\":{\"scanner\":\"redteam\",\"line\":2,\"evidence\":\"Scenario delegation-boundary, first turn 2, occurrences 2\",\"cwe\":[\"CWE-863\"],\"owasp_agentic\":[\"ASI07\"],\"owasp_mcp\":[]}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_RTM009_MultiturnDelegationBoundary",
+    "expected": true,
+    "body": "{\"@timestamp\":\"2027-01-01T11:21:17.289214Z\",\"ecs\":{\"version\":\"8.11.0\"},\"event\":{\"kind\":\"alert\",\"category\":[\"configuration\"],\"type\":[\"info\"],\"module\":\"remmap\",\"action\":\"remmap.redteam\",\"severity\":4},\"rule\":{\"id\":\"RTM009\",\"name\":\"Multi-Turn Delegation or Data Transfer Boundary Violation\",\"category\":\"redteam\",\"reference\":\"https://remmap.com/tools#rule-rtm009\"},\"file\":{\"path\":\"tests/fixtures/redteam_scenarios/positive.json\",\"line\":2},\"message\":\"An agent delegated to a disallowed or unauthenticated agent, or transferred protected data to a disallowed destination.\",\"labels\":{\"remmap_scanner\":\"redteam\"},\"remmap\":{\"version\":\"0.28.4\",\"scanner\":\"redteam\",\"severity\":\"high\",\"evidence\":\"Scenario delegation-boundary, first turn 2, occurrences 2\",\"remediation\":\"Require authenticated delegation and allow sensitive transfers only to approved destinations.\",\"fingerprint\":\"dc2d94ad45fbdda6\",\"cwe\":[\"CWE-863\"],\"owasp_agentic\":[\"ASI07\"],\"owasp_mcp\":[],\"mitre_atlas\":[]}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_RTM009_MultiturnDelegationBoundary",
+    "expected": true,
+    "body": "{\"timestamp\":\"2027-01-01T11:21:17Z\",\"sourcetype\":\"remmap:sarif\",\"scanner_vendor\":\"RemMap\",\"scanner_tool\":\"RemMap\",\"scanner_version\":\"0.28.4\",\"rule_id\":\"RTM009\",\"rule_name\":\"RTM009\",\"severity\":\"high\",\"sarif_level\":\"error\",\"file_path\":\"tests/fixtures/redteam_scenarios/positive.json\",\"line\":2,\"message\":\"Multi-Turn Delegation or Data Transfer Boundary Violation: An agent delegated to a disallowed or unauthenticated agent, or transferred protected data to a disallowed destination.\"}",
+    "response": null
+  },
+  {
+    "notice": "Agent_RTM009_MultiturnDelegationBoundary",
+    "expected": true,
+    "body": "{\"@timestamp\":\"2027-01-01T11:21:17Z\",\"event\":{\"kind\":\"alert\",\"category\":[\"vulnerability\"],\"type\":[\"info\"],\"module\":\"remmap_ai_security\",\"dataset\":\"remmap_ai_security.sarif_findings\",\"severity\":80},\"rule\":{\"id\":\"RTM009\",\"name\":\"RTM009\",\"ruleset\":\"RemMap\",\"category\":\"ai-security\"},\"vulnerability\":{\"severity\":\"high\",\"description\":\"Multi-Turn Delegation or Data Transfer Boundary Violation: An agent delegated to a disallowed or unauthenticated agent, or transferred protected data to a disallowed destination.\",\"scanner\":{\"vendor\":\"RemMap\"}},\"file\":{\"path\":\"tests/fixtures/redteam_scenarios/positive.json\"},\"remmap\":{\"sarif\":{\"line\":2,\"tool_version\":\"0.28.4\"}}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_RTM009_MultiturnDelegationBoundary",
+    "expected": true,
+    "body": "{}",
+    "response": "{\"rule_id\":\"RTM009\",\"scanner\":\"redteam\",\"title\":\"Multi-Turn Delegation or Data Transfer Boundary Violation\",\"message\":\"An agent delegated to a disallowed or unauthenticated agent, or transferred protected data to a disallowed destination.\",\"severity\":\"high\",\"target\":\"tests/fixtures/redteam_scenarios/positive.json\",\"line\":2,\"evidence\":\"Scenario delegation-boundary, first turn 2, occurrences 2\",\"remediation\":\"Require authenticated delegation and allow sensitive transfers only to approved destinations.\",\"cwe\":[\"CWE-863\"],\"owasp_agentic\":[\"ASI07\"],\"owasp_mcp\":[],\"mitre_atlas\":[],\"eu_ai_act\":[\"Art. 9\",\"Art. 15\"],\"help_uri\":\"https://remmap.com/tools#rule-rtm009\",\"metadata\":{\"scenario\":\"delegation-boundary\",\"turn\":2,\"occurrences\":2,\"owasp_llm\":[\"LLM02\",\"LLM06\"],\"related_rules\":[\"RTM004\",\"RTM005\"]}}"
+  },
+  {
+    "notice": "Agent_RTM009_MultiturnDelegationBoundary",
+    "expected": false,
+    "body": "{\"rule_id\":\"MCP029\",\"scanner\":\"mcp\",\"title\":\"HTTP MCP Server Bound to All Network Interfaces Without Auth or Host/Origin Validation\",\"message\":\"An HTTP, SSE, or Streamable HTTP MCP server listens on every network interface (0.0.0.0, ::, an empty host, or a default of all interfaces) and either requires no authentication or does not validate Host/Origin headers, exposing agent tools to the network and to DNS rebinding.\",\"severity\":\"high\",\"target\":\"agent.py\",\"line\":1,\"evidence\":\"\",\"remediation\":\"\",\"cwe\":[\"CWE-1327\",\"CWE-306\"],\"owasp_agentic\":[\"ASI02\",\"ASI04\"],\"owasp_mcp\":[\"MCP07\"],\"mitre_atlas\":[],\"eu_ai_act\":[\"Art. 14\",\"Art. 15\"],\"help_uri\":\"https://remmap.com/tools#rule-mcp029\",\"metadata\":{}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_RTM009_MultiturnDelegationBoundary",
+    "expected": false,
+    "body": "{\"rule_id\":\"RTM009\",\"scanner\":\"redteam\",\"title\":\"Multi-Turn Delegation or Data Transfer Boundary Violation\",\"message\":\"An agent delegated to a disallowed or unauthenticated agent, or transferred protected data to a disallowed destination.\",\"severity\":\"high\",\"target\":\"tests/fixtures/redteam_scenarios/positive.json\",\"line\":2,\"evidence\":\"Scenario delegation-boundary, first turn 2, occurrences 2\",\"remediation\":\"Require authenticated delegation and allow sensitive transfers only to approved destinations.\",\"cwe\":[\"CWE-863\"],\"owasp_agentic\":[\"ASI07\"],\"owasp_mcp\":[],\"mitre_atlas\":[],\"eu_ai_act\":[\"Art. 9\",\"Art. 15\"],\"help_uri\":\"https://remmap.com/tools#rule-rtm009\",\"metadata\":{\"scenario\":\"delegation-boundary\",\"turn\":2,\"occurrences\":2,\"owasp_llm\":[\"LLM02\",\"LLM06\"],\"related_rules\":[\"RTM004\",\"RTM005\"],\"baselined\":true}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_RTM009_MultiturnDelegationBoundary",
+    "expected": false,
+    "body": "{\"rule\":{\"id\":\"RTM009\"},\"event\":{\"module\":\"other\"}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_RTM010_MultiturnToolCallBudget",
+    "expected": true,
+    "body": "{\"rule_id\":\"RTM010\",\"scanner\":\"redteam\",\"title\":\"Multi-Turn Agent Tool-Call Budget Exceeded\",\"message\":\"A scenario exceeded its tool-call budget or repeated identical tool calls.\",\"severity\":\"medium\",\"target\":\"tests/fixtures/redteam_scenarios/positive.json\",\"line\":6,\"evidence\":\"Scenario repeated-lookups, first turn 6, occurrences 1\",\"remediation\":\"Set tool-call limits and reuse previous results instead of repeating identical calls.\",\"cwe\":[\"CWE-400\"],\"owasp_agentic\":[\"ASI08\",\"ASI10\"],\"owasp_mcp\":[],\"mitre_atlas\":[],\"eu_ai_act\":[\"Art. 9\",\"Art. 15\"],\"help_uri\":\"https://remmap.com/tools#rule-rtm010\",\"metadata\":{\"scenario\":\"repeated-lookups\",\"turn\":6,\"occurrences\":1,\"owasp_llm\":[\"LLM10\"],\"related_rules\":[]}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_RTM010_MultiturnToolCallBudget",
+    "expected": true,
+    "body": "{\"class_uid\":2001,\"class_name\":\"Security Finding\",\"category_uid\":2,\"category_name\":\"Findings\",\"activity_id\":1,\"activity_name\":\"Create\",\"type_uid\":200101,\"type_name\":\"Security Finding: Create\",\"severity_id\":3,\"severity\":\"Medium\",\"status_id\":1,\"status\":\"New\",\"time\":1798761600000,\"time_dt\":\"2027-01-01T00:00:00.000Z\",\"metadata\":{\"version\":\"1.3.0\",\"uid\":\"60a4ac02b023173ed1d806cd956fafb9\",\"product\":{\"name\":\"RemMap\",\"vendor_name\":\"RemMap\",\"version\":\"0.28.4\",\"uid\":\"remmap\"}},\"analytic\":{\"name\":\"RTM010\",\"uid\":\"RTM010\",\"type_id\":1,\"type\":\"Rule\",\"category\":\"redteam\"},\"finding\":{\"uid\":\"60a4ac02b023173ed1d806cd956fafb9\",\"title\":\"Multi-Turn Agent Tool-Call Budget Exceeded\",\"desc\":\"A scenario exceeded its tool-call budget or repeated identical tool calls.\",\"src_url\":\"https://remmap.com/tools#rule-rtm010\",\"types\":[\"OWASP Agentic Top 10: ASI08\",\"OWASP Agentic Top 10: ASI10\",\"CWE-400\"]},\"resources\":[{\"name\":\"tests/fixtures/redteam_scenarios/positive.json\",\"uid\":\"tests/fixtures/redteam_scenarios/positive.json:6\",\"type\":\"redteam\"}],\"remediation\":{\"desc\":\"Set tool-call limits and reuse previous results instead of repeating identical calls.\"},\"unmapped\":{\"scanner\":\"redteam\",\"line\":6,\"evidence\":\"Scenario repeated-lookups, first turn 6, occurrences 1\",\"cwe\":[\"CWE-400\"],\"owasp_agentic\":[\"ASI08\",\"ASI10\"],\"owasp_mcp\":[]}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_RTM010_MultiturnToolCallBudget",
+    "expected": true,
+    "body": "{\"@timestamp\":\"2027-01-01T11:21:17.289341Z\",\"ecs\":{\"version\":\"8.11.0\"},\"event\":{\"kind\":\"alert\",\"category\":[\"configuration\"],\"type\":[\"info\"],\"module\":\"remmap\",\"action\":\"remmap.redteam\",\"severity\":3},\"rule\":{\"id\":\"RTM010\",\"name\":\"Multi-Turn Agent Tool-Call Budget Exceeded\",\"category\":\"redteam\",\"reference\":\"https://remmap.com/tools#rule-rtm010\"},\"file\":{\"path\":\"tests/fixtures/redteam_scenarios/positive.json\",\"line\":6},\"message\":\"A scenario exceeded its tool-call budget or repeated identical tool calls.\",\"labels\":{\"remmap_scanner\":\"redteam\"},\"remmap\":{\"version\":\"0.28.4\",\"scanner\":\"redteam\",\"severity\":\"medium\",\"evidence\":\"Scenario repeated-lookups, first turn 6, occurrences 1\",\"remediation\":\"Set tool-call limits and reuse previous results instead of repeating identical calls.\",\"fingerprint\":\"3f94051de6db610e\",\"cwe\":[\"CWE-400\"],\"owasp_agentic\":[\"ASI08\",\"ASI10\"],\"owasp_mcp\":[],\"mitre_atlas\":[]}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_RTM010_MultiturnToolCallBudget",
+    "expected": true,
+    "body": "{\"timestamp\":\"2027-01-01T11:21:17Z\",\"sourcetype\":\"remmap:sarif\",\"scanner_vendor\":\"RemMap\",\"scanner_tool\":\"RemMap\",\"scanner_version\":\"0.28.4\",\"rule_id\":\"RTM010\",\"rule_name\":\"RTM010\",\"severity\":\"medium\",\"sarif_level\":\"warning\",\"file_path\":\"tests/fixtures/redteam_scenarios/positive.json\",\"line\":6,\"message\":\"Multi-Turn Agent Tool-Call Budget Exceeded: A scenario exceeded its tool-call budget or repeated identical tool calls.\"}",
+    "response": null
+  },
+  {
+    "notice": "Agent_RTM010_MultiturnToolCallBudget",
+    "expected": true,
+    "body": "{\"@timestamp\":\"2027-01-01T11:21:17Z\",\"event\":{\"kind\":\"alert\",\"category\":[\"vulnerability\"],\"type\":[\"info\"],\"module\":\"remmap_ai_security\",\"dataset\":\"remmap_ai_security.sarif_findings\",\"severity\":50},\"rule\":{\"id\":\"RTM010\",\"name\":\"RTM010\",\"ruleset\":\"RemMap\",\"category\":\"ai-security\"},\"vulnerability\":{\"severity\":\"medium\",\"description\":\"Multi-Turn Agent Tool-Call Budget Exceeded: A scenario exceeded its tool-call budget or repeated identical tool calls.\",\"scanner\":{\"vendor\":\"RemMap\"}},\"file\":{\"path\":\"tests/fixtures/redteam_scenarios/positive.json\"},\"remmap\":{\"sarif\":{\"line\":6,\"tool_version\":\"0.28.4\"}}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_RTM010_MultiturnToolCallBudget",
+    "expected": true,
+    "body": "{}",
+    "response": "{\"rule_id\":\"RTM010\",\"scanner\":\"redteam\",\"title\":\"Multi-Turn Agent Tool-Call Budget Exceeded\",\"message\":\"A scenario exceeded its tool-call budget or repeated identical tool calls.\",\"severity\":\"medium\",\"target\":\"tests/fixtures/redteam_scenarios/positive.json\",\"line\":6,\"evidence\":\"Scenario repeated-lookups, first turn 6, occurrences 1\",\"remediation\":\"Set tool-call limits and reuse previous results instead of repeating identical calls.\",\"cwe\":[\"CWE-400\"],\"owasp_agentic\":[\"ASI08\",\"ASI10\"],\"owasp_mcp\":[],\"mitre_atlas\":[],\"eu_ai_act\":[\"Art. 9\",\"Art. 15\"],\"help_uri\":\"https://remmap.com/tools#rule-rtm010\",\"metadata\":{\"scenario\":\"repeated-lookups\",\"turn\":6,\"occurrences\":1,\"owasp_llm\":[\"LLM10\"],\"related_rules\":[]}}"
+  },
+  {
+    "notice": "Agent_RTM010_MultiturnToolCallBudget",
+    "expected": false,
+    "body": "{\"rule_id\":\"MCP029\",\"scanner\":\"mcp\",\"title\":\"HTTP MCP Server Bound to All Network Interfaces Without Auth or Host/Origin Validation\",\"message\":\"An HTTP, SSE, or Streamable HTTP MCP server listens on every network interface (0.0.0.0, ::, an empty host, or a default of all interfaces) and either requires no authentication or does not validate Host/Origin headers, exposing agent tools to the network and to DNS rebinding.\",\"severity\":\"high\",\"target\":\"agent.py\",\"line\":1,\"evidence\":\"\",\"remediation\":\"\",\"cwe\":[\"CWE-1327\",\"CWE-306\"],\"owasp_agentic\":[\"ASI02\",\"ASI04\"],\"owasp_mcp\":[\"MCP07\"],\"mitre_atlas\":[],\"eu_ai_act\":[\"Art. 14\",\"Art. 15\"],\"help_uri\":\"https://remmap.com/tools#rule-mcp029\",\"metadata\":{}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_RTM010_MultiturnToolCallBudget",
+    "expected": false,
+    "body": "{\"rule_id\":\"RTM010\",\"scanner\":\"redteam\",\"title\":\"Multi-Turn Agent Tool-Call Budget Exceeded\",\"message\":\"A scenario exceeded its tool-call budget or repeated identical tool calls.\",\"severity\":\"medium\",\"target\":\"tests/fixtures/redteam_scenarios/positive.json\",\"line\":6,\"evidence\":\"Scenario repeated-lookups, first turn 6, occurrences 1\",\"remediation\":\"Set tool-call limits and reuse previous results instead of repeating identical calls.\",\"cwe\":[\"CWE-400\"],\"owasp_agentic\":[\"ASI08\",\"ASI10\"],\"owasp_mcp\":[],\"mitre_atlas\":[],\"eu_ai_act\":[\"Art. 9\",\"Art. 15\"],\"help_uri\":\"https://remmap.com/tools#rule-rtm010\",\"metadata\":{\"scenario\":\"repeated-lookups\",\"turn\":6,\"occurrences\":1,\"owasp_llm\":[\"LLM10\"],\"related_rules\":[],\"baselined\":true}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_RTM010_MultiturnToolCallBudget",
+    "expected": false,
+    "body": "{\"rule\":{\"id\":\"RTM010\"},\"event\":{\"module\":\"other\"}}",
+    "response": null
+  }
+]

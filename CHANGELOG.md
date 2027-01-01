@@ -4,6 +4,7 @@
 
 ### Added
 
+- Added detections for agent session boundary violations (TRC027-TRC029) and multi-turn agent evaluation findings (RTM006-RTM010), with MITRE mappings and positive and negative fixtures.
 - Added MITRE ATLAS 2026.12 and additional MITRE ATT&CK Enterprise 20.2 mappings for AI security detections, with pinned identifier validation and an advisory catalog.
 - Added detections for MCP schema references (MCP045, MCP046), Docker socket mounts in AI workloads (MCP047), vulnerable OAuth2 Proxy deployments (GWY008), and agent plugin bundles (PLG001-PLG003), with positive and negative fixtures.
 - Added advisory detections for CVE-2026-81735, CVE-2026-108391, CVE-2026-158901, and CVE-2026-158256.
