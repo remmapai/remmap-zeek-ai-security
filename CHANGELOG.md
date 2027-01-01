@@ -4,6 +4,7 @@
 
 ### Added
 
+- Added detections for AI package installation behavior (PBH001-PBH005), with MITRE mappings and positive and negative fixtures.
 - Added detections for agent memory and RAG integrity (MEM001-MEM007), runtime safeguards (GRD011-GRD013), agent identity posture (NHI001-NHI005), and agent payment authorization (PAY001-PAY006), with MITRE mappings and positive and negative fixtures.
 - Added detections for coding-agent settings posture (AGP001-AGP005), recorded sensitive data and unused tool grants (TRC030-TRC031), and denied or warned middleware tool operations, with MITRE mappings and positive and negative fixtures.
 - Added detections for agent session boundary violations (TRC027-TRC029) and multi-turn agent evaluation findings (RTM006-RTM010), with MITRE mappings and positive and negative fixtures.

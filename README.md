@@ -313,9 +313,25 @@ The detections also match the corresponding Splunk and Elastic SARIF ingestion e
 
 The `scripts/memory-identity-findings.zeek` module reads forwarded audit events from unencrypted HTTP. Disable it with `redef RemMap::enable_memory_identity_findings_detection = F;` or exempt sources with `RemMap::memory_identity_findings_exempt_subnets`.
 
+## AI Package Installation Behavior Findings
+
+| Detection | Source | Zeek notice |
+| --- | --- | --- |
+| Network Access During AI Package Installation | [PBH001](https://github.com/remmapai/remmap/blob/main/docs/PACKAGE-BEHAVIOR.md) | `RemMap::Agent_PBH001_PackageInstallNetworkAccess` |
+| Command Execution During AI Package Installation | [PBH002](https://github.com/remmapai/remmap/blob/main/docs/PACKAGE-BEHAVIOR.md) | `RemMap::Agent_PBH002_PackageInstallCommandExecution` |
+| Encoded Payload During AI Package Installation | [PBH003](https://github.com/remmapai/remmap/blob/main/docs/PACKAGE-BEHAVIOR.md) | `RemMap::Agent_PBH003_PackageInstallEncodedPayload` |
+| Credential or Environment Collection During AI Package Installation | [PBH004](https://github.com/remmapai/remmap/blob/main/docs/PACKAGE-BEHAVIOR.md) | `RemMap::Agent_PBH004_PackageInstallCredentialCollection` |
+| Binary Download During AI Package Installation | [PBH005](https://github.com/remmapai/remmap/blob/main/docs/PACKAGE-BEHAVIOR.md) | `RemMap::Agent_PBH005_PackageInstallBinaryDownload` |
+
+Forward individual findings as JSONL, OCSF, or ECS, one event per line, from `remmap scan . --modules deps-behavior --format jsonl`.
+
+The detections also match the corresponding Splunk and Elastic SARIF ingestion events and RemMap Zeek notices. Baselined findings are excluded.
+
+The `scripts/package-behavior-findings.zeek` module reads forwarded audit events from unencrypted HTTP. Disable it with `redef RemMap::enable_package_behavior_findings_detection = F;` or exempt sources with `RemMap::package_behavior_findings_exempt_subnets`.
+
 ## MITRE ATLAS and ATT&CK
 
-94 AI security detections are mapped to specific techniques in MITRE ATLAS 2026.12 and MITRE ATT&CK Enterprise 20.2. See the [searchable mapping table](mappings/README.md) or the [JSON catalog](mappings/mitre-mappings.json).
+99 AI security detections are mapped to specific techniques in MITRE ATLAS 2026.12 and MITRE ATT&CK Enterprise 20.2. See the [searchable mapping table](mappings/README.md) or the [JSON catalog](mappings/mitre-mappings.json).
 
 Notice type declarations document the corresponding MITRE ATLAS and ATT&CK identifiers.
 

@@ -2194,6 +2194,111 @@
           "url": "https://attack.mitre.org/techniques/T1499/"
         }
       ]
+    },
+    {
+      "detection": "Agent_PBH001_PackageInstallNetworkAccess",
+      "title": "RemMap::Agent_PBH001_PackageInstallNetworkAccess",
+      "mitre_atlas": [
+        {
+          "id": "AML.T0010",
+          "name": "Supply Chain Compromise",
+          "url": "https://atlas.mitre.org/techniques/AML.T0010"
+        },
+        {
+          "id": "AML.T0011.001",
+          "name": "Malicious Package",
+          "url": "https://atlas.mitre.org/techniques/AML.T0011.001"
+        }
+      ],
+      "mitre_attack": [
+        {
+          "id": "T1195.002",
+          "name": "Compromise Software Supply Chain",
+          "url": "https://attack.mitre.org/techniques/T1195/002/"
+        }
+      ]
+    },
+    {
+      "detection": "Agent_PBH002_PackageInstallCommandExecution",
+      "title": "RemMap::Agent_PBH002_PackageInstallCommandExecution",
+      "mitre_atlas": [
+        {
+          "id": "AML.T0011.001",
+          "name": "Malicious Package",
+          "url": "https://atlas.mitre.org/techniques/AML.T0011.001"
+        }
+      ],
+      "mitre_attack": [
+        {
+          "id": "T1059",
+          "name": "Command and Scripting Interpreter",
+          "url": "https://attack.mitre.org/techniques/T1059/"
+        }
+      ]
+    },
+    {
+      "detection": "Agent_PBH003_PackageInstallEncodedPayload",
+      "title": "RemMap::Agent_PBH003_PackageInstallEncodedPayload",
+      "mitre_atlas": [
+        {
+          "id": "AML.T0011.001",
+          "name": "Malicious Package",
+          "url": "https://atlas.mitre.org/techniques/AML.T0011.001"
+        },
+        {
+          "id": "AML.T0120",
+          "name": "AI Artifact Repository",
+          "url": "https://atlas.mitre.org/techniques/AML.T0120"
+        }
+      ],
+      "mitre_attack": [
+        {
+          "id": "T1027",
+          "name": "Obfuscated Files or Information",
+          "url": "https://attack.mitre.org/techniques/T1027/"
+        }
+      ]
+    },
+    {
+      "detection": "Agent_PBH004_PackageInstallCredentialCollection",
+      "title": "RemMap::Agent_PBH004_PackageInstallCredentialCollection",
+      "mitre_atlas": [
+        {
+          "id": "AML.T0055",
+          "name": "Unsecured Credentials",
+          "url": "https://atlas.mitre.org/techniques/AML.T0055"
+        },
+        {
+          "id": "AML.T0011.001",
+          "name": "Malicious Package",
+          "url": "https://atlas.mitre.org/techniques/AML.T0011.001"
+        }
+      ],
+      "mitre_attack": [
+        {
+          "id": "T1552.001",
+          "name": "Credentials In Files",
+          "url": "https://attack.mitre.org/techniques/T1552/001/"
+        }
+      ]
+    },
+    {
+      "detection": "Agent_PBH005_PackageInstallBinaryDownload",
+      "title": "RemMap::Agent_PBH005_PackageInstallBinaryDownload",
+      "mitre_atlas": [
+        {
+          "id": "AML.T0011.001",
+          "name": "Malicious Package",
+          "url": "https://atlas.mitre.org/techniques/AML.T0011.001"
+        }
+      ],
+      "mitre_attack": [
+        {
+          "id": "T1105",
+          "name": "Ingress Tool Transfer",
+          "url": "https://attack.mitre.org/techniques/T1105/"
+        }
+      ]
     }
   ]
 }

@@ -1,0 +1,272 @@
+[
+  {
+    "notice": "Agent_PBH001_PackageInstallNetworkAccess",
+    "expected": true,
+    "body": "{\"rule_id\":\"PBH001\",\"scanner\":\"package_behavior\",\"title\":\"Network Access During AI Package Installation\",\"message\":\"Installation entry point 'preinstall' has a behavioral signal: network access at install time.\",\"severity\":\"medium\",\"target\":\"package_behavior/network.js\",\"line\":1,\"evidence\":\"\",\"remediation\":\"Remove network access from installation hooks or require an explicit, documented setup step after installation.\",\"cwe\":[\"CWE-506\",\"CWE-829\"],\"owasp_agentic\":[\"ASI04\"],\"owasp_mcp\":[],\"mitre_atlas\":[],\"eu_ai_act\":[],\"help_uri\":\"https://remmap.com/tools#rule-pbh001\",\"metadata\":{\"install_hook\":\"preinstall\"}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_PBH001_PackageInstallNetworkAccess",
+    "expected": true,
+    "body": "{\"class_uid\":2001,\"class_name\":\"Security Finding\",\"category_uid\":2,\"category_name\":\"Findings\",\"activity_id\":1,\"activity_name\":\"Create\",\"type_uid\":200101,\"type_name\":\"Security Finding: Create\",\"severity_id\":3,\"severity\":\"Medium\",\"status_id\":1,\"status\":\"New\",\"time\":1798835617262,\"time_dt\":\"2027-01-01T20:33:37.262Z\",\"metadata\":{\"version\":\"1.3.0\",\"uid\":\"25a88e5cdaf2af7709ec5e8cc6013dfc\",\"product\":{\"name\":\"RemMap\",\"vendor_name\":\"RemMap\",\"version\":\"0.28.4\",\"uid\":\"remmap\"}},\"analytic\":{\"name\":\"PBH001\",\"uid\":\"PBH001\",\"type_id\":1,\"type\":\"Rule\",\"category\":\"package_behavior\"},\"finding\":{\"uid\":\"25a88e5cdaf2af7709ec5e8cc6013dfc\",\"title\":\"Network Access During AI Package Installation\",\"desc\":\"Installation entry point 'preinstall' has a behavioral signal: network access at install time.\",\"src_url\":\"https://remmap.com/tools#rule-pbh001\",\"types\":[\"OWASP Agentic Top 10: ASI04\",\"CWE-506\",\"CWE-829\"]},\"resources\":[{\"name\":\"package_behavior/network.js\",\"uid\":\"package_behavior/network.js:1\",\"type\":\"package_behavior\"}],\"remediation\":{\"desc\":\"Remove network access from installation hooks or require an explicit, documented setup step after installation.\"},\"unmapped\":{\"scanner\":\"package_behavior\",\"line\":1,\"evidence\":\"\",\"cwe\":[\"CWE-506\",\"CWE-829\"],\"owasp_agentic\":[\"ASI04\"],\"owasp_mcp\":[]}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_PBH001_PackageInstallNetworkAccess",
+    "expected": true,
+    "body": "{\"@timestamp\":\"2027-01-01T20:33:37.682091Z\",\"ecs\":{\"version\":\"8.11.0\"},\"event\":{\"kind\":\"alert\",\"category\":[\"configuration\"],\"type\":[\"info\"],\"module\":\"remmap\",\"action\":\"remmap.scan\",\"severity\":3},\"rule\":{\"id\":\"PBH001\",\"name\":\"Network Access During AI Package Installation\",\"category\":\"package_behavior\",\"reference\":\"https://remmap.com/tools#rule-pbh001\"},\"file\":{\"path\":\"package_behavior/network.js\",\"line\":1},\"message\":\"Installation entry point 'preinstall' has a behavioral signal: network access at install time.\",\"labels\":{\"remmap_scanner\":\"package_behavior\"},\"remmap\":{\"version\":\"0.28.4\",\"scanner\":\"package_behavior\",\"severity\":\"medium\",\"evidence\":\"\",\"remediation\":\"Remove network access from installation hooks or require an explicit, documented setup step after installation.\",\"fingerprint\":\"b6d3ab83cd771852\",\"cwe\":[\"CWE-506\",\"CWE-829\"],\"owasp_agentic\":[\"ASI04\"],\"owasp_mcp\":[],\"mitre_atlas\":[]}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_PBH001_PackageInstallNetworkAccess",
+    "expected": true,
+    "body": "{\"timestamp\":\"2027-01-01T20:33:38Z\",\"sourcetype\":\"remmap:sarif\",\"scanner_vendor\":\"RemMap\",\"scanner_tool\":\"RemMap\",\"scanner_version\":\"0.28.4\",\"rule_id\":\"PBH001\",\"rule_name\":\"PBH001\",\"severity\":\"medium\",\"sarif_level\":\"warning\",\"file_path\":\"package_behavior/network.js\",\"line\":1,\"message\":\"Network Access During AI Package Installation: Installation entry point 'preinstall' has a behavioral signal: network access at install time.\"}",
+    "response": null
+  },
+  {
+    "notice": "Agent_PBH001_PackageInstallNetworkAccess",
+    "expected": true,
+    "body": "{\"@timestamp\":\"2027-01-01T20:33:38Z\",\"event\":{\"kind\":\"alert\",\"category\":[\"vulnerability\"],\"type\":[\"info\"],\"module\":\"remmap_ai_security\",\"dataset\":\"remmap_ai_security.sarif_findings\",\"severity\":50},\"rule\":{\"id\":\"PBH001\",\"name\":\"PBH001\",\"ruleset\":\"RemMap\",\"category\":\"ai-security\"},\"vulnerability\":{\"severity\":\"medium\",\"description\":\"Network Access During AI Package Installation: Installation entry point 'preinstall' has a behavioral signal: network access at install time.\",\"scanner\":{\"vendor\":\"RemMap\"}},\"file\":{\"path\":\"package_behavior/network.js\"},\"remmap\":{\"sarif\":{\"line\":1,\"tool_version\":\"0.28.4\"}}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_PBH001_PackageInstallNetworkAccess",
+    "expected": true,
+    "body": "{}",
+    "response": "{\"rule_id\":\"PBH001\",\"scanner\":\"package_behavior\",\"title\":\"Network Access During AI Package Installation\",\"message\":\"Installation entry point 'preinstall' has a behavioral signal: network access at install time.\",\"severity\":\"medium\",\"target\":\"package_behavior/network.js\",\"line\":1,\"evidence\":\"\",\"remediation\":\"Remove network access from installation hooks or require an explicit, documented setup step after installation.\",\"cwe\":[\"CWE-506\",\"CWE-829\"],\"owasp_agentic\":[\"ASI04\"],\"owasp_mcp\":[],\"mitre_atlas\":[],\"eu_ai_act\":[],\"help_uri\":\"https://remmap.com/tools#rule-pbh001\",\"metadata\":{\"install_hook\":\"preinstall\"}}"
+  },
+  {
+    "notice": "Agent_PBH001_PackageInstallNetworkAccess",
+    "expected": false,
+    "body": "{\"rule_id\":\"MCP029\",\"scanner\":\"mcp\",\"title\":\"HTTP MCP Server Bound to All Network Interfaces Without Auth or Host/Origin Validation\",\"message\":\"An HTTP, SSE, or Streamable HTTP MCP server listens on every network interface (0.0.0.0, ::, an empty host, or a default of all interfaces) and either requires no authentication or does not validate Host/Origin headers, exposing agent tools to the network and to DNS rebinding.\",\"severity\":\"high\",\"target\":\"agent.py\",\"line\":1,\"evidence\":\"\",\"remediation\":\"\",\"cwe\":[\"CWE-1327\",\"CWE-306\"],\"owasp_agentic\":[\"ASI02\",\"ASI04\"],\"owasp_mcp\":[\"MCP07\"],\"mitre_atlas\":[],\"eu_ai_act\":[\"Art. 14\",\"Art. 15\"],\"help_uri\":\"https://remmap.com/tools#rule-mcp029\",\"metadata\":{}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_PBH001_PackageInstallNetworkAccess",
+    "expected": false,
+    "body": "{\"rule_id\":\"PBH001\",\"scanner\":\"package_behavior\",\"title\":\"Network Access During AI Package Installation\",\"message\":\"Installation entry point 'preinstall' has a behavioral signal: network access at install time.\",\"severity\":\"medium\",\"target\":\"package_behavior/network.js\",\"line\":1,\"evidence\":\"\",\"remediation\":\"Remove network access from installation hooks or require an explicit, documented setup step after installation.\",\"cwe\":[\"CWE-506\",\"CWE-829\"],\"owasp_agentic\":[\"ASI04\"],\"owasp_mcp\":[],\"mitre_atlas\":[],\"eu_ai_act\":[],\"help_uri\":\"https://remmap.com/tools#rule-pbh001\",\"metadata\":{\"install_hook\":\"preinstall\",\"baselined\":true}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_PBH001_PackageInstallNetworkAccess",
+    "expected": false,
+    "body": "{\"rule\":{\"id\":\"PBH001\"},\"event\":{\"module\":\"other\"}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_PBH002_PackageInstallCommandExecution",
+    "expected": true,
+    "body": "{\"rule_id\":\"PBH002\",\"scanner\":\"package_behavior\",\"title\":\"Command Execution During AI Package Installation\",\"message\":\"Installation entry point 'install' has a behavioral signal: operating-system or downloaded command execution at install time.\",\"severity\":\"medium\",\"target\":\"package_behavior/commands.js\",\"line\":2,\"evidence\":\"\",\"remediation\":\"Replace installation-time command execution with packaged, prebuilt files and review any command that must remain.\",\"cwe\":[\"CWE-78\",\"CWE-94\"],\"owasp_agentic\":[\"ASI04\"],\"owasp_mcp\":[],\"mitre_atlas\":[],\"eu_ai_act\":[],\"help_uri\":\"https://remmap.com/tools#rule-pbh002\",\"metadata\":{\"install_hook\":\"install\"}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_PBH002_PackageInstallCommandExecution",
+    "expected": true,
+    "body": "{\"class_uid\":2001,\"class_name\":\"Security Finding\",\"category_uid\":2,\"category_name\":\"Findings\",\"activity_id\":1,\"activity_name\":\"Create\",\"type_uid\":200101,\"type_name\":\"Security Finding: Create\",\"severity_id\":3,\"severity\":\"Medium\",\"status_id\":1,\"status\":\"New\",\"time\":1798835617262,\"time_dt\":\"2027-01-01T20:33:37.262Z\",\"metadata\":{\"version\":\"1.3.0\",\"uid\":\"6a5e4b27592763dbd91d1f643f0247ed\",\"product\":{\"name\":\"RemMap\",\"vendor_name\":\"RemMap\",\"version\":\"0.28.4\",\"uid\":\"remmap\"}},\"analytic\":{\"name\":\"PBH002\",\"uid\":\"PBH002\",\"type_id\":1,\"type\":\"Rule\",\"category\":\"package_behavior\"},\"finding\":{\"uid\":\"6a5e4b27592763dbd91d1f643f0247ed\",\"title\":\"Command Execution During AI Package Installation\",\"desc\":\"Installation entry point 'install' has a behavioral signal: operating-system or downloaded command execution at install time.\",\"src_url\":\"https://remmap.com/tools#rule-pbh002\",\"types\":[\"OWASP Agentic Top 10: ASI04\",\"CWE-78\",\"CWE-94\"]},\"resources\":[{\"name\":\"package_behavior/commands.js\",\"uid\":\"package_behavior/commands.js:2\",\"type\":\"package_behavior\"}],\"remediation\":{\"desc\":\"Replace installation-time command execution with packaged, prebuilt files and review any command that must remain.\"},\"unmapped\":{\"scanner\":\"package_behavior\",\"line\":2,\"evidence\":\"\",\"cwe\":[\"CWE-78\",\"CWE-94\"],\"owasp_agentic\":[\"ASI04\"],\"owasp_mcp\":[]}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_PBH002_PackageInstallCommandExecution",
+    "expected": true,
+    "body": "{\"@timestamp\":\"2027-01-01T20:33:37.682091Z\",\"ecs\":{\"version\":\"8.11.0\"},\"event\":{\"kind\":\"alert\",\"category\":[\"configuration\"],\"type\":[\"info\"],\"module\":\"remmap\",\"action\":\"remmap.scan\",\"severity\":3},\"rule\":{\"id\":\"PBH002\",\"name\":\"Command Execution During AI Package Installation\",\"category\":\"package_behavior\",\"reference\":\"https://remmap.com/tools#rule-pbh002\"},\"file\":{\"path\":\"package_behavior/commands.js\",\"line\":2},\"message\":\"Installation entry point 'install' has a behavioral signal: operating-system or downloaded command execution at install time.\",\"labels\":{\"remmap_scanner\":\"package_behavior\"},\"remmap\":{\"version\":\"0.28.4\",\"scanner\":\"package_behavior\",\"severity\":\"medium\",\"evidence\":\"\",\"remediation\":\"Replace installation-time command execution with packaged, prebuilt files and review any command that must remain.\",\"fingerprint\":\"f0688b236f814c58\",\"cwe\":[\"CWE-78\",\"CWE-94\"],\"owasp_agentic\":[\"ASI04\"],\"owasp_mcp\":[],\"mitre_atlas\":[]}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_PBH002_PackageInstallCommandExecution",
+    "expected": true,
+    "body": "{\"timestamp\":\"2027-01-01T20:33:38Z\",\"sourcetype\":\"remmap:sarif\",\"scanner_vendor\":\"RemMap\",\"scanner_tool\":\"RemMap\",\"scanner_version\":\"0.28.4\",\"rule_id\":\"PBH002\",\"rule_name\":\"PBH002\",\"severity\":\"medium\",\"sarif_level\":\"warning\",\"file_path\":\"package_behavior/commands.js\",\"line\":2,\"message\":\"Command Execution During AI Package Installation: Installation entry point 'install' has a behavioral signal: operating-system or downloaded command execution at install time.\"}",
+    "response": null
+  },
+  {
+    "notice": "Agent_PBH002_PackageInstallCommandExecution",
+    "expected": true,
+    "body": "{\"@timestamp\":\"2027-01-01T20:33:38Z\",\"event\":{\"kind\":\"alert\",\"category\":[\"vulnerability\"],\"type\":[\"info\"],\"module\":\"remmap_ai_security\",\"dataset\":\"remmap_ai_security.sarif_findings\",\"severity\":50},\"rule\":{\"id\":\"PBH002\",\"name\":\"PBH002\",\"ruleset\":\"RemMap\",\"category\":\"ai-security\"},\"vulnerability\":{\"severity\":\"medium\",\"description\":\"Command Execution During AI Package Installation: Installation entry point 'install' has a behavioral signal: operating-system or downloaded command execution at install time.\",\"scanner\":{\"vendor\":\"RemMap\"}},\"file\":{\"path\":\"package_behavior/commands.js\"},\"remmap\":{\"sarif\":{\"line\":2,\"tool_version\":\"0.28.4\"}}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_PBH002_PackageInstallCommandExecution",
+    "expected": true,
+    "body": "{}",
+    "response": "{\"rule_id\":\"PBH002\",\"scanner\":\"package_behavior\",\"title\":\"Command Execution During AI Package Installation\",\"message\":\"Installation entry point 'install' has a behavioral signal: operating-system or downloaded command execution at install time.\",\"severity\":\"medium\",\"target\":\"package_behavior/commands.js\",\"line\":2,\"evidence\":\"\",\"remediation\":\"Replace installation-time command execution with packaged, prebuilt files and review any command that must remain.\",\"cwe\":[\"CWE-78\",\"CWE-94\"],\"owasp_agentic\":[\"ASI04\"],\"owasp_mcp\":[],\"mitre_atlas\":[],\"eu_ai_act\":[],\"help_uri\":\"https://remmap.com/tools#rule-pbh002\",\"metadata\":{\"install_hook\":\"install\"}}"
+  },
+  {
+    "notice": "Agent_PBH002_PackageInstallCommandExecution",
+    "expected": false,
+    "body": "{\"rule_id\":\"MCP029\",\"scanner\":\"mcp\",\"title\":\"HTTP MCP Server Bound to All Network Interfaces Without Auth or Host/Origin Validation\",\"message\":\"An HTTP, SSE, or Streamable HTTP MCP server listens on every network interface (0.0.0.0, ::, an empty host, or a default of all interfaces) and either requires no authentication or does not validate Host/Origin headers, exposing agent tools to the network and to DNS rebinding.\",\"severity\":\"high\",\"target\":\"agent.py\",\"line\":1,\"evidence\":\"\",\"remediation\":\"\",\"cwe\":[\"CWE-1327\",\"CWE-306\"],\"owasp_agentic\":[\"ASI02\",\"ASI04\"],\"owasp_mcp\":[\"MCP07\"],\"mitre_atlas\":[],\"eu_ai_act\":[\"Art. 14\",\"Art. 15\"],\"help_uri\":\"https://remmap.com/tools#rule-mcp029\",\"metadata\":{}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_PBH002_PackageInstallCommandExecution",
+    "expected": false,
+    "body": "{\"rule_id\":\"PBH002\",\"scanner\":\"package_behavior\",\"title\":\"Command Execution During AI Package Installation\",\"message\":\"Installation entry point 'install' has a behavioral signal: operating-system or downloaded command execution at install time.\",\"severity\":\"medium\",\"target\":\"package_behavior/commands.js\",\"line\":2,\"evidence\":\"\",\"remediation\":\"Replace installation-time command execution with packaged, prebuilt files and review any command that must remain.\",\"cwe\":[\"CWE-78\",\"CWE-94\"],\"owasp_agentic\":[\"ASI04\"],\"owasp_mcp\":[],\"mitre_atlas\":[],\"eu_ai_act\":[],\"help_uri\":\"https://remmap.com/tools#rule-pbh002\",\"metadata\":{\"install_hook\":\"install\",\"baselined\":true}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_PBH002_PackageInstallCommandExecution",
+    "expected": false,
+    "body": "{\"rule\":{\"id\":\"PBH002\"},\"event\":{\"module\":\"other\"}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_PBH003_PackageInstallEncodedPayload",
+    "expected": true,
+    "body": "{\"rule_id\":\"PBH003\",\"scanner\":\"package_behavior\",\"title\":\"Encoded Payload During AI Package Installation\",\"message\":\"Installation entry point 'postinstall' has a behavioral signal: encoded or obfuscated payload handling at install time.\",\"severity\":\"high\",\"target\":\"package_behavior/encoded.js\",\"line\":1,\"evidence\":\"\",\"remediation\":\"Remove the encoded payload and use readable installation code that can be reviewed before installation.\",\"cwe\":[\"CWE-506\",\"CWE-511\"],\"owasp_agentic\":[\"ASI04\"],\"owasp_mcp\":[],\"mitre_atlas\":[],\"eu_ai_act\":[],\"help_uri\":\"https://remmap.com/tools#rule-pbh003\",\"metadata\":{\"install_hook\":\"postinstall\"}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_PBH003_PackageInstallEncodedPayload",
+    "expected": true,
+    "body": "{\"class_uid\":2001,\"class_name\":\"Security Finding\",\"category_uid\":2,\"category_name\":\"Findings\",\"activity_id\":1,\"activity_name\":\"Create\",\"type_uid\":200101,\"type_name\":\"Security Finding: Create\",\"severity_id\":4,\"severity\":\"High\",\"status_id\":1,\"status\":\"New\",\"time\":1798835617262,\"time_dt\":\"2027-01-01T20:33:37.262Z\",\"metadata\":{\"version\":\"1.3.0\",\"uid\":\"222d7b4382ed53264a042124fb3f31b1\",\"product\":{\"name\":\"RemMap\",\"vendor_name\":\"RemMap\",\"version\":\"0.28.4\",\"uid\":\"remmap\"}},\"analytic\":{\"name\":\"PBH003\",\"uid\":\"PBH003\",\"type_id\":1,\"type\":\"Rule\",\"category\":\"package_behavior\"},\"finding\":{\"uid\":\"222d7b4382ed53264a042124fb3f31b1\",\"title\":\"Encoded Payload During AI Package Installation\",\"desc\":\"Installation entry point 'postinstall' has a behavioral signal: encoded or obfuscated payload handling at install time.\",\"src_url\":\"https://remmap.com/tools#rule-pbh003\",\"types\":[\"OWASP Agentic Top 10: ASI04\",\"CWE-506\",\"CWE-511\"]},\"resources\":[{\"name\":\"package_behavior/encoded.js\",\"uid\":\"package_behavior/encoded.js:1\",\"type\":\"package_behavior\"}],\"remediation\":{\"desc\":\"Remove the encoded payload and use readable installation code that can be reviewed before installation.\"},\"unmapped\":{\"scanner\":\"package_behavior\",\"line\":1,\"evidence\":\"\",\"cwe\":[\"CWE-506\",\"CWE-511\"],\"owasp_agentic\":[\"ASI04\"],\"owasp_mcp\":[]}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_PBH003_PackageInstallEncodedPayload",
+    "expected": true,
+    "body": "{\"@timestamp\":\"2027-01-01T20:33:37.682091Z\",\"ecs\":{\"version\":\"8.11.0\"},\"event\":{\"kind\":\"alert\",\"category\":[\"configuration\"],\"type\":[\"info\"],\"module\":\"remmap\",\"action\":\"remmap.scan\",\"severity\":4},\"rule\":{\"id\":\"PBH003\",\"name\":\"Encoded Payload During AI Package Installation\",\"category\":\"package_behavior\",\"reference\":\"https://remmap.com/tools#rule-pbh003\"},\"file\":{\"path\":\"package_behavior/encoded.js\",\"line\":1},\"message\":\"Installation entry point 'postinstall' has a behavioral signal: encoded or obfuscated payload handling at install time.\",\"labels\":{\"remmap_scanner\":\"package_behavior\"},\"remmap\":{\"version\":\"0.28.4\",\"scanner\":\"package_behavior\",\"severity\":\"high\",\"evidence\":\"\",\"remediation\":\"Remove the encoded payload and use readable installation code that can be reviewed before installation.\",\"fingerprint\":\"9bcb6a39ad636a6b\",\"cwe\":[\"CWE-506\",\"CWE-511\"],\"owasp_agentic\":[\"ASI04\"],\"owasp_mcp\":[],\"mitre_atlas\":[]}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_PBH003_PackageInstallEncodedPayload",
+    "expected": true,
+    "body": "{\"timestamp\":\"2027-01-01T20:33:38Z\",\"sourcetype\":\"remmap:sarif\",\"scanner_vendor\":\"RemMap\",\"scanner_tool\":\"RemMap\",\"scanner_version\":\"0.28.4\",\"rule_id\":\"PBH003\",\"rule_name\":\"PBH003\",\"severity\":\"high\",\"sarif_level\":\"error\",\"file_path\":\"package_behavior/encoded.js\",\"line\":1,\"message\":\"Encoded Payload During AI Package Installation: Installation entry point 'postinstall' has a behavioral signal: encoded or obfuscated payload handling at install time.\"}",
+    "response": null
+  },
+  {
+    "notice": "Agent_PBH003_PackageInstallEncodedPayload",
+    "expected": true,
+    "body": "{\"@timestamp\":\"2027-01-01T20:33:38Z\",\"event\":{\"kind\":\"alert\",\"category\":[\"vulnerability\"],\"type\":[\"info\"],\"module\":\"remmap_ai_security\",\"dataset\":\"remmap_ai_security.sarif_findings\",\"severity\":80},\"rule\":{\"id\":\"PBH003\",\"name\":\"PBH003\",\"ruleset\":\"RemMap\",\"category\":\"ai-security\"},\"vulnerability\":{\"severity\":\"high\",\"description\":\"Encoded Payload During AI Package Installation: Installation entry point 'postinstall' has a behavioral signal: encoded or obfuscated payload handling at install time.\",\"scanner\":{\"vendor\":\"RemMap\"}},\"file\":{\"path\":\"package_behavior/encoded.js\"},\"remmap\":{\"sarif\":{\"line\":1,\"tool_version\":\"0.28.4\"}}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_PBH003_PackageInstallEncodedPayload",
+    "expected": true,
+    "body": "{}",
+    "response": "{\"rule_id\":\"PBH003\",\"scanner\":\"package_behavior\",\"title\":\"Encoded Payload During AI Package Installation\",\"message\":\"Installation entry point 'postinstall' has a behavioral signal: encoded or obfuscated payload handling at install time.\",\"severity\":\"high\",\"target\":\"package_behavior/encoded.js\",\"line\":1,\"evidence\":\"\",\"remediation\":\"Remove the encoded payload and use readable installation code that can be reviewed before installation.\",\"cwe\":[\"CWE-506\",\"CWE-511\"],\"owasp_agentic\":[\"ASI04\"],\"owasp_mcp\":[],\"mitre_atlas\":[],\"eu_ai_act\":[],\"help_uri\":\"https://remmap.com/tools#rule-pbh003\",\"metadata\":{\"install_hook\":\"postinstall\"}}"
+  },
+  {
+    "notice": "Agent_PBH003_PackageInstallEncodedPayload",
+    "expected": false,
+    "body": "{\"rule_id\":\"MCP029\",\"scanner\":\"mcp\",\"title\":\"HTTP MCP Server Bound to All Network Interfaces Without Auth or Host/Origin Validation\",\"message\":\"An HTTP, SSE, or Streamable HTTP MCP server listens on every network interface (0.0.0.0, ::, an empty host, or a default of all interfaces) and either requires no authentication or does not validate Host/Origin headers, exposing agent tools to the network and to DNS rebinding.\",\"severity\":\"high\",\"target\":\"agent.py\",\"line\":1,\"evidence\":\"\",\"remediation\":\"\",\"cwe\":[\"CWE-1327\",\"CWE-306\"],\"owasp_agentic\":[\"ASI02\",\"ASI04\"],\"owasp_mcp\":[\"MCP07\"],\"mitre_atlas\":[],\"eu_ai_act\":[\"Art. 14\",\"Art. 15\"],\"help_uri\":\"https://remmap.com/tools#rule-mcp029\",\"metadata\":{}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_PBH003_PackageInstallEncodedPayload",
+    "expected": false,
+    "body": "{\"rule_id\":\"PBH003\",\"scanner\":\"package_behavior\",\"title\":\"Encoded Payload During AI Package Installation\",\"message\":\"Installation entry point 'postinstall' has a behavioral signal: encoded or obfuscated payload handling at install time.\",\"severity\":\"high\",\"target\":\"package_behavior/encoded.js\",\"line\":1,\"evidence\":\"\",\"remediation\":\"Remove the encoded payload and use readable installation code that can be reviewed before installation.\",\"cwe\":[\"CWE-506\",\"CWE-511\"],\"owasp_agentic\":[\"ASI04\"],\"owasp_mcp\":[],\"mitre_atlas\":[],\"eu_ai_act\":[],\"help_uri\":\"https://remmap.com/tools#rule-pbh003\",\"metadata\":{\"install_hook\":\"postinstall\",\"baselined\":true}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_PBH003_PackageInstallEncodedPayload",
+    "expected": false,
+    "body": "{\"rule\":{\"id\":\"PBH003\"},\"event\":{\"module\":\"other\"}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_PBH004_PackageInstallCredentialCollection",
+    "expected": true,
+    "body": "{\"rule_id\":\"PBH004\",\"scanner\":\"package_behavior\",\"title\":\"Credential or Environment Collection During AI Package Installation\",\"message\":\"Installation entry point 'postinstall' has a behavioral signal: access to credentials or bulk environment data at install time.\",\"severity\":\"high\",\"target\":\"package_behavior/collect.js\",\"line\":2,\"evidence\":\"\",\"remediation\":\"Stop the installation, remove the package, and rotate any credentials exposed to its installation scripts.\",\"cwe\":[\"CWE-522\",\"CWE-200\"],\"owasp_agentic\":[\"ASI04\"],\"owasp_mcp\":[],\"mitre_atlas\":[],\"eu_ai_act\":[],\"help_uri\":\"https://remmap.com/tools#rule-pbh004\",\"metadata\":{\"install_hook\":\"postinstall\"}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_PBH004_PackageInstallCredentialCollection",
+    "expected": true,
+    "body": "{\"class_uid\":2001,\"class_name\":\"Security Finding\",\"category_uid\":2,\"category_name\":\"Findings\",\"activity_id\":1,\"activity_name\":\"Create\",\"type_uid\":200101,\"type_name\":\"Security Finding: Create\",\"severity_id\":4,\"severity\":\"High\",\"status_id\":1,\"status\":\"New\",\"time\":1798835617262,\"time_dt\":\"2027-01-01T20:33:37.262Z\",\"metadata\":{\"version\":\"1.3.0\",\"uid\":\"c08cfd5eb04f0a57b00d378dfc36e1a0\",\"product\":{\"name\":\"RemMap\",\"vendor_name\":\"RemMap\",\"version\":\"0.28.4\",\"uid\":\"remmap\"}},\"analytic\":{\"name\":\"PBH004\",\"uid\":\"PBH004\",\"type_id\":1,\"type\":\"Rule\",\"category\":\"package_behavior\"},\"finding\":{\"uid\":\"c08cfd5eb04f0a57b00d378dfc36e1a0\",\"title\":\"Credential or Environment Collection During AI Package Installation\",\"desc\":\"Installation entry point 'postinstall' has a behavioral signal: access to credentials or bulk environment data at install time.\",\"src_url\":\"https://remmap.com/tools#rule-pbh004\",\"types\":[\"OWASP Agentic Top 10: ASI04\",\"CWE-522\",\"CWE-200\"]},\"resources\":[{\"name\":\"package_behavior/collect.js\",\"uid\":\"package_behavior/collect.js:2\",\"type\":\"package_behavior\"}],\"remediation\":{\"desc\":\"Stop the installation, remove the package, and rotate any credentials exposed to its installation scripts.\"},\"unmapped\":{\"scanner\":\"package_behavior\",\"line\":2,\"evidence\":\"\",\"cwe\":[\"CWE-522\",\"CWE-200\"],\"owasp_agentic\":[\"ASI04\"],\"owasp_mcp\":[]}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_PBH004_PackageInstallCredentialCollection",
+    "expected": true,
+    "body": "{\"@timestamp\":\"2027-01-01T20:33:37.682091Z\",\"ecs\":{\"version\":\"8.11.0\"},\"event\":{\"kind\":\"alert\",\"category\":[\"configuration\"],\"type\":[\"info\"],\"module\":\"remmap\",\"action\":\"remmap.scan\",\"severity\":4},\"rule\":{\"id\":\"PBH004\",\"name\":\"Credential or Environment Collection During AI Package Installation\",\"category\":\"package_behavior\",\"reference\":\"https://remmap.com/tools#rule-pbh004\"},\"file\":{\"path\":\"package_behavior/collect.js\",\"line\":2},\"message\":\"Installation entry point 'postinstall' has a behavioral signal: access to credentials or bulk environment data at install time.\",\"labels\":{\"remmap_scanner\":\"package_behavior\"},\"remmap\":{\"version\":\"0.28.4\",\"scanner\":\"package_behavior\",\"severity\":\"high\",\"evidence\":\"\",\"remediation\":\"Stop the installation, remove the package, and rotate any credentials exposed to its installation scripts.\",\"fingerprint\":\"a0fa3d1a6cfd6a22\",\"cwe\":[\"CWE-522\",\"CWE-200\"],\"owasp_agentic\":[\"ASI04\"],\"owasp_mcp\":[],\"mitre_atlas\":[]}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_PBH004_PackageInstallCredentialCollection",
+    "expected": true,
+    "body": "{\"timestamp\":\"2027-01-01T20:33:38Z\",\"sourcetype\":\"remmap:sarif\",\"scanner_vendor\":\"RemMap\",\"scanner_tool\":\"RemMap\",\"scanner_version\":\"0.28.4\",\"rule_id\":\"PBH004\",\"rule_name\":\"PBH004\",\"severity\":\"high\",\"sarif_level\":\"error\",\"file_path\":\"package_behavior/collect.js\",\"line\":2,\"message\":\"Credential or Environment Collection During AI Package Installation: Installation entry point 'postinstall' has a behavioral signal: access to credentials or bulk environment data at install time.\"}",
+    "response": null
+  },
+  {
+    "notice": "Agent_PBH004_PackageInstallCredentialCollection",
+    "expected": true,
+    "body": "{\"@timestamp\":\"2027-01-01T20:33:38Z\",\"event\":{\"kind\":\"alert\",\"category\":[\"vulnerability\"],\"type\":[\"info\"],\"module\":\"remmap_ai_security\",\"dataset\":\"remmap_ai_security.sarif_findings\",\"severity\":80},\"rule\":{\"id\":\"PBH004\",\"name\":\"PBH004\",\"ruleset\":\"RemMap\",\"category\":\"ai-security\"},\"vulnerability\":{\"severity\":\"high\",\"description\":\"Credential or Environment Collection During AI Package Installation: Installation entry point 'postinstall' has a behavioral signal: access to credentials or bulk environment data at install time.\",\"scanner\":{\"vendor\":\"RemMap\"}},\"file\":{\"path\":\"package_behavior/collect.js\"},\"remmap\":{\"sarif\":{\"line\":2,\"tool_version\":\"0.28.4\"}}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_PBH004_PackageInstallCredentialCollection",
+    "expected": true,
+    "body": "{}",
+    "response": "{\"rule_id\":\"PBH004\",\"scanner\":\"package_behavior\",\"title\":\"Credential or Environment Collection During AI Package Installation\",\"message\":\"Installation entry point 'postinstall' has a behavioral signal: access to credentials or bulk environment data at install time.\",\"severity\":\"high\",\"target\":\"package_behavior/collect.js\",\"line\":2,\"evidence\":\"\",\"remediation\":\"Stop the installation, remove the package, and rotate any credentials exposed to its installation scripts.\",\"cwe\":[\"CWE-522\",\"CWE-200\"],\"owasp_agentic\":[\"ASI04\"],\"owasp_mcp\":[],\"mitre_atlas\":[],\"eu_ai_act\":[],\"help_uri\":\"https://remmap.com/tools#rule-pbh004\",\"metadata\":{\"install_hook\":\"postinstall\"}}"
+  },
+  {
+    "notice": "Agent_PBH004_PackageInstallCredentialCollection",
+    "expected": false,
+    "body": "{\"rule_id\":\"MCP029\",\"scanner\":\"mcp\",\"title\":\"HTTP MCP Server Bound to All Network Interfaces Without Auth or Host/Origin Validation\",\"message\":\"An HTTP, SSE, or Streamable HTTP MCP server listens on every network interface (0.0.0.0, ::, an empty host, or a default of all interfaces) and either requires no authentication or does not validate Host/Origin headers, exposing agent tools to the network and to DNS rebinding.\",\"severity\":\"high\",\"target\":\"agent.py\",\"line\":1,\"evidence\":\"\",\"remediation\":\"\",\"cwe\":[\"CWE-1327\",\"CWE-306\"],\"owasp_agentic\":[\"ASI02\",\"ASI04\"],\"owasp_mcp\":[\"MCP07\"],\"mitre_atlas\":[],\"eu_ai_act\":[\"Art. 14\",\"Art. 15\"],\"help_uri\":\"https://remmap.com/tools#rule-mcp029\",\"metadata\":{}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_PBH004_PackageInstallCredentialCollection",
+    "expected": false,
+    "body": "{\"rule_id\":\"PBH004\",\"scanner\":\"package_behavior\",\"title\":\"Credential or Environment Collection During AI Package Installation\",\"message\":\"Installation entry point 'postinstall' has a behavioral signal: access to credentials or bulk environment data at install time.\",\"severity\":\"high\",\"target\":\"package_behavior/collect.js\",\"line\":2,\"evidence\":\"\",\"remediation\":\"Stop the installation, remove the package, and rotate any credentials exposed to its installation scripts.\",\"cwe\":[\"CWE-522\",\"CWE-200\"],\"owasp_agentic\":[\"ASI04\"],\"owasp_mcp\":[],\"mitre_atlas\":[],\"eu_ai_act\":[],\"help_uri\":\"https://remmap.com/tools#rule-pbh004\",\"metadata\":{\"install_hook\":\"postinstall\",\"baselined\":true}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_PBH004_PackageInstallCredentialCollection",
+    "expected": false,
+    "body": "{\"rule\":{\"id\":\"PBH004\"},\"event\":{\"module\":\"other\"}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_PBH005_PackageInstallBinaryDownload",
+    "expected": true,
+    "body": "{\"rule_id\":\"PBH005\",\"scanner\":\"package_behavior\",\"title\":\"Binary Download During AI Package Installation\",\"message\":\"Installation entry point 'postinstall' has a behavioral signal: download of a binary or archive at install time.\",\"severity\":\"medium\",\"target\":\"package_behavior/binary.js\",\"line\":1,\"evidence\":\"\",\"remediation\":\"Use platform-specific package artifacts with verified integrity, or download optional binaries only through an explicit user action.\",\"cwe\":[\"CWE-494\",\"CWE-829\"],\"owasp_agentic\":[\"ASI04\"],\"owasp_mcp\":[],\"mitre_atlas\":[],\"eu_ai_act\":[],\"help_uri\":\"https://remmap.com/tools#rule-pbh005\",\"metadata\":{\"install_hook\":\"postinstall\"}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_PBH005_PackageInstallBinaryDownload",
+    "expected": true,
+    "body": "{\"class_uid\":2001,\"class_name\":\"Security Finding\",\"category_uid\":2,\"category_name\":\"Findings\",\"activity_id\":1,\"activity_name\":\"Create\",\"type_uid\":200101,\"type_name\":\"Security Finding: Create\",\"severity_id\":3,\"severity\":\"Medium\",\"status_id\":1,\"status\":\"New\",\"time\":1798835617262,\"time_dt\":\"2027-01-01T20:33:37.262Z\",\"metadata\":{\"version\":\"1.3.0\",\"uid\":\"30a018a4161c7ade914ee65ee92957ea\",\"product\":{\"name\":\"RemMap\",\"vendor_name\":\"RemMap\",\"version\":\"0.28.4\",\"uid\":\"remmap\"}},\"analytic\":{\"name\":\"PBH005\",\"uid\":\"PBH005\",\"type_id\":1,\"type\":\"Rule\",\"category\":\"package_behavior\"},\"finding\":{\"uid\":\"30a018a4161c7ade914ee65ee92957ea\",\"title\":\"Binary Download During AI Package Installation\",\"desc\":\"Installation entry point 'postinstall' has a behavioral signal: download of a binary or archive at install time.\",\"src_url\":\"https://remmap.com/tools#rule-pbh005\",\"types\":[\"OWASP Agentic Top 10: ASI04\",\"CWE-494\",\"CWE-829\"]},\"resources\":[{\"name\":\"package_behavior/binary.js\",\"uid\":\"package_behavior/binary.js:1\",\"type\":\"package_behavior\"}],\"remediation\":{\"desc\":\"Use platform-specific package artifacts with verified integrity, or download optional binaries only through an explicit user action.\"},\"unmapped\":{\"scanner\":\"package_behavior\",\"line\":1,\"evidence\":\"\",\"cwe\":[\"CWE-494\",\"CWE-829\"],\"owasp_agentic\":[\"ASI04\"],\"owasp_mcp\":[]}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_PBH005_PackageInstallBinaryDownload",
+    "expected": true,
+    "body": "{\"@timestamp\":\"2027-01-01T20:33:37.682091Z\",\"ecs\":{\"version\":\"8.11.0\"},\"event\":{\"kind\":\"alert\",\"category\":[\"configuration\"],\"type\":[\"info\"],\"module\":\"remmap\",\"action\":\"remmap.scan\",\"severity\":3},\"rule\":{\"id\":\"PBH005\",\"name\":\"Binary Download During AI Package Installation\",\"category\":\"package_behavior\",\"reference\":\"https://remmap.com/tools#rule-pbh005\"},\"file\":{\"path\":\"package_behavior/binary.js\",\"line\":1},\"message\":\"Installation entry point 'postinstall' has a behavioral signal: download of a binary or archive at install time.\",\"labels\":{\"remmap_scanner\":\"package_behavior\"},\"remmap\":{\"version\":\"0.28.4\",\"scanner\":\"package_behavior\",\"severity\":\"medium\",\"evidence\":\"\",\"remediation\":\"Use platform-specific package artifacts with verified integrity, or download optional binaries only through an explicit user action.\",\"fingerprint\":\"d24c52d6a3173873\",\"cwe\":[\"CWE-494\",\"CWE-829\"],\"owasp_agentic\":[\"ASI04\"],\"owasp_mcp\":[],\"mitre_atlas\":[]}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_PBH005_PackageInstallBinaryDownload",
+    "expected": true,
+    "body": "{\"timestamp\":\"2027-01-01T20:33:38Z\",\"sourcetype\":\"remmap:sarif\",\"scanner_vendor\":\"RemMap\",\"scanner_tool\":\"RemMap\",\"scanner_version\":\"0.28.4\",\"rule_id\":\"PBH005\",\"rule_name\":\"PBH005\",\"severity\":\"medium\",\"sarif_level\":\"warning\",\"file_path\":\"package_behavior/binary.js\",\"line\":1,\"message\":\"Binary Download During AI Package Installation: Installation entry point 'postinstall' has a behavioral signal: download of a binary or archive at install time.\"}",
+    "response": null
+  },
+  {
+    "notice": "Agent_PBH005_PackageInstallBinaryDownload",
+    "expected": true,
+    "body": "{\"@timestamp\":\"2027-01-01T20:33:38Z\",\"event\":{\"kind\":\"alert\",\"category\":[\"vulnerability\"],\"type\":[\"info\"],\"module\":\"remmap_ai_security\",\"dataset\":\"remmap_ai_security.sarif_findings\",\"severity\":50},\"rule\":{\"id\":\"PBH005\",\"name\":\"PBH005\",\"ruleset\":\"RemMap\",\"category\":\"ai-security\"},\"vulnerability\":{\"severity\":\"medium\",\"description\":\"Binary Download During AI Package Installation: Installation entry point 'postinstall' has a behavioral signal: download of a binary or archive at install time.\",\"scanner\":{\"vendor\":\"RemMap\"}},\"file\":{\"path\":\"package_behavior/binary.js\"},\"remmap\":{\"sarif\":{\"line\":1,\"tool_version\":\"0.28.4\"}}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_PBH005_PackageInstallBinaryDownload",
+    "expected": true,
+    "body": "{}",
+    "response": "{\"rule_id\":\"PBH005\",\"scanner\":\"package_behavior\",\"title\":\"Binary Download During AI Package Installation\",\"message\":\"Installation entry point 'postinstall' has a behavioral signal: download of a binary or archive at install time.\",\"severity\":\"medium\",\"target\":\"package_behavior/binary.js\",\"line\":1,\"evidence\":\"\",\"remediation\":\"Use platform-specific package artifacts with verified integrity, or download optional binaries only through an explicit user action.\",\"cwe\":[\"CWE-494\",\"CWE-829\"],\"owasp_agentic\":[\"ASI04\"],\"owasp_mcp\":[],\"mitre_atlas\":[],\"eu_ai_act\":[],\"help_uri\":\"https://remmap.com/tools#rule-pbh005\",\"metadata\":{\"install_hook\":\"postinstall\"}}"
+  },
+  {
+    "notice": "Agent_PBH005_PackageInstallBinaryDownload",
+    "expected": false,
+    "body": "{\"rule_id\":\"MCP029\",\"scanner\":\"mcp\",\"title\":\"HTTP MCP Server Bound to All Network Interfaces Without Auth or Host/Origin Validation\",\"message\":\"An HTTP, SSE, or Streamable HTTP MCP server listens on every network interface (0.0.0.0, ::, an empty host, or a default of all interfaces) and either requires no authentication or does not validate Host/Origin headers, exposing agent tools to the network and to DNS rebinding.\",\"severity\":\"high\",\"target\":\"agent.py\",\"line\":1,\"evidence\":\"\",\"remediation\":\"\",\"cwe\":[\"CWE-1327\",\"CWE-306\"],\"owasp_agentic\":[\"ASI02\",\"ASI04\"],\"owasp_mcp\":[\"MCP07\"],\"mitre_atlas\":[],\"eu_ai_act\":[\"Art. 14\",\"Art. 15\"],\"help_uri\":\"https://remmap.com/tools#rule-mcp029\",\"metadata\":{}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_PBH005_PackageInstallBinaryDownload",
+    "expected": false,
+    "body": "{\"rule_id\":\"PBH005\",\"scanner\":\"package_behavior\",\"title\":\"Binary Download During AI Package Installation\",\"message\":\"Installation entry point 'postinstall' has a behavioral signal: download of a binary or archive at install time.\",\"severity\":\"medium\",\"target\":\"package_behavior/binary.js\",\"line\":1,\"evidence\":\"\",\"remediation\":\"Use platform-specific package artifacts with verified integrity, or download optional binaries only through an explicit user action.\",\"cwe\":[\"CWE-494\",\"CWE-829\"],\"owasp_agentic\":[\"ASI04\"],\"owasp_mcp\":[],\"mitre_atlas\":[],\"eu_ai_act\":[],\"help_uri\":\"https://remmap.com/tools#rule-pbh005\",\"metadata\":{\"install_hook\":\"postinstall\",\"baselined\":true}}",
+    "response": null
+  },
+  {
+    "notice": "Agent_PBH005_PackageInstallBinaryDownload",
+    "expected": false,
+    "body": "{\"rule\":{\"id\":\"PBH005\"},\"event\":{\"module\":\"other\"}}",
+    "response": null
+  }
+]
