@@ -18,3 +18,4 @@
 @load ./cost-anomaly-findings
 @load ./session-content-findings
 @load ./tool-drift-findings
+@load ./agent-behavior-cache-findings

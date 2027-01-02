@@ -2775,6 +2775,350 @@
           "url": "https://attack.mitre.org/techniques/T1565/001/"
         }
       ]
+    },
+    {
+      "detection": "Agent_BHV001_BehaviorUnexpectedTool",
+      "title": "RemMap::Agent_BHV001_BehaviorUnexpectedTool",
+      "mitre_atlas": [
+        {
+          "id": "AML.T0053",
+          "name": "AI Agent Tool Invocation",
+          "url": "https://atlas.mitre.org/techniques/AML.T0053"
+        }
+      ],
+      "mitre_attack": [
+        {
+          "id": "T1059",
+          "name": "Command and Scripting Interpreter",
+          "url": "https://attack.mitre.org/techniques/T1059/"
+        }
+      ]
+    },
+    {
+      "detection": "Agent_BHV002_BehaviorUnexpectedDestination",
+      "title": "RemMap::Agent_BHV002_BehaviorUnexpectedDestination",
+      "mitre_atlas": [
+        {
+          "id": "AML.T0086",
+          "name": "Exfiltration via AI Agent Tool Invocation",
+          "url": "https://atlas.mitre.org/techniques/AML.T0086"
+        }
+      ],
+      "mitre_attack": [
+        {
+          "id": "T1567",
+          "name": "Exfiltration Over Web Service",
+          "url": "https://attack.mitre.org/techniques/T1567/"
+        }
+      ]
+    },
+    {
+      "detection": "Agent_BHV003_BehaviorUnexpectedWrite",
+      "title": "RemMap::Agent_BHV003_BehaviorUnexpectedWrite",
+      "mitre_atlas": [
+        {
+          "id": "AML.T0053",
+          "name": "AI Agent Tool Invocation",
+          "url": "https://atlas.mitre.org/techniques/AML.T0053"
+        }
+      ],
+      "mitre_attack": [
+        {
+          "id": "T1565.001",
+          "name": "Stored Data Manipulation",
+          "url": "https://attack.mitre.org/techniques/T1565/001/"
+        }
+      ]
+    },
+    {
+      "detection": "Agent_BHV004_BehaviorExcessiveToolCalls",
+      "title": "RemMap::Agent_BHV004_BehaviorExcessiveToolCalls",
+      "mitre_atlas": [
+        {
+          "id": "AML.T0034.002",
+          "name": "Agentic Resource Consumption",
+          "url": "https://atlas.mitre.org/techniques/AML.T0034.002"
+        }
+      ],
+      "mitre_attack": [
+        {
+          "id": "T1499",
+          "name": "Endpoint Denial of Service",
+          "url": "https://attack.mitre.org/techniques/T1499/"
+        }
+      ]
+    },
+    {
+      "detection": "Agent_SMC002_SemanticCacheUnsafeThreshold",
+      "title": "RemMap::Agent_SMC002_SemanticCacheUnsafeThreshold",
+      "mitre_atlas": [
+        {
+          "id": "AML.T0080",
+          "name": "AI Agent Context Poisoning",
+          "url": "https://atlas.mitre.org/techniques/AML.T0080"
+        }
+      ],
+      "mitre_attack": [
+        {
+          "id": "T1565.001",
+          "name": "Stored Data Manipulation",
+          "url": "https://attack.mitre.org/techniques/T1565/001/"
+        }
+      ]
+    },
+    {
+      "detection": "Agent_SMC003_CacheMissingIsolation",
+      "title": "RemMap::Agent_SMC003_CacheMissingIsolation",
+      "mitre_atlas": [
+        {
+          "id": "AML.T0085.002",
+          "name": "Conversation Context and Memory",
+          "url": "https://atlas.mitre.org/techniques/AML.T0085.002"
+        }
+      ],
+      "mitre_attack": [
+        {
+          "id": "T1213",
+          "name": "Data from Information Repositories",
+          "url": "https://attack.mitre.org/techniques/T1213/"
+        }
+      ]
+    },
+    {
+      "detection": "Agent_SMC004_CacheMissingExpiration",
+      "title": "RemMap::Agent_SMC004_CacheMissingExpiration",
+      "mitre_atlas": [
+        {
+          "id": "AML.T0080",
+          "name": "AI Agent Context Poisoning",
+          "url": "https://atlas.mitre.org/techniques/AML.T0080"
+        }
+      ],
+      "mitre_attack": [
+        {
+          "id": "T1565.001",
+          "name": "Stored Data Manipulation",
+          "url": "https://attack.mitre.org/techniques/T1565/001/"
+        }
+      ]
+    },
+    {
+      "detection": "Agent_SMC005_CacheStoresSecrets",
+      "title": "RemMap::Agent_SMC005_CacheStoresSecrets",
+      "mitre_atlas": [
+        {
+          "id": "AML.T0055",
+          "name": "Unsecured Credentials",
+          "url": "https://atlas.mitre.org/techniques/AML.T0055"
+        }
+      ],
+      "mitre_attack": [
+        {
+          "id": "T1552",
+          "name": "Unsecured Credentials",
+          "url": "https://attack.mitre.org/techniques/T1552/"
+        }
+      ]
+    },
+    {
+      "detection": "Agent_SMC006_CacheToolSideEffects",
+      "title": "RemMap::Agent_SMC006_CacheToolSideEffects",
+      "mitre_atlas": [
+        {
+          "id": "AML.T0053",
+          "name": "AI Agent Tool Invocation",
+          "url": "https://atlas.mitre.org/techniques/AML.T0053"
+        }
+      ],
+      "mitre_attack": [
+        {
+          "id": "T1059",
+          "name": "Command and Scripting Interpreter",
+          "url": "https://attack.mitre.org/techniques/T1059/"
+        }
+      ]
+    },
+    {
+      "detection": "Agent_HND001_HandoffMissingSignature",
+      "title": "RemMap::Agent_HND001_HandoffMissingSignature",
+      "mitre_atlas": [
+        {
+          "id": "AML.T0118.001",
+          "name": "Direct Agent Communication",
+          "url": "https://atlas.mitre.org/techniques/AML.T0118.001"
+        }
+      ],
+      "mitre_attack": [
+        {
+          "id": "T1565.002",
+          "name": "Transmitted Data Manipulation",
+          "url": "https://attack.mitre.org/techniques/T1565/002/"
+        }
+      ]
+    },
+    {
+      "detection": "Agent_HND002_HandoffUnverifiedSignature",
+      "title": "RemMap::Agent_HND002_HandoffUnverifiedSignature",
+      "mitre_atlas": [
+        {
+          "id": "AML.T0118.001",
+          "name": "Direct Agent Communication",
+          "url": "https://atlas.mitre.org/techniques/AML.T0118.001"
+        }
+      ],
+      "mitre_attack": [
+        {
+          "id": "T1565.002",
+          "name": "Transmitted Data Manipulation",
+          "url": "https://attack.mitre.org/techniques/T1565/002/"
+        }
+      ]
+    },
+    {
+      "detection": "Agent_HND003_HandoffMissingReplayProtection",
+      "title": "RemMap::Agent_HND003_HandoffMissingReplayProtection",
+      "mitre_atlas": [
+        {
+          "id": "AML.T0118.001",
+          "name": "Direct Agent Communication",
+          "url": "https://atlas.mitre.org/techniques/AML.T0118.001"
+        }
+      ],
+      "mitre_attack": [
+        {
+          "id": "T1565.002",
+          "name": "Transmitted Data Manipulation",
+          "url": "https://attack.mitre.org/techniques/T1565/002/"
+        }
+      ]
+    },
+    {
+      "detection": "Agent_HND004_HandoffAuditLogWithoutChain",
+      "title": "RemMap::Agent_HND004_HandoffAuditLogWithoutChain",
+      "mitre_atlas": [
+        {
+          "id": "AML.T0138",
+          "name": "Indicator Removal",
+          "url": "https://atlas.mitre.org/techniques/AML.T0138"
+        },
+        {
+          "id": "AML.T0154",
+          "name": "Tamper with AI Agent Monitoring",
+          "url": "https://atlas.mitre.org/techniques/AML.T0154"
+        }
+      ],
+      "mitre_attack": [
+        {
+          "id": "T1070",
+          "name": "Indicator Removal",
+          "url": "https://attack.mitre.org/techniques/T1070/"
+        }
+      ]
+    },
+    {
+      "detection": "Agent_HND005_SharedAgentStoreUnrestrictedWrite",
+      "title": "RemMap::Agent_HND005_SharedAgentStoreUnrestrictedWrite",
+      "mitre_atlas": [
+        {
+          "id": "AML.T0080.000",
+          "name": "Memory",
+          "url": "https://atlas.mitre.org/techniques/AML.T0080.000"
+        },
+        {
+          "id": "AML.T0118.000",
+          "name": "Communication via Shared Artifacts",
+          "url": "https://atlas.mitre.org/techniques/AML.T0118.000"
+        }
+      ],
+      "mitre_attack": [
+        {
+          "id": "T1565.001",
+          "name": "Stored Data Manipulation",
+          "url": "https://attack.mitre.org/techniques/T1565/001/"
+        }
+      ]
+    },
+    {
+      "detection": "Agent_SLF001_UnreviewedAgentSelfModification",
+      "title": "RemMap::Agent_SLF001_UnreviewedAgentSelfModification",
+      "mitre_atlas": [
+        {
+          "id": "AML.T0081",
+          "name": "Modify AI Agent Configuration",
+          "url": "https://atlas.mitre.org/techniques/AML.T0081"
+        }
+      ],
+      "mitre_attack": [
+        {
+          "id": "T1195.002",
+          "name": "Compromise Software Supply Chain",
+          "url": "https://attack.mitre.org/techniques/T1195/002/"
+        }
+      ]
+    },
+    {
+      "detection": "Agent_SLF002_UnboundedAgentSelfImprovement",
+      "title": "RemMap::Agent_SLF002_UnboundedAgentSelfImprovement",
+      "mitre_atlas": [
+        {
+          "id": "AML.T0034.002",
+          "name": "Agentic Resource Consumption",
+          "url": "https://atlas.mitre.org/techniques/AML.T0034.002"
+        }
+      ],
+      "mitre_attack": [
+        {
+          "id": "T1499",
+          "name": "Endpoint Denial of Service",
+          "url": "https://attack.mitre.org/techniques/T1499/"
+        }
+      ]
+    },
+    {
+      "detection": "Agent_SLF003_SelfGrantedPermissions",
+      "title": "RemMap::Agent_SLF003_SelfGrantedPermissions",
+      "mitre_atlas": [
+        {
+          "id": "AML.T0081",
+          "name": "Modify AI Agent Configuration",
+          "url": "https://atlas.mitre.org/techniques/AML.T0081"
+        },
+        {
+          "id": "AML.T0155",
+          "name": "Exploitation for Defense Impairment",
+          "url": "https://atlas.mitre.org/techniques/AML.T0155"
+        }
+      ],
+      "mitre_attack": [
+        {
+          "id": "T1098",
+          "name": "Account Manipulation",
+          "url": "https://attack.mitre.org/techniques/T1098/"
+        }
+      ]
+    },
+    {
+      "detection": "Agent_SLF004_AutomaticMergeAgentChanges",
+      "title": "RemMap::Agent_SLF004_AutomaticMergeAgentChanges",
+      "mitre_atlas": [
+        {
+          "id": "AML.T0081",
+          "name": "Modify AI Agent Configuration",
+          "url": "https://atlas.mitre.org/techniques/AML.T0081"
+        },
+        {
+          "id": "AML.T0119",
+          "name": "Exploit Automated Artifact Processing Pipeline",
+          "url": "https://atlas.mitre.org/techniques/AML.T0119"
+        }
+      ],
+      "mitre_attack": [
+        {
+          "id": "T1195.002",
+          "name": "Compromise Software Supply Chain",
+          "url": "https://attack.mitre.org/techniques/T1195/002/"
+        }
+      ]
     }
   ]
 }

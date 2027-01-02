@@ -390,9 +390,48 @@ The JSON report from `remmap mcp lock --check --format json` uses a different st
 
 The `scripts/tool-drift-findings.zeek` module reads forwarded audit events from unencrypted HTTP. Disable it with `redef RemMap::enable_tool_drift_findings_detection = F;` or exempt sources with `RemMap::tool_drift_findings_exempt_subnets`.
 
+## Agent Behavior, Cache Security, Governance, and Optimization
+
+| Detection | Source | Zeek notice |
+| --- | --- | --- |
+| Agent Uses Tool Outside Learned Behavior | [BHV001](https://github.com/remmapai/remmap/blob/main/docs/BEHAVIOR-BASELINE.md) | `RemMap::Agent_BHV001_BehaviorUnexpectedTool` |
+| Agent Contacts Destination Outside Learned Behavior | [BHV002](https://github.com/remmapai/remmap/blob/main/docs/BEHAVIOR-BASELINE.md) | `RemMap::Agent_BHV002_BehaviorUnexpectedDestination` |
+| Agent Write Action Outside Learned Behavior | [BHV003](https://github.com/remmapai/remmap/blob/main/docs/BEHAVIOR-BASELINE.md) | `RemMap::Agent_BHV003_BehaviorUnexpectedWrite` |
+| Agent Session Exceeds Learned Tool-Call Volume | [BHV004](https://github.com/remmapai/remmap/blob/main/docs/BEHAVIOR-BASELINE.md) | `RemMap::Agent_BHV004_BehaviorExcessiveToolCalls` |
+| Missing or Unsafe Semantic Cache Similarity Threshold | [SMC002](https://github.com/remmapai/remmap/blob/main/docs/SEMANTIC-CACHE.md) | `RemMap::Agent_SMC002_SemanticCacheUnsafeThreshold` |
+| LLM Cache Key Missing Context or Isolation Scope | [SMC003](https://github.com/remmapai/remmap/blob/main/docs/SEMANTIC-CACHE.md) | `RemMap::Agent_SMC003_CacheMissingIsolation` |
+| LLM Response Cache Without Expiration or Invalidation | [SMC004](https://github.com/remmapai/remmap/blob/main/docs/SEMANTIC-CACHE.md) | `RemMap::Agent_SMC004_CacheMissingExpiration` |
+| Secrets Stored in LLM Response Cache | [SMC005](https://github.com/remmapai/remmap/blob/main/docs/SEMANTIC-CACHE.md) | `RemMap::Agent_SMC005_CacheStoresSecrets` |
+| Tool Side Effects Stored in LLM Response Cache | [SMC006](https://github.com/remmapai/remmap/blob/main/docs/SEMANTIC-CACHE.md) | `RemMap::Agent_SMC006_CacheToolSideEffects` |
+| Agent Handoff or Shared Task Missing Signature | [HND001](https://github.com/remmapai/remmap/blob/main/docs/SIGNED-HANDOFFS.md) | `RemMap::Agent_HND001_HandoffMissingSignature` |
+| Unverified or Insecure Agent Handoff Signature | [HND002](https://github.com/remmapai/remmap/blob/main/docs/SIGNED-HANDOFFS.md) | `RemMap::Agent_HND002_HandoffUnverifiedSignature` |
+| Agent Handoff Missing Replay Protection | [HND003](https://github.com/remmapai/remmap/blob/main/docs/SIGNED-HANDOFFS.md) | `RemMap::Agent_HND003_HandoffMissingReplayProtection` |
+| Agent Audit Log or Ledger Without Hash Chaining | [HND004](https://github.com/remmapai/remmap/blob/main/docs/SIGNED-HANDOFFS.md) | `RemMap::Agent_HND004_HandoffAuditLogWithoutChain` |
+| Agent Memory or Handoff Store Writable by Any Agent | [HND005](https://github.com/remmapai/remmap/blob/main/docs/SIGNED-HANDOFFS.md) | `RemMap::Agent_HND005_SharedAgentStoreUnrestrictedWrite` |
+| Unreviewed Agent Self-Modification | [SLF001](https://github.com/remmapai/remmap/blob/main/docs/SELF-IMPROVEMENT.md) | `RemMap::Agent_SLF001_UnreviewedAgentSelfModification` |
+| Unbounded Agent Self-Improvement Loop | [SLF002](https://github.com/remmapai/remmap/blob/main/docs/SELF-IMPROVEMENT.md) | `RemMap::Agent_SLF002_UnboundedAgentSelfImprovement` |
+| Agent Can Grant Itself Permissions | [SLF003](https://github.com/remmapai/remmap/blob/main/docs/SELF-IMPROVEMENT.md) | `RemMap::Agent_SLF003_SelfGrantedPermissions` |
+| Automatic Merge of Self-Generated Agent Changes | [SLF004](https://github.com/remmapai/remmap/blob/main/docs/SELF-IMPROVEMENT.md) | `RemMap::Agent_SLF004_AutomaticMergeAgentChanges` |
+| Independent Agent Tool Calls Executed Serially | [TRJ001](https://github.com/remmapai/remmap/blob/main/docs/TRAJECTORY-ANALYSIS.md) | `RemMap::Agent_TRJ001_SerialIndependentToolCalls` |
+| Cumulative Agent Latency Concentrated in One Operation | [TRJ002](https://github.com/remmapai/remmap/blob/main/docs/TRAJECTORY-ANALYSIS.md) | `RemMap::Agent_TRJ002_ConcentratedAgentLatency` |
+| Repeated Agent Failures with a Shared Cause | [TRJ003](https://github.com/remmapai/remmap/blob/main/docs/TRAJECTORY-ANALYSIS.md) | `RemMap::Agent_TRJ003_RepeatedAgentFailures` |
+| Unhandled Tool Error Forwarded to a Model | [TRJ004](https://github.com/remmapai/remmap/blob/main/docs/TRAJECTORY-ANALYSIS.md) | `RemMap::Agent_TRJ004_ForwardedUnhandledToolError` |
+| Tail Latency in Repeated Agent Operations | [TRJ005](https://github.com/remmapai/remmap/blob/main/docs/TRAJECTORY-ANALYSIS.md) | `RemMap::Agent_TRJ005_TailLatency` |
+| Configured Agent Fallback Did Not Trigger | [TRJ006](https://github.com/remmapai/remmap/blob/main/docs/TRAJECTORY-ANALYSIS.md) | `RemMap::Agent_TRJ006_FallbackNotTriggered` |
+| Full File Delivered After a Small Change | [CTD001](https://github.com/remmapai/remmap/blob/main/docs/CONTEXT-DELIVERY.md) | `RemMap::Agent_CTD001_WholeFileAfterSmallChange` |
+| Unchanged File Repeatedly Delivered to Context | [CTD002](https://github.com/remmapai/remmap/blob/main/docs/CONTEXT-DELIVERY.md) | `RemMap::Agent_CTD002_RepeatedUnchangedFileContext` |
+| Large File Delivered for a Localized Task | [CTD003](https://github.com/remmapai/remmap/blob/main/docs/CONTEXT-DELIVERY.md) | `RemMap::Agent_CTD003_LargeFileForLocalizedTask` |
+| Coding Agent Configured to Always Deliver Whole Files | [CTD004](https://github.com/remmapai/remmap/blob/main/docs/CONTEXT-DELIVERY.md) | `RemMap::Agent_CTD004_ConfiguredWholeFileContext` |
+
+Forward individual findings as JSONL, OCSF, or ECS, one event per line, from `remmap scan traces/ --modules behavior-baseline,semantic-cache,signed-handoffs,self-improvement,trajectory-analysis,context-delivery --format jsonl`. These optional modules must be enabled explicitly. The behavior-baseline module requires a baseline learned from reviewed reference sessions; see its linked documentation.
+
+TRJ and CTD detections are low-severity optimization events and have no attack mappings. The security detections include MITRE ATT&CK and ATLAS mappings. All of these detections also match the corresponding Splunk and Elastic SARIF ingestion events and RemMap Zeek notices. Baselined findings are excluded. SMC001, an informational semantic-caching opportunity, is not treated as a security or monitoring alert.
+
+The `scripts/agent-behavior-cache-findings.zeek` module reads forwarded audit events from unencrypted HTTP. Disable it with `redef RemMap::enable_agent_behavior_cache_findings_detection = F;` or exempt sources with `RemMap::agent_behavior_cache_findings_exempt_subnets`.
+
 ## MITRE ATLAS and ATT&CK
 
-121 AI security detections are mapped to specific techniques in MITRE ATLAS 2026.12 and MITRE ATT&CK Enterprise 20.2. See the [searchable mapping table](mappings/README.md) or the [JSON catalog](mappings/mitre-mappings.json).
+139 AI security detections are mapped to specific techniques in MITRE ATLAS 2026.12 and MITRE ATT&CK Enterprise 20.2. See the [searchable mapping table](mappings/README.md) or the [JSON catalog](mappings/mitre-mappings.json).
 
 Notice type declarations document the corresponding MITRE ATLAS and ATT&CK identifiers.
 
