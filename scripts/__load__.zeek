@@ -16,3 +16,4 @@
 @load ./memory-identity-findings
 @load ./package-behavior-findings
 @load ./cost-anomaly-findings
+@load ./session-content-findings

@@ -4,6 +4,7 @@
 
 ### Added
 
+- Added detections for agent session chains and untrusted content (RTM011-RTM015, TRC038-TRC042), failed agent security evaluation gates, and AI advisories (CVE-2026-163973, CVE-2026-163756, CVE-2026-163791), with MITRE mappings and positive and negative fixtures.
 - Added detections for AI cost anomalies and uncontrolled spending (TRC032-TRC035, TRC037), with MITRE mappings and positive and negative fixtures.
 - Added detections for AI package installation behavior (PBH001-PBH005), with MITRE mappings and positive and negative fixtures.
 - Added detections for agent memory and RAG integrity (MEM001-MEM007), runtime safeguards (GRD011-GRD013), agent identity posture (NHI001-NHI005), and agent payment authorization (PAY001-PAY006), with MITRE mappings and positive and negative fixtures.

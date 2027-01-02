@@ -72,6 +72,43 @@
       "remmap_rule_id": "GWY008",
       "description": "A deployment places OAuth2 Proxy 7.5.1 through 7.15.4 in front of an MCP server, LLM gateway, or model service. CVE-2026-162896 allows authentication bypass when path-based authentication exemptions are configured and the downstream service interprets request paths differently.",
       "source": "https://nvd.nist.gov/vuln/detail/CVE-2026-162896"
+    },
+    {
+      "cve": "CVE-2026-163973",
+      "title": "Vulnerable Data-Analysis-Agent MCP Server Registration",
+      "level": "critical",
+      "products": [
+        "Data-Analysis-Agent",
+        "data-analysis-agent",
+        "Zafer-Liu:Data-Analysis-Agent"
+      ],
+      "affected": "< 1.7.2",
+      "description": "Data-Analysis-Agent before 1.7.2 allows unauthenticated network attackers to launch stdio MCP servers through POST /api/mcp/servers and execute commands (CVE-2026-163973). Upgrade to 1.7.2 or later and require authentication.",
+      "source": "https://nvd.nist.gov/vuln/detail/CVE-2026-163973"
+    },
+    {
+      "cve": "CVE-2026-163756",
+      "title": "Vulnerable dsh-rewind-plugin Symlink Restore",
+      "level": "medium",
+      "products": [
+        "dsh-rewind-plugin",
+        "SiriLee:dsh-rewind-plugin"
+      ],
+      "affected": "< 0.30.1",
+      "description": "dsh-rewind-plugin before 0.30.1 can restore files through symbolic links outside the workspace (CVE-2026-163756). Upgrade to 0.30.1 or later.",
+      "source": "https://nvd.nist.gov/vuln/detail/CVE-2026-163756"
+    },
+    {
+      "cve": "CVE-2026-163791",
+      "title": "Vulnerable mcp-sqlalchemy Read-Only Query Check",
+      "level": "medium",
+      "products": [
+        "mcp-sqlalchemy",
+        "woonstadrotterdam:mcp-sqlalchemy"
+      ],
+      "affected": ">= 0.2.0, <= 0.2.4",
+      "description": "mcp-sqlalchemy 0.2.0 through 0.2.4 can fail to enforce its read-only query check (CVE-2026-163791). Upgrade to 0.2.5 or later; the project is no longer actively maintained.",
+      "source": "https://nvd.nist.gov/vuln/detail/CVE-2026-163791"
     }
   ]
 }
