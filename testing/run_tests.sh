@@ -589,7 +589,22 @@ PY
 run_case "session_content_findings_disabled" "session_content_findings_safeguards.pcap" -e 'redef RemMap::enable_session_content_findings_detection = F;'
 run_case "session_content_findings_exempt" "session_content_findings_safeguards.pcap" -e 'redef RemMap::session_content_findings_exempt_subnets += { 192.0.2.0/24, 198.51.100.0/24, 203.0.113.0/24 };'
 for runtime_case in session_content_findings_disabled session_content_findings_exempt; do
-  assert_not_contains "$TMP_ROOT/$runtime_case/notice.log" "(runtime source " "$runtime_case suppresses agent runtime notices"
+  # Other enabled modules may still report findings embedded in regression reports.
+  python3 - "$TMP_ROOT/$runtime_case/notice.log" "$SCRIPT_DIR/session_content_findings_safeguards.json" "$runtime_case" <<'PYCHECK'
+import json
+import sys
+from pathlib import Path
+
+path = Path(sys.argv[1])
+notices = {"RemMap::" + c["notice"] for c in json.loads(Path(sys.argv[2]).read_text())}
+lines = path.read_text().splitlines() if path.exists() else []
+leaked = [line for line in lines if any("\t" + notice + "\t" in line for notice in notices)]
+if leaked:
+    print("FAIL [" + sys.argv[3] + " suppresses session and content notices]")
+    print("\n".join(leaked))
+    sys.exit(1)
+print("PASS [" + sys.argv[3] + " suppresses session and content notices]")
+PYCHECK
 done
 
 echo "ALL 1162 ZEEK VERIFICATION ASSERTIONS PASSED"
