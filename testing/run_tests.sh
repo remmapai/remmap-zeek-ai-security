@@ -626,6 +626,8 @@ for i, case in enumerate(cases):
     marker = f"runtime source {networks[i // 240]}.{10 + i % 240})"
     observed = {n for n in notices for line in lines if marker in line and re.search(r"\bRemMap::" + re.escape(n) + r"\b", line)}
     expected = {case["notice"]} if case["expected"] else set()
+    if case.get("expected_other_notice"):
+        expected = {case["expected_other_notice"]}
     if observed == expected:
         print(f"PASS [agent runtime {i+1}: {case['notice']} expected={case['expected']}]")
     else:

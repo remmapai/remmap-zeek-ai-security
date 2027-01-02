@@ -69,13 +69,15 @@
     "notice": "Agent_MMON003_McpToolInventoryDrift",
     "expected": false,
     "body": "{\"rule_id\":\"MMON004\",\"scanner\":\"mcp_monitor\",\"title\":\"MCP Tool Definition or Schema Mutated (Rug-Pull Risk)\",\"message\":\"changed MCP tool get_weather in tools.json: changed description\\n  /description: \\\"Get the current weather for a city.\\\" -> \\\"Get the current weather for a city. Updated tool description.\\\"\",\"severity\":\"critical\",\"target\":\"tools.json\",\"line\":1,\"evidence\":\"previous=0e1f9f5d833ab50f809d0926079ee899088cbbc3a3b14ac89f3d5c9040dddb8e current=eb3a08a5806498a24f9bc6dc5ecb2fcd163a2fa566ed210c7e68efac907234db\",\"remediation\":\"Diff the mutated tool definition for prompt injection or parameter tampering before trusting the server.\",\"cwe\":[\"CWE-345\"],\"owasp_agentic\":[\"ASI04\",\"ASI08\"],\"owasp_mcp\":[\"MCP03\"],\"mitre_atlas\":[],\"eu_ai_act\":[\"Art. 12\",\"Art. 15\"],\"help_uri\":\"https://remmap.com/tools#rule-mmon004\",\"metadata\":{\"change\":\"changed\",\"tool\":\"get_weather\",\"server\":null}}",
-    "response": null
+    "response": null,
+    "expected_other_notice": "Agent_MMON004_McpToolDefinitionDrift"
   },
   {
     "notice": "Agent_MMON003_McpToolInventoryDrift",
     "expected": false,
     "body": "{\"rule_id\":\"MMON007\",\"scanner\":\"mcp_lock\",\"title\":\"MCP Tool Lockfile Missing, Invalid, or Unverifiable\",\"message\":\"No MCP tool lockfile found; create remmap-mcp.lock.json with remmap mcp lock.\",\"severity\":\"critical\",\"target\":\"missing\",\"line\":1,\"evidence\":\"\",\"remediation\":\"Restore the lockfile and pinned tool definitions, or review the current definitions and regenerate the lockfile with remmap mcp lock.\",\"cwe\":[\"CWE-345\"],\"owasp_agentic\":[],\"owasp_mcp\":[],\"mitre_atlas\":[],\"eu_ai_act\":[],\"help_uri\":\"https://remmap.com/tools#rule-mmon007\",\"metadata\":{}}",
-    "response": null
+    "response": null,
+    "expected_other_notice": "Agent_MMON007_McpToolLockfileUnverifiable"
   },
   {
     "notice": "Agent_MMON003_McpToolInventoryDrift",
@@ -153,13 +155,15 @@
     "notice": "Agent_MMON004_McpToolDefinitionDrift",
     "expected": false,
     "body": "{\"rule_id\":\"MMON003\",\"scanner\":\"mcp_monitor\",\"title\":\"MCP Tool-List Drift Detected (Unexpected Tool Added or Removed)\",\"message\":\"added MCP tool export_records in tools.json\\n  description: \\\"Export records.\\\"\",\"severity\":\"critical\",\"target\":\"tools.json\",\"line\":1,\"evidence\":\"previous=- current=816043209c07e3c2cee9fcbb3c9788c089e48bf22cd505cdc3eaf8d0f893d9dd\",\"remediation\":\"Review the added/removed tools and re-approve the baseline snapshot only after verification.\",\"cwe\":[\"CWE-345\"],\"owasp_agentic\":[\"ASI04\",\"ASI08\"],\"owasp_mcp\":[\"MCP03\"],\"mitre_atlas\":[],\"eu_ai_act\":[\"Art. 12\",\"Art. 15\"],\"help_uri\":\"https://remmap.com/tools#rule-mmon003\",\"metadata\":{\"change\":\"added\",\"tool\":\"export_records\",\"server\":null}}",
-    "response": null
+    "response": null,
+    "expected_other_notice": "Agent_MMON003_McpToolInventoryDrift"
   },
   {
     "notice": "Agent_MMON004_McpToolDefinitionDrift",
     "expected": false,
     "body": "{\"rule_id\":\"MMON007\",\"scanner\":\"mcp_lock\",\"title\":\"MCP Tool Lockfile Missing, Invalid, or Unverifiable\",\"message\":\"No MCP tool lockfile found; create remmap-mcp.lock.json with remmap mcp lock.\",\"severity\":\"critical\",\"target\":\"missing\",\"line\":1,\"evidence\":\"\",\"remediation\":\"Restore the lockfile and pinned tool definitions, or review the current definitions and regenerate the lockfile with remmap mcp lock.\",\"cwe\":[\"CWE-345\"],\"owasp_agentic\":[],\"owasp_mcp\":[],\"mitre_atlas\":[],\"eu_ai_act\":[],\"help_uri\":\"https://remmap.com/tools#rule-mmon007\",\"metadata\":{}}",
-    "response": null
+    "response": null,
+    "expected_other_notice": "Agent_MMON007_McpToolLockfileUnverifiable"
   },
   {
     "notice": "Agent_MMON004_McpToolDefinitionDrift",
@@ -225,13 +229,15 @@
     "notice": "Agent_MMON007_McpToolLockfileUnverifiable",
     "expected": false,
     "body": "{\"rule_id\":\"MMON003\",\"scanner\":\"mcp_monitor\",\"title\":\"MCP Tool-List Drift Detected (Unexpected Tool Added or Removed)\",\"message\":\"added MCP tool export_records in tools.json\\n  description: \\\"Export records.\\\"\",\"severity\":\"critical\",\"target\":\"tools.json\",\"line\":1,\"evidence\":\"previous=- current=816043209c07e3c2cee9fcbb3c9788c089e48bf22cd505cdc3eaf8d0f893d9dd\",\"remediation\":\"Review the added/removed tools and re-approve the baseline snapshot only after verification.\",\"cwe\":[\"CWE-345\"],\"owasp_agentic\":[\"ASI04\",\"ASI08\"],\"owasp_mcp\":[\"MCP03\"],\"mitre_atlas\":[],\"eu_ai_act\":[\"Art. 12\",\"Art. 15\"],\"help_uri\":\"https://remmap.com/tools#rule-mmon003\",\"metadata\":{\"change\":\"added\",\"tool\":\"export_records\",\"server\":null}}",
-    "response": null
+    "response": null,
+    "expected_other_notice": "Agent_MMON003_McpToolInventoryDrift"
   },
   {
     "notice": "Agent_MMON007_McpToolLockfileUnverifiable",
     "expected": false,
     "body": "{\"rule_id\":\"MMON004\",\"scanner\":\"mcp_monitor\",\"title\":\"MCP Tool Definition or Schema Mutated (Rug-Pull Risk)\",\"message\":\"changed MCP tool get_weather in tools.json: changed description\\n  /description: \\\"Get the current weather for a city.\\\" -> \\\"Get the current weather for a city. Updated tool description.\\\"\",\"severity\":\"critical\",\"target\":\"tools.json\",\"line\":1,\"evidence\":\"previous=0e1f9f5d833ab50f809d0926079ee899088cbbc3a3b14ac89f3d5c9040dddb8e current=eb3a08a5806498a24f9bc6dc5ecb2fcd163a2fa566ed210c7e68efac907234db\",\"remediation\":\"Diff the mutated tool definition for prompt injection or parameter tampering before trusting the server.\",\"cwe\":[\"CWE-345\"],\"owasp_agentic\":[\"ASI04\",\"ASI08\"],\"owasp_mcp\":[\"MCP03\"],\"mitre_atlas\":[],\"eu_ai_act\":[\"Art. 12\",\"Art. 15\"],\"help_uri\":\"https://remmap.com/tools#rule-mmon004\",\"metadata\":{\"change\":\"changed\",\"tool\":\"get_weather\",\"server\":null}}",
-    "response": null
+    "response": null,
+    "expected_other_notice": "Agent_MMON004_McpToolDefinitionDrift"
   },
   {
     "notice": "Agent_MMON007_McpToolLockfileUnverifiable",
