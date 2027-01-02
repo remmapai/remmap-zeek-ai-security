@@ -374,9 +374,25 @@ Advisory detections match RemMap MCP030 findings produced from the threat feed a
 
 The `scripts/session-content-findings.zeek` module reads forwarded audit events from unencrypted HTTP. Disable it with `redef RemMap::enable_session_content_findings_detection = F;` or exempt sources with `RemMap::session_content_findings_exempt_subnets`.
 
+## MCP Tool Definition Drift
+
+| Detection | Source | Zeek notice |
+| --- | --- | --- |
+| MCP Tool-List Drift Detected (Unexpected Tool Added or Removed) | [MMON003](https://github.com/remmapai/remmap/blob/main/docs/MCP-LOCKFILE.md) | `RemMap::Agent_MMON003_McpToolInventoryDrift` |
+| MCP Tool Definition or Schema Mutated (Rug-Pull Risk) | [MMON004](https://github.com/remmapai/remmap/blob/main/docs/MCP-LOCKFILE.md) | `RemMap::Agent_MMON004_McpToolDefinitionDrift` |
+| MCP Tool Lockfile Missing, Invalid, or Unverifiable | [MMON007](https://github.com/remmapai/remmap/blob/main/docs/MCP-LOCKFILE.md) | `RemMap::Agent_MMON007_McpToolLockfileUnverifiable` |
+
+Forward individual findings as JSONL, OCSF, or ECS, one event per line, from `remmap scan . --modules mcp-lock --format jsonl`, or from `--modules mcp-monitor` for saved MCP monitor snapshots. Findings returned by the live MCP monitor use the same formats.
+
+MMON003 detects tools added to or removed from the approved inventory, MMON004 detects changes to existing tool definitions, and MMON007 detects a lockfile or pinned input that cannot be verified. Review an alert before updating the approved lockfile. The detections also match the corresponding Splunk and Elastic SARIF ingestion events and RemMap Zeek notices. Baselined findings are excluded. Matching current and approved definitions produce no finding.
+
+The JSON report from `remmap mcp lock --check --format json` uses a different structure; forward findings from `remmap scan` as described above.
+
+The `scripts/tool-drift-findings.zeek` module reads forwarded audit events from unencrypted HTTP. Disable it with `redef RemMap::enable_tool_drift_findings_detection = F;` or exempt sources with `RemMap::tool_drift_findings_exempt_subnets`.
+
 ## MITRE ATLAS and ATT&CK
 
-118 AI security detections are mapped to specific techniques in MITRE ATLAS 2026.12 and MITRE ATT&CK Enterprise 20.2. See the [searchable mapping table](mappings/README.md) or the [JSON catalog](mappings/mitre-mappings.json).
+121 AI security detections are mapped to specific techniques in MITRE ATLAS 2026.12 and MITRE ATT&CK Enterprise 20.2. See the [searchable mapping table](mappings/README.md) or the [JSON catalog](mappings/mitre-mappings.json).
 
 Notice type declarations document the corresponding MITRE ATLAS and ATT&CK identifiers.
 

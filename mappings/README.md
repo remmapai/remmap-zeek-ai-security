@@ -122,6 +122,9 @@ Mapped against MITRE ATLAS 2026.12 and MITRE ATT&CK Enterprise 20.2. Search for 
 | RemMap::Agent_CVE_2026_163973_DataAnalysisAgentUnauthenticatedMcp | [AML.T0049](https://atlas.mitre.org/techniques/AML.T0049) Exploit Public-Facing Application | [T1190](https://attack.mitre.org/techniques/T1190/) Exploit Public-Facing Application |
 | RemMap::Agent_CVE_2026_163756_DshRewindPluginSymlinkWrite | [AML.T0051](https://atlas.mitre.org/techniques/AML.T0051) LLM Prompt Injection | [T1565.001](https://attack.mitre.org/techniques/T1565/001/) Stored Data Manipulation |
 | RemMap::Agent_CVE_2026_163791_McpSqlalchemyReadOnlyBypass | [AML.T0053](https://atlas.mitre.org/techniques/AML.T0053) AI Agent Tool Invocation | [T1565.001](https://attack.mitre.org/techniques/T1565/001/) Stored Data Manipulation |
+| RemMap::Agent_MMON003_McpToolInventoryDrift | [AML.T0109](https://atlas.mitre.org/techniques/AML.T0109) AI Supply Chain Rug Pull<br>[AML.T0010.005](https://atlas.mitre.org/techniques/AML.T0010.005) AI Agent Tool | [T1195.002](https://attack.mitre.org/techniques/T1195/002/) Compromise Software Supply Chain |
+| RemMap::Agent_MMON004_McpToolDefinitionDrift | [AML.T0109](https://atlas.mitre.org/techniques/AML.T0109) AI Supply Chain Rug Pull<br>[AML.T0011.002](https://atlas.mitre.org/techniques/AML.T0011.002) Poisoned AI Agent Tool<br>[AML.T0110](https://atlas.mitre.org/techniques/AML.T0110) AI Agent Tool Poisoning | [T1195.002](https://attack.mitre.org/techniques/T1195/002/) Compromise Software Supply Chain |
+| RemMap::Agent_MMON007_McpToolLockfileUnverifiable | [AML.T0154](https://atlas.mitre.org/techniques/AML.T0154) Tamper with AI Agent Monitoring | [T1565.001](https://attack.mitre.org/techniques/T1565/001/) Stored Data Manipulation |
 
 Performance-related optimization events and detections outside AI workloads are not assigned ATLAS techniques by this catalog.
 
